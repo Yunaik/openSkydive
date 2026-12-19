@@ -223,9 +223,20 @@ in-process driver, as the upstream phone backend is
 process to end.
 
 The app must be allowed to start nested child processes, including a Python
-interpreter that runs code the model writes (OQ5). The Python processes must also
-find the bundled interpreter through `sys.executable`, because the agent starts
-the MCP server with it.
+interpreter that runs code the model writes (OQ5). The agent starts the MCP
+server with `sys.executable` (`computer_use_agent/config.py:63-71`). That value
+comes from how the interpreter is started. OQ5 records it inside the bridge
+and checks that `subprocess` can run it.
+
+The MCP server and the processes it starts do not inherit the bridge's
+environment. `computer_use_agent/connection.py:128-146` builds theirs from OS
+basics, the `COMPUTER_USE_*` variables, a fixed desktop list (`_DESKTOP_ENV`,
+`:20-31`) and `config.env`. Every other variable that processes 3 and 4 need on
+HarmonyOS (the certifi variables, and any loader variable such as
+`LD_LIBRARY_PATH` or `PYTHONHOME` that OQ5 finds) is added to `config.env` by
+the bridge through `with_driver_env` (`jiuwen_agent.py:77-84`). jiuwenswarm
+passes children a full copy of its environment (`harmony_entry.py:93`). Its
+evidence that nested Python works does not cover this case.
 
 ### Platform detection
 
@@ -238,10 +249,9 @@ The bridge, the agent package and the engine each choose behaviour by
 AT-SPI driver.
 
 The shell sets `COMPUTER_USE_PLATFORM=harmonyos` for every child it starts.
-The name has the `COMPUTER_USE_` prefix because the agent passes only variables
-with that prefix, and a fixed list, to the MCP server
-(`computer_use_agent/connection.py:128-145`); any other name would not reach
-processes 3 and 4. jiuwenswarm uses the same method with its own variable
+The name has the `COMPUTER_USE_` prefix so that it reaches processes 3 and 4
+with no bridge change: the agent passes variables with that prefix to the MCP
+server (`computer_use_agent/connection.py:138-140`). jiuwenswarm uses the same method with its own variable
 (`JIUWENSWARM_RUNTIME_PLATFORM=harmony`, `scripts/harmony_entry.py:154`).
 computer-use reads the variable in one function that its engine and agent
 package import. The required `bridge` CI job installs no computer-use
@@ -255,7 +265,7 @@ explicit `harmonyos` case; none may fall through to Linux. computer-use acceptin
 
 The contract lists the engine requests the driver must answer and the
 capabilities it must report. Phase 0.1 records each item as provided, partial or
-missing.
+missing. Items 1 to 9 are driver work; item 10 is engine work as well.
 
 1.  **App and window list.** Running apps with names and process ids, each
     app's windows with title and frame, and which window has focus
@@ -277,7 +287,8 @@ missing.
     `finish_foreground_return`). The bridge's `foreground.py` reads the front app
     with ctypes on Windows, `/usr/bin/open` on macOS and `x11.py` on Linux.
 6.  **Points and coordinates.** `locate_point`, and one coordinate space for
-    window frames, screenshots and input across all displays.
+    window frames, screenshots and input. Item 6a is that space on one display;
+    item 6b is the same space across several displays.
 7.  **Capabilities.** The driver reports what it supports (`capabilities`),
     including whether it gives text found in pictures (`nativeVisualText`,
     `computer_use_engine/client/computer.py:761-774`). Without that text the
@@ -290,6 +301,15 @@ missing.
     `/proc` and uses `killpg`. The HarmonyOS runtime applies openSkydive's
     patches like the other runtimes, and patch 0003 needs a HarmonyOS case that
     lists and ends those processes.
+10. **Platform name.** The driver reports `platform` in its hello message
+    (`computer_use_engine/native/connection.py:127`), and the engine branches
+    on that string, not on `sys.platform`, in 28 files. The Rust read engine
+    rejects an observation whose platform is not `macos`, `windows` or `linux`
+    (`computer_use_engine/interaction/read/accessibility/src/wire_value.rs:113-117`),
+    and `facts/query.rs:201-205` treats any other value as unreachable. The PC
+    driver reports `harmonyos`, and the upstream change adds a `harmonyos` case
+    to each of those branches in Python and Rust. Reporting `linux` is not an
+    option: it sends reads down the AT-SPI paths (`facts/provider.rs:92-103`).
 
 The phone backend gets its input and pictures through hdc shell tools
 (`uitest uiInput`, `hidumper`, a UITest extension: `input.py:173`,
@@ -330,12 +350,13 @@ window needs:
 
 | Need | Bar | Ink | Mascot | Ring strips |
 | --- | --- | --- | --- | --- |
-| Borderless, transparent background (glass where the system offers it) | yes | yes | yes | yes |
+| Borderless | yes | yes | yes | yes |
+| Background | transparent, glass where the system offers it | transparent | transparent | solid colour (`set_background_color`, `opaque_layer`, `app.rs:909-916`) |
 | Always on top, absent from the taskbar, on all workspaces | yes | yes | yes | yes |
-| Clicks pass through except on its own controls, switchable at run time (`set_ignore_cursor_events`, `app.rs:409`) | yes | yes | yes | yes |
-| Not focusable (`focusable(false)`, `app.rs:843,878`) | no: the person types the task into it and it takes and returns focus (`src/ui/shellSync.ts`) | yes | yes | yes |
-| A click on a control works without first focusing the window (`accept_first_mouse`) | yes | yes | yes | n/a |
-| Excluded from screen capture (`content_protected`, `app.rs:823`) | yes | yes | yes | yes |
+| Mouse | clicks pass through except on its controls, switched at run time (`click_through`, `app.rs:407`) | never takes the mouse (`keep_click_through`, `app.rs:867`) | takes clicks | never takes the mouse (`app.rs:889`, `show_click_through` at `:935`) |
+| Focus | takes keyboard focus and returns it (`src/ui/shellSync.ts`) | not focusable (`app.rs:843`) | focusable, not focused when shown (`focused(false)`) | not focusable (`app.rs:878`) |
+| A click works without first focusing the window (`accept_first_mouse`) | yes (`app.rs:824`) | n/a | yes (`app.rs:861`) | n/a |
+| Excluded from screen capture (`content_protected`) | yes | yes | yes | yes |
 
 Capture exclusion is required because the engine can capture the whole desktop
 (`computer_use_engine/interaction/read/acquisition/images/desktop/passes/collect_desktop_pixels.py:24-25`),
@@ -344,9 +365,12 @@ and because the bar, ink and mascot can lie over the window the agent captures
 
 #### System functions
 
-1.  Global hotkey while another app has focus (`shortcuts.rs`), Esc Esc
-    (`esc_esc.rs`), and swallowing Esc system-wide while a task presses keys
-    (`key_hold.rs`) (OQ7).
+1.  Global hotkey while another app has focus (`shortcuts.rs`), and Esc Esc
+    (`esc_esc.rs`). While a task runs, the shell holds Esc as a global shortcut
+    so that Esc Esc can stop it, and a held shortcut never reaches other apps.
+    The bridge asks the shell to let Esc go while a step presses keys, and to
+    take it again when the step ends (`key_hold.rs:1-3`). The shell therefore
+    releases and takes Esc at run time, once per step that presses keys (OQ7).
 2.  Return focus to the person's app after the bar is used (`focus.rs`).
 3.  Tray item with a menu.
 4.  Key store. `keys.rs` uses the `keyring` crate, which has no HarmonyOS
@@ -361,7 +385,12 @@ and because the bar, ink and mascot can lie over the window the agent captures
     (`remote.rs:186-203`, `:244`), and the `openSkydive --mcp` entry
     (`mcp_mode.rs`). An MCP client in another app does not read the token: it
     starts `openSkydive --mcp`. That command runs inside openSkydive's sandbox,
-    reads the token there and relays the client's stdio (OQ9).
+    reads the token there and relays the client's stdio (OQ9). It starts the
+    bridge's MCP server with no added environment (`mcp_mode.rs:148-149`), as
+    the doctor (`doctor.rs:415`) and `running_apps.rs:26` start Python. On
+    HarmonyOS each of these sets the same four variables as the bridge start.
+    Each also sets `OPENSKYDIVE_MCP_FILE`, which the shell (`app.rs:1467`) and
+    `app_link.py:11` both read, so that both sides use one token path.
 
 #### Overlay UI host interface
 
@@ -434,9 +463,10 @@ off: `jiuwen_local_tools.py:147-150` offers them only when
 `locate_model.choose()` returns a backend. Their modules are still imported
 (`jiuwen_agent.py:222` imports `jiuwen_local_tools`, which imports
 `watch_click`, which imports `shell_ui` at `watch_click.py:65`). They must
-import cleanly on HarmonyOS. Their import-time platform reads
-(`locate_model.py:163,197`, `watch_click.py:243`, `run_log.py:33`) are default
-argument values and do no work. These files get a HarmonyOS case:
+import cleanly on HarmonyOS. Two of their platform reads run at import:
+`QUICK_CLICK` (`watch_click.py:243`) and `_PIPE_THREAD` (`screen_stream.py:139`)
+are module constants that compare with `win32` and are false on HarmonyOS.
+Each of the 18 bridge files that read `sys.platform` has a row below:
 
 | File | HarmonyOS case |
 | --- | --- |
@@ -446,6 +476,9 @@ argument values and do no work. These files get a HarmonyOS case:
 | `app_link.py:60-65`, `mcp_server.py`, `run_log.py` | Data folder, token file and run logs in a folder only openSkydive can read (OQ9). jiuwenswarm's `/storage/Users/currentUser` (`harmony_entry.py:151`) is shared and does not qualify |
 | `stdio.py:36` | Pipe reading as on Linux and macOS (the branch is Windows-only) |
 | `shell_ui.py`, `x11.py` | Imported but never called on HarmonyOS; a test checks that importing them opens no X11 connection |
+| `local_status.py` | `watch_unavailable` runs for the doctor and Settings with locate off (`jiuwen_local_tools.py:161`); on HarmonyOS it reports the watch tools as off |
+| `jiuwen_local_tools.py` | Offers no locate or `watch_and_click` tool on HarmonyOS (`:147-153`) |
+| `locate_model.py`, `locate_torch.py`, `watch_click.py`, `watch_area.py`, `area_stream.py`, `frame_source.py`, `screen_stream.py`, `screen_text.py`, `same_control.py`, `desk_input.py` | Not called with `OPENSKYDIVE_LOCATE=off`. A test sets the platform to `harmonyos`, checks that the tool list offers none of their tools, and imports each one without starting a process |
 
 `jiuwen_agent.py` needs no change to pass `COMPUTER_USE_PLATFORM` on: the agent
 already passes every `COMPUTER_USE_*` variable from the bridge's environment to
@@ -460,13 +493,23 @@ Linux, unless 0.1 records that the driver gives `nativeVisualText`.
 
 1.  **Runtime.** The bundled runtime is one CPython 3.12
     (`scripts/bundle-runtime.sh:35,42-43`, which installs it with
-    `uv python install 3.12`). No CPython build for `aarch64-linux-ohos` (the C
-    toolchain's name for the target Rust calls `aarch64-unknown-linux-ohos`) is
-    known to openSkydive (OQ13). Every package with native code needs the same
-    target: Pillow and regex (computer-use) and pydantic-core (openJiuwen). The
-    optional Rust read engine `_ax_read` has no ohos target
-    (`computer-use: scripts/read_engine_build.py:31-37`) and is left out on
-    HarmonyOS; the engine runs without it.
+    `uv python install 3.12`). openSkydive knows of no CPython build for
+    `aarch64-linux-ohos` (the C toolchain's name for the target Rust calls
+    `aarch64-unknown-linux-ohos`). The first candidate is the CPython 3.12 in
+    jiuwenswarm's HNP, whose packages sit in `lib/python3.12/site-packages`
+    (`build-harmony.sh:97`) (OQ13). The runtime build installs openjiuwen's whole
+    requirement set and then removes `scripts/left-out-packages.txt`
+    (`bundle-runtime.sh:55-67`). Every native package in that set must therefore
+    install for the target, including ones removed later, such as kiwisolver and
+    contourpy. Phase 4 chooses between that order and an explicit list installed
+    with `--no-deps`, as jiuwenswarm's `harmony` extra does (`pyproject.toml:63-103`).
+    The Rust read engine `_ax_read` is required: `require_read_engine()` raises
+    without it
+    (`computer-use: computer_use_engine/interaction/read/accessibility/_native.py:11-23`),
+    and every `nodes` read decodes through it (`native/transport.py:765`). It is
+    built for `aarch64-unknown-linux-ohos`. `scripts/read_engine_build.py` has no
+    ohos target (`:31-37`) and names glibc Linux as its Linux host (`:25-28`);
+    OpenHarmony's C library is musl-based (inference).
 2.  **Packaging.** jiuwenswarm packs a runtime folder built outside the script
     (`build-harmony.sh:18,25,90-101`) with `hnpcli pack` on the device (`:27,142`)
     and copies the result into its app project (`:157-158`). Its step 4
@@ -476,14 +519,22 @@ Linux, unless 0.1 records that the driver gives `nativeVisualText`.
     store, and
     `harmony_entry.py:160-176` sets `SSL_CERT_FILE` and `REQUESTS_CA_BUNDLE` from
     certifi; openSkydive's shell does the same, or every HTTPS model call fails.
-3.  **Build machine.** The build uses a self-hosted HarmonyOS PC runner,
-    because HNP packing runs on a HarmonyOS PC. A new HarmonyOS build job is added; the
-    `release` job (`ubuntu-latest`, `needs: build`, `build.yml:131-160`) also
-    needs it. The runner takes only `v*` tag runs, behind a GitHub environment
-    with required reviewers that stores the signing material, and starts each
-    job from a clean workspace. Nightly and manual builds (`build.yml:6-12`)
-    skip the HarmonyOS job.
-4.  **Release asset.** The job adds the HarmonyOS package to `gh release create`
+3.  **Build machine.** HNP packing runs with `hnpcli` on the device
+    (`build-harmony.sh:27,142`). Whether a GitHub Actions runner runs on
+    HarmonyOS PC, and whether `hnpcli` and hvigor run from another host, are
+    unknown (OQ16). OQ16 chooses one of three layouts: one job on a self-hosted
+    HarmonyOS PC runner; HNP packing on that runner and the hvigor build and
+    signing on a hosted runner; or a build by hand per release. A self-hosted
+    runner takes only `v*` tag runs, behind a GitHub environment with required
+    reviewers that stores the signing material, and starts each job from a clean
+    workspace. Nightly and manual builds (`build.yml:6-12`) skip the HarmonyOS
+    job.
+    The `release` job (`ubuntu-latest`, `needs: build`, `build.yml:131-160`)
+    does not wait for the HarmonyOS job. A separate `release-harmonyos` job runs
+    on the same tag after `release`, uploads the HarmonyOS package and adds its
+    line to `SHA256SUMS`, so that a failed or unapproved HarmonyOS build leaves
+    the macOS, Windows and Linux release unchanged.
+4.  **Release asset.** `release-harmonyos` uploads the HarmonyOS package with `gh release upload`
     and `SHA256SUMS` (`.github/workflows/build.yml:157-159`) and to `update.rs`'s
     asset names. The README gets a fourth button
     (`brand/download-harmonyos.svg`, drawn like the three existing
@@ -500,21 +551,22 @@ version.
 
 | OQ | Question | Spike | Evidence | Result |
 | --- | --- | --- | --- | --- |
-| OQ1 | Does a HarmonyOS PC driver exist, and does it meet the contract? | 0.1 | Each contract item marked provided, partial or missing, with the API or code that provides it | Driver exists: partial and missing items become driver work. No driver: 0.2 checks each item. Items 2, 3, 5, 8 or 9 impossible: stop. Item 1, 4, 6 or 7 impossible: descope that feature |
+| OQ1 | Does a HarmonyOS PC driver exist, and does it meet the contract? | 0.1 | Each contract item marked provided, partial or missing, with the API or code that provides it | Driver exists: partial and missing items become driver work. No driver: 0.2 checks each item. Item 1, 2, 3, 5, 6a, 8, 9 or 10 impossible: stop. Item 4, 6b or 7 impossible: descope that feature, stated in the README |
 | OQ2 | How can a person install the app from a downloaded file? | 0.2 | The spike package, signed with a release-type profile (not the DevEco debug signature), installed on the retail device; the route that worked | Retail sideload: Goal 1 as written. Developer mode only: developer preview, and AppGallery (Non-Goal 3) is decided again. Enterprise certificate only: enterprise preview, same AppGallery decision. AppGallery only: Non-Goal 3 is reopened; without a listing, stop |
 | OQ3 | Can a third-party app make each overlay window as the Windows table needs? | 0.2 | Each need in each column tried in the spike app; a capture of an app window lying under a spike overlay window, checked for overlay pixels | All needs met: go. No capture exclusion: the driver offers no desktop capture and reports that in its capabilities, and window captures under the overlay must show no overlay pixels, else stop. No transparency, no always-on-top, no click-through or no non-focusable ink: stop. Taskbar or all-workspaces missing: descope, stated in the README |
-| OQ4 | Which API and permission let an installed app read other apps' interfaces and send them input? | 0.2 | A spike call that reads another app's tree and clicks in it, and the permission it needed. `AccessibilityExtensionAbility` offers `retrieve` and `gesture` (unverified on PC) | User-grantable permission: go. Restricted permission with an application process: go once granted; the grant joins OQ2's distribution route. System-only or none: stop |
-| OQ5 | May an installed app start nested child processes, including Python that runs model-written code? | 0.2 | ArkTS starts the bundled Python (the mechanism recorded), which starts a second Python | Yes: go. No: stop |
+| OQ4 | Which API and permission let an installed app read other apps' interfaces and send them input? | 0.2 | A spike call that reads another app's tree and clicks in it, succeeding under some signing profile (a debug profile that lists the permission is allowed), and the permission it needed. `AccessibilityExtensionAbility` offers `retrieve` and `gesture` (unverified on PC). Whether a release profile can list the permission is recorded under OQ2 | User-grantable permission: go. Restricted permission with an application process: go once granted, an entry condition of Phase 1. System-only, or the call fails under every profile: stop |
+| OQ5 | May an installed app start nested child processes, including Python that runs model-written code? | 0.2 | ArkTS starts the bundled Python (the mechanism recorded). That Python starts a second one with exactly the environment `connection.py:128-146` builds, which imports `pydantic_core`, `PIL`, `regex` and `_ax_read` and starts a native child. The variables the runtime needed, and `sys.executable` inside the bridge | Yes: go, with the needed variables added through `with_driver_env`. No: stop |
 | OQ6 | Can an app read system-wide idle time, and does injected input reset it? | 0.2 | Read idle time; inject a click; read idle time again at each 100 ms until 2 s; compare with the window `hands_off.py:90-94` allows for the agent's own input | Readable, and injected input does not reset it or resets it only inside the window: go. Readable, but injected input resets it outside the window: stop until the driver can report the agent's own input events, then go. Not readable: stop (Goal 3) |
-| OQ7 | Can an app catch a global hotkey and swallow Esc while another app has focus? | 0.2 | Key events received while another app is in front | Yes: go. Hotkey only: Esc Esc uses the hotkey path and swallowing is descoped. Neither: stop |
+| OQ7 | Can an app hold Esc and its own hotkey as global shortcuts while another app has focus, release and take Esc again within one step, and does injected Esc skip its own shortcut? | 0.2 | Esc and the hotkey received while the target app is in front; release and take of Esc timed over 100 steps; an Esc sent through the input API while Esc is released, checked in the target app and in the spike's shortcut handler | All of it: go. Esc held, but release and take fail or injected Esc triggers the shortcut: the agent may not press Esc on HarmonyOS, the gate refuses Esc key presses, and the README states it. No global Esc: stop (Goal 3) |
 | OQ8 | What do `sys.platform`, `os.uname()` and the Rust target (`target_os`, `target_family`, `target_env`) report? | 0.2 | Printed values on the device | Recorded; detection uses `COMPUTER_USE_PLATFORM` whatever the values are |
 | OQ9 | Can an MCP client in another app start `openSkydive --mcp`, and which folder only openSkydive can read? | 0.2 | A second spike app starts the first app's command-line entry and exchanges stdio with it; the first app writes and reads a file in its private folder | Both: CUJ 4 as written. No private folder: stop (the token and keys need one). No command-line entry for other apps: CUJ 4 is descoped |
 | OQ10 | Which secure store keeps model keys? | 0.2 | A key written and read back by the spike app | Found: go. None: stop (Goal 6) |
 | OQ11 | Can the app use HarmonyOS's speech service? | 0.2 | A spoken phrase transcribed in the spike app | Yes: voice in the first version. No: typing only |
 | OQ12 | Which shell option meets the shell needs? | 0.3 | For each option: OQ3's window checks, OQ7's hotkey, OQ10's key store, the tray, and starting the bridge as a child process | One passes all: that option. Both: Shell A (one codebase). Shell A has no buildable port: Shell A fails. Neither: stop |
-| OQ13 | Is there a CPython 3.12 for the target, and do the native packages import? | 0.2 | The build recipe or source and version used; `python -c "import pydantic_core, PIL, regex"` on the device | All import: go. pydantic-core fails: stop. Pillow or regex fails: stop until built |
+| OQ13 | Is there a CPython 3.12 for the target, and do the native packages install and import? | 0.2 | The source and version used, starting with jiuwenswarm's HNP; openjiuwen's full requirement set installed for the target; `python -c "import pydantic_core, PIL, regex"` and the `_ax_read` import on the device | All install and import: go. pydantic-core or `_ax_read` fails: stop until built. Another package fails: stop until built, or Phase 4 uses the `--no-deps` list without it |
 | OQ14 | Can the release build sign the package with no person present? | 0.2 | `hvigorw assembleHap` on the runner with the signing profile supplied from the environment | Yes: Goal 1 as written. No: the release needs one signing step by hand; Goal 1 is restated |
 | OQ15 | Can the five live demos run on HarmonyOS? | 0.2 | A browser that gives the driver an accessibility tree for the demo pages (`qa/demo/pages/*.html`), a calculator whose display the driver reads, and the desk checks of `qa/demo/demo_platform.py` (idle time, process list, front app) | All five: Goal 2 as written. Some: the others are replaced by HarmonyOS tasks of the same kind, stated in `qa/demo/README.md`. None: stop (Goal 2) |
+| OQ16 | Where can the HarmonyOS build run? | 0.2 | The Actions runner installed and registered on the device, running one job that calls `hnpcli pack` and `hvigorw assembleHap`; `hnpcli` and signed `hvigorw` tried on a hosted macOS or Linux runner | Runner works on the device: one self-hosted job. Runner fails, but packing and signing work on a hosted runner: a hosted job. Device-only tools and no runner: a build by hand per release, and Goal 1 is restated |
 
 ## Alternatives Considered
 
@@ -597,7 +649,10 @@ marked `computer-use:`.
 ### Phase 0: Spikes (no product code)
 
 Exit criteria: every row of the Open Questions table has its evidence and result
-recorded in this document, and no result is "stop".
+recorded in this document, and no result is "stop". A result "stop until X"
+counts as stop while X is not shown. A result "go once X" is recorded as an
+entry condition of the phase that needs X, with the date it was last checked;
+that phase does not start while the condition is open.
 
 #### 0.1 Driver contract check
 
@@ -606,7 +661,7 @@ recorded in this document, and no result is "stop".
     organisation and its GitCode mirror) whether a HarmonyOS PC driver exists
     and where. If no driver is shown within two weeks of asking, record "no
     driver found" with the date and the people asked.
-*   **Work**: Mark each of the nine contract items as provided, partial or
+*   **Work**: Mark each of the ten contract items as provided, partial or
     missing, with the API or code that provides it. With no driver, 0.2's
     contract checks answer each item.
 
@@ -633,13 +688,17 @@ recorded in this document, and no result is "stop".
     9.  From the bundled Python, start a group of nested processes, read
         `/proc/<pid>/stat` of each descendant, and end the group with
         `os.setpgid` and `os.killpg`.
+    Item 10 is checked in Phase 1, when the engine first reads a `harmonyos`
+    hello.
 *   **Platform checks**, one per Open Question:
     *   OQ2: install the signed package from a file.
     *   OQ3: each need in the Windows table, per window kind, and a capture of
         the target app under an overlay window.
-    *   OQ5: start the bundled Python from ArkTS, and a second Python from it.
+    *   OQ5: start the bundled Python from ArkTS, and a second Python from it
+        with the environment `connection.py` builds.
     *   OQ6: the idle-time procedure in the table.
-    *   OQ7: a global hotkey and Esc while the target app has focus.
+    *   OQ7: the hotkey and Esc while the target app has focus, Esc released
+        and taken per step, and an injected Esc.
     *   OQ8: print `sys.platform`, `os.uname()` and the Rust `cfg` values.
     *   OQ9: the second app starts the first app's command-line entry; the
         first app writes and reads a file in its private folder.
@@ -648,6 +707,8 @@ recorded in this document, and no result is "stop".
     *   OQ13: record the CPython 3.12 source or recipe, and import
         `pydantic_core`, `PIL` and `regex`.
     *   OQ14: build and sign the package on the runner with no person present.
+    *   OQ16: install the Actions runner on the device; try `hnpcli` and
+        signed `hvigorw` on a hosted runner.
     *   OQ15: open the demo pages in each available browser, read their trees
         through contract check 2's tree reader, and read a calculator's display.
 
@@ -680,6 +741,11 @@ recorded in this document, and no result is "stop".
     `setup.py`, `scripts/native.py` and `scripts/backend_artifacts.py`. The list
     is complete only after a search at the new commit. `os.name` checks that
     split `posix` from `nt` need no change.
+*   Add a `harmonyos` case to every branch on the driver's hello `platform`
+    (contract item 10), in the engine's Python and in the Rust read engine.
+*   Add an ohos target to `computer-use: scripts/read_engine_build.py`
+    (`_TARGETS`, the platform map and `HOST_REQUIREMENT`), and the same for
+    `scripts/cloud_build/backend_artifact.py:41`.
 *   Add the driver under `computer-use: os_adapter/harmonyos_pc/` as a native
     child process with its own tests, under a package name that does not
     collide with the phone backend's `computer_use_harmonyos`.
@@ -697,6 +763,8 @@ recorded in this document, and no result is "stop".
 
 ### Phase 2 outline: bridge
 
+*   Add the runtime's variables to `config.env` through `with_driver_env`
+    (OQ5).
 *   Give the files in the Bridge changes table their HarmonyOS case, reading
     `COMPUTER_USE_PLATFORM` without importing computer-use at module level.
 *   Add HarmonyOS input methods and input libraries to `_INPUT_NAMES`, the gate's
@@ -722,7 +790,9 @@ recorded in this document, and no result is "stop".
     `check_runtime.py`, `check_left_out.py`) and jiuwenswarm's `hnpcli pack`
     step.
 *   Sign by OQ14's result.
-*   Add the HarmonyOS build job, make `release` need it, and add the asset to
+*   Build `_ax_read` for the target in the runtime build.
+*   Add the HarmonyOS build job in OQ16's layout and the `release-harmonyos`
+    job, and add the asset to
     `SHA256SUMS`, `update.rs` and `scripts/tests/test_release_checksums.py`.
 
 ### Phase 5 outline: docs and QA
