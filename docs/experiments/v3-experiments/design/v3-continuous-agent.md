@@ -40,6 +40,9 @@ Cloud and local models can qualify.
 5. Apply [03](../source/03-computer-use.patch) separately to openJiuwen-ai/computer-use at
    `8f79c0b750aa7549c15d9632d83467f9c7c5ea9a`. The patch records the driver experiment.
    Reproducing live trials requires additional local setup and permission to send desktop input.
+6. The next round is planned under
+   [Live models and picture streaming](#live-models-and-picture-streaming-planned-on-21-december-2026).
+   It tests D with two live models and F with a picture feed that runs for the whole task, both against T10.
 
 ## Overview
 
@@ -105,6 +108,8 @@ recording.
 4. **Duplex voice.** The microphone stays open. The hands stop within 100 ms when a person talks over the agent,
    the agent answers within 300 ms, and it follows a correction spoken in the middle of a task.
 5. **Video stream.** The model acts on a fresh frame. Frame age has a target.
+   From 21 December 2026, T10 gates this goal. T10 requires at least one picture a second to reach the model
+   while the agent works.
 6. **Measurable.** Give each claim a benchmark and a time breakdown. Measure v1 and v2 where they accept the same input. Identify unavailable baselines.
 7. **Demos, videos and live QA.** Record every scored desktop run. The recordings are the proof and the source of
    the demos.
@@ -133,6 +138,7 @@ for T7 also includes typing, clicking and redraw times. The reference has no mea
 | T7 | End of speech until the goal state, against Skydive's assumed time for the same task | median ≤ 1.0 times | median ≤ 1.5 times | 2 |
 | T8 | Click test, lifetime mode: shortest cell lifetime with ≥ 90% of cells hit and ≤ 1% wrong clicks | 200 ms | 300 ms | 5 |
 | T9 | A correction spoken mid-task | the end state follows it in every counted run, and no action toward the old goal lands later than 1 s after the correction ends | same | 4 |
+| T10 | Gap between consecutive window pictures the model receives while the agent works | median ≤ 0.1 s | median ≤ 1.1 s and 95th percentile ≤ 1.5 s | 5 |
 
 #### How the thresholds relate to the reference
 
@@ -145,6 +151,11 @@ for T7 also includes typing, clicking and redraw times. The reference has no mea
   0.05 s for each further action in it, 0.11 s for a click, 0.15 s for typing, plus the time the app needs to
   redraw. Compare with v2 only for the same task and input mode. Keep typed elapsed time separate.
 * **T8.** 200 ms is Skydive's assumed action interval.
+* **T10.** The reference receives a frame every 0.1 s. The live services tested here accept at most one
+  picture a second. Close is that rate with 10% allowed for timer delay. The requester chose Close as the
+  gate for the video stream goal on 21 December 2026. T4 and T8 are reported for each row and do not gate
+  the round planned on that date. Working time runs from the first request to the end of the run.
+  It excludes pauses and waits for approval.
 
 Every speed number appears next to the pass rate for the same runs. The measurement rules below
 define the observed endpoints. Simulated calls on the speech bench cannot certify a desktop target.
@@ -290,6 +301,9 @@ Skydive is an estimated reference. We have no direct measurements of it. Frame c
 * **Limit.** The desktop agent discards the reply audio. It cannot demonstrate audible reply latency.
   Frames and transcript text leave the Mac. Respect Private mode. Check session limits before a long task.
 * **In code.** `v3-d` uses Gemini 4 Live. The speech bench tests direct audio separately.
+* **Planned.** The round planned on 21 December 2026 adds non-blocking tool calls, direct audio and
+  Gemini Live Duplex 1 to D. See
+  [the plan](#live-models-and-picture-streaming-planned-on-21-december-2026).
 
 ### E. Cloud streaming with a fast action model
 
@@ -1978,6 +1992,220 @@ injected changes. It cost 372 ms across two unchanged examples.
 All 14 warm tasks and the first task passed. The experiment used
 simulated page delivery and local inference. See native40.html.
 
+#### Live models and picture streaming, planned on 21 December 2026
+
+This section is a plan. None of its runs has started. Keep v2 as the default.
+
+The requester decided six points on 21 December 2026.
+
+1. T10 gates the video stream goal. The model receives at least one window picture a second while
+   the agent works. Report T4 and T8 for every row. They do not gate this round.
+2. v2 has the highest click rate. This round changes nothing for T5.
+3. End work on A and `v3-hybrid`. Keep v2 and B as baselines with their recorded results.
+4. Test D with Gemini 4 Live and with Gemini Live Duplex 1.
+5. Run E only if a D row misses clicks. Rule 3 below defines a miss.
+6. The round has no spending limit. Record the charge for each row. This replaces the reservation
+   rule in the reference schedule for this round only.
+
+The repository's rule still applies: desktop input and paid calls run only when the requester asks.
+
+##### Picture rate in the recorded runs
+
+The private run records already contain the time of each picture the model received.
+`frame_sent` marks a picture sent to Gemini in D. `vision_frame` marks a picture in a Qwen request in F.
+The table lists the gaps between consecutive marks from `task_received` to `run_ended`.
+It counts every attempt with at least two pictures: cold, warm, passed and failed.
+
+| Design | Task | Attempts | Median gap | 95th percentile gap | Pictures a second |
+|---|---|---|---|---|---|
+| D, Gemini 4 Live | Mail | 10 | 1.01 s | 3.40 s | 0.91 |
+| D, Gemini 4 Live | Form | 7 | 1.00 s | 1.46 s | 0.93 |
+| D, Gemini 4 Live | Corrected mail | 2 | 1.00 s | 3.56 s | 0.86 |
+| F, Qwen4 35B-A3B | Mail | 16 | 1.37 s | 2.78 s | 0.74 |
+| F, Qwen4 35B-A3B | Form | 17 | 1.43 s | 3.52 s | 0.59 |
+| F, Qwen4 35B-A3B | Corrected mail | 17 | 2.05 s | 4.28 s | 0.40 |
+| F, Qwen4 35B-A3B | Click test, wait mode | 1 | 0.92 s | 1.29 s | 1.06 |
+
+D's rows come from `continuous.json` and F's rows from `feedback.json`. F's count leaves out the
+draft pictures of predicted steps. Corrected mail includes the wait for the second recording.
+
+1. D's clock is 1.0 s. On mail, one gap in twenty is longer than 3.4 s. The cause is unknown.
+   One hypothesis: the window read waits while a tool call uses the same driver connection.
+2. F gives the model one picture per request. Its median gap on spoken tasks is 1.37 to 2.05 s.
+3. Neither design meets T10 on the spoken tasks. F meets it on the click test.
+
+##### What the code does now
+
+Paths refer to `bridge/openskydive_bridge/` in the tree rebuilt from [02](../source/02-studio-experiments.patch).
+
+1. D sends the person's words as text. Parakeet transcribes the recording on the Mac. The bridge
+   puts the words between `activityStart` and `activityEnd` (`gemini_live_agent.py:176`).
+   It discards the reply audio.
+2. D declares each tool `BLOCKING` (`gemini_live_agent.py:402`). A new instruction waits until the
+   running call has its answer (`gemini_live_agent.py:184`).
+3. A turn that ends with no tool call ends the task (`gemini_live_agent.py:247`).
+4. The picture feed sleeps for the rest of each 1.0 s period (`live_frames.py:107`). A tool call
+   does not restart that clock. The picture of a click's result can arrive up to 1 s after the click.
+5. Recordings are files. `v3_agents.py` plays them to the listening agents in 16-bit chunks at
+   the pace of speech. The same chunks can go to a live session.
+6. F asks Qwen once per step with one picture. Pictures captured during speech stay outside the
+   model's conversation unless a request uses one.
+
+##### The two live models
+
+Source: Google's Live API overview, Duplex guide and the two model pages under
+`aistudio.google.com/docs`, read on 21 December 2026. Google publishes no latency figure for either model.
+
+| | Gemini 4 Live | Gemini Live Duplex 1 |
+|---|---|---|
+| Release | Stable | Released on v1beta, best-effort service levels |
+| API | `BidiGenerateContent` over WebSocket | Live Interactions API only |
+| Turns | Turn-based dialogue with barge-in | Full duplex, automatic turn-taking only |
+| Tool calls | Blocking or non-blocking, with response scheduling | A bundled reasoning model calls tools asynchronously |
+| Running tool when the person speaks | The service can cancel the call | The tool keeps running. The client must cancel it. |
+| Reasoning depth | `thinking_level`, which then requires non-blocking tools | `thinking_level` low, medium or high. Low is the fastest. |
+| Video in | JPEG at up to 1 picture a second | About 1 picture a second. More are dropped. |
+| Languages | More than 70 | Optimized for English |
+| Session | 131,072 input tokens | Up to 24 hours. A stream leg ends after at most 60 minutes. |
+| Price | Per token. By the minute: $0.005 audio in, $0.002 video in, $0.018 audio out | $0.105 a minute with video, plus thinking tokens |
+
+At these prices an hour of audio and video costs about $1.50 on Gemini 4 Live and $6.30 on
+Duplex 1 before thinking tokens. The first figure assumes the model speaks for the whole hour.
+The cancellation entry for Gemini 4 Live comes from the bridge, which reads `toolCallCancellation`.
+
+##### Changes to build
+
+Every change keeps the approval check before each input, and pause, resume and stop.
+Write each test before its code.
+
+1. **Picture feed for D.** Log how long each window read waits while a tool call runs, and remove
+   that wait if the log confirms the hypothesis. Capture and send a picture after each tool result,
+   at the later of the result and one second after the previous picture. Restart the clock there.
+   Add the capture time to `frame_sent`, which T4 needs for D.
+2. **Non-blocking tool calls on Gemini 4 Live.** One setting chooses the mode. In non-blocking mode
+   the bridge sends each result when the driver returns and asks the model to react at once.
+   A turn that ends while a call is unanswered does not end the task. A new instruction goes
+   into the session while a call runs. Calls still run one at a time, in order.
+3. **Audio in for D.** One setting sends the recording's chunks to the session as they play.
+   Google's activity detection ends the turn in this mode. Parakeet still writes the transcript
+   for the timing marks. The transcript does not start the task in this mode.
+   Mark the first reply audio packet.
+4. **Duplex 1 adapter.** A new connection file for the Live Interactions API with the same tools
+   and the same checks: audio up, one picture a second up, tool calls down. When the endpointer
+   hears speech during a running call, the bridge pauses the hands, as it does today.
+5. **Streaming F.** Start from the variant that predicts the next step during inference.
+   Keep the capture loop running for the whole task. While the agent waits for the page or for
+   speech, ask the model at least once a second with the newest picture. Before each input, compare
+   the newest picture with the one the request used, and ask again if the target area changed.
+   Measure the 497 ms of non-model time per click by part, then shorten the largest part.
+6. **Report.** Add T10, the picture gaps and the charge per row to the tables and timing diagrams.
+
+##### Rows
+
+R2 to R5 each change one thing against the row before. R7 changes one thing against R6.
+
+| Row | Design | Model | Words reach the model as | Tools | Picture feed | Question |
+|---|---|---|---|---|---|---|
+| R1 | D | Gemini 4 Live | Text | Blocking | As recorded | Same-day control |
+| R2 | D | Gemini 4 Live | Text | Blocking | Change 1 | Does the feed meet T10? |
+| R3 | D | Gemini 4 Live | Text | Non-blocking | Change 1 | Do non-blocking calls shorten the task and the correction? |
+| R4 | D | Gemini 4 Live | Audio | Non-blocking | Change 1 | What does direct audio cost or save before the first input? |
+| R5 | D | Gemini Live Duplex 1 | Audio | Asynchronous | Change 1 | Does the duplex model beat R4? |
+| R6 | F | Qwen4 35B-A3B 4-bit | Text | Local | As recorded | Same-day control |
+| R7 | F | Qwen4 35B-A3B 4-bit | Text | Local | Change 5 | Does streaming F meet T10 and shorten the task? |
+
+E is a possible R8: the better of R3 to R5 with the local click model.
+
+##### Tests before any desktop run
+
+These tests use a scripted session in place of the service. They make no model call and send no input.
+
+1. Feed: a picture follows each tool result. No two pictures are less than one second apart.
+   A slow tool call does not delay the next picture.
+2. Non-blocking: the setup declares the chosen mode. A turn end during a running call leaves the
+   task open. An instruction sent during a running call reaches the session before the result.
+   A cancelled call is not run. A refused call is not run and the model gets the reason.
+3. Audio in: the chunks reach the session in order and at the recording's pace. The setup leaves
+   Google's activity detection on. A pause stops the hands while audio continues.
+4. Duplex 1: a scripted server plays the events from Google's reference. Tool calls pass the
+   approval check. Speech during a running call pauses the hands. A closed stream leg reconnects
+   or fails the run with a reason that contains no key.
+5. Streaming F: a request uses the newest picture. A changed target area before an input causes
+   a new request. An unchanged area lets the input through.
+6. Run `scripts/test.sh` and the three quality gates on the changed files.
+
+##### Desktop stages
+
+1. **Smoke.** One typed mail run and one spoken mail run for each new row on layout 1. These are
+   the first paid calls and the first real inputs. A row passes with the goal reached, no protocol
+   error, an approval request where the task needs one, and a stop that halts the hands.
+   Measure the time per run here and use it for the pilot's schedule.
+2. **Pilot.** Mail, form and corrected mail on three layouts, one cold and one warm run each.
+   That is 18 runs per row and 126 for seven rows. Use the recordings, layouts and seeds of the F pilot.
+   Rotate the row order within each task and layout. Record every run.
+3. **Qualification.** Only for a row that leads after the pilot: three warm runs on each of three
+   seeds per task for T6, and both click modes for T5 and T8. This stage is outside today's plan.
+
+Three warm runs per task are too few to rank rows whose medians are close.
+The pilot identifies failures and large time differences.
+
+##### Measures per row
+
+| Measure | From | Target |
+|---|---|---|
+| Passes | The page judge and the agent's `done` | 18 of 18 in the pilot |
+| Goal after speech, warm median | End of the recording to the goal on the page | T7: mail 1.08 s matches, 1.62 s is close |
+| First input | Deciding word and end of speech to the first observed input | T2 |
+| Picture gap | `frame_sent` and `vision_frame` | T10 |
+| Picture age at each input | Capture time to the observed input | T4, reported |
+| Correction | The page's selection and archive record | T9 |
+| Stop | Speech over a running call until the hands stop | T1, in the smoke stage |
+| First reply audio | End of speech to the first audio packet, audio rows only | Reported as a lower bound for T3 |
+| Model wait and tool time per step | `model_call_ended` and `tool_call` | Reported |
+| Presses outside the target | The page's click record | Rule 3 |
+| Charge | Token counts and session minutes | Reported |
+
+##### Rules for reading the result
+
+The reviewer proposed these rules. The requester has not confirmed them.
+
+1. A D row leads when it passes at least 16 of 18, follows the correction in all six corrected
+   mail runs, meets T10, and reaches the warm mail goal within F's 2.65 s after speech.
+2. If no D row leads, F stays the lead candidate. R7 replaces R6 when it passes 18 of 18 and
+   improves both the picture gap and the task time.
+3. E runs when a D row has two or more failed tasks caused by a press outside the target or on
+   the wrong control.
+4. GPT-Live-1.2 and Qwen3.8-Omni-Flash-Realtime are fallbacks. Test one only if both Gemini
+   models fail rule 1 because of wrong tool calls or reply delay.
+5. A failed stop, pause or approval test ends that row until the cause is fixed.
+
+##### What leaves the Mac
+
+1. R1 to R3 send window pictures, the list of controls and the transcript text to Google.
+2. R4 and R5 also send the recording's audio. In the product this would be the microphone.
+   Add that to the README's "What leaves your computer" before any product use.
+3. R6 and R7 send nothing.
+4. Recordings of the runs stay on the Mac.
+
+##### Not known yet
+
+1. The message formats of the Live Interactions API. Read Google's reference before sizing change 4.
+2. Whether Duplex 1 accepts text. If it takes audio only, R5 cannot have a text twin.
+3. The exact fields for a non-blocking result and its scheduling on Gemini 4 Live.
+4. The click delay of Duplex 1's reasoning model. Google gives none.
+5. Whether the code of round 41 differs from patch 02. The archive states evidence through round 40.
+6. The time per run. The schedule estimate is two to three hours for 126 runs until the smoke stage measures it.
+7. The charge. The estimate is under $10 for the round: about 8 minutes of session time per row.
+
+##### Order
+
+1. Changes 1 and 2, then the smoke stage for R2 and R3.
+2. Change 3, then the smoke stage for R4.
+3. Change 4, after reading Google's reference, then the smoke stage for R5.
+4. Change 5, then the smoke stage for R7.
+5. The pilot for all rows in one session.
+6. Change 6 and a dated result section in this document.
+
 #### Reference schedule
 Keep eight named rows. Link B and hybrid to the same desktop evidence when the resolved agent, model, tools and input path match. Compare their separate speech bench results. Schedule another hybrid desktop row once the talker runs there.
 
@@ -2251,6 +2479,10 @@ begin with a location such as “In the mail window”.
    schedule define the remaining requirements.
 3. Use Qwen4 35B-A3B 4-bit on MLX-VLM for F. Compare compatible engines separately.
 4. Keep v2 as the default until a v3 design qualifies. A benchmark result alone makes no product change.
+5. On 21 December 2026: T10 gates the video stream goal. T4 and T8 are reported.
+6. On 21 December 2026: end work on A and `v3-hybrid`. Keep v2 and B as baselines. This round has no work on T5.
+7. On 21 December 2026: test D with Gemini 4 Live and Gemini Live Duplex 1. Run E only if D misses clicks.
+8. On 21 December 2026: the planned round has no spending limit. Record each row's charge.
 
 ### Order of work
 
