@@ -10608,7 +10608,7 @@ index 0000000000000000000000000000000000000000..3dc58960fe4b9e9b3e6da79eecf7c839
 +    print("Recorded slots", len(result), summarize(result)["tasks"])
 diff --git a/qa/live/night/report.template.html b/qa/live/night/report.template.html
 new file mode 100644
-index 0000000000000000000000000000000000000000..5702e71e21d1402f3e1a1574aca61c3086fdd6a2
+index 0000000000000000000000000000000000000000..3fb71f16b344a234095390dccbd563d97aa517a1
 --- /dev/null
 +++ b/qa/live/night/report.template.html
 @@ -0,0 +1,180 @@
@@ -10638,7 +10638,7 @@ index 0000000000000000000000000000000000000000..5702e71e21d1402f3e1a1574aca61c30
 +@media(max-width:770px){#figures{grid-template-columns:repeat(2,1fr)}.twice{grid-template-columns:1fr}td,th{padding:10px}.space{flex-wrap:wrap}}
 +</style>
 +<main>
-+<header><div class="space"><div class="eyebrow">openSkydive / SGLive v3</div><small>Private desktop experiment · Mac Studio · Started 18 Dec 2026</small></div>
++<header><div class="space"><div class="eyebrow">openSkydive / v3-experiments</div><small>Private desktop experiment · Mac Studio · Started 18 Dec 2026</small></div>
 +<h1 id="title"></h1>
 +<p id="progress"></p>
 +<p class="sub">Skydive times are estimates from the design. These runs used synthetic pages in Google Chrome for Testing, synthesized speech and local Parakeet transcription. The test did not use a microphone.</p>
