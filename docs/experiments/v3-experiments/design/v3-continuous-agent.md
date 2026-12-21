@@ -2296,6 +2296,95 @@ The branch is local. This archive does not contain it yet.
 4. Run desktop trials only while nobody uses the Studio. Two runs today stopped when another
    Chrome window came to the front.
 
+#### Plan for the final comparison, 21 December 2026
+
+The requester set these decisions after the results above.
+
+1. D keeps blocking tools as the default. `OPENSKYDIVE_GEMINI_TOOLS=non_blocking` stays available
+   as a setting.
+2. F gets a voice that starts work while the person is still talking and stops the hands when the
+   person talks over the agent. F's picture feed and model settings stay as in F17a.
+3. v2 runs again from the latest `main`.
+4. A calculator task joins mail, form and corrected mail.
+
+##### Customers
+
+| Customer | Design | On the Mac | Leaves the Mac |
+|---|---|---|---|
+| A Mac with about 27 GB of GPU memory free for Qwen4 35B-A3B | F | speech detection, transcription, the model, the driver and the reply voice | nothing |
+| A Mac without that memory | D | screen capture, the control list and the driver | the audio or transcript, window pictures and the control list, to Google |
+
+##### D rows
+
+Each row changes one setting against D2a.
+
+| Row | Change | Question |
+|---|---|---|
+| D-audio | Gemini 4 Live receives the recording's audio and no transcript | Does the first input come sooner? |
+| D-picture | A new window picture follows each tool result | Does the next decision after an input start sooner? |
+| D-gated | Unchanged pictures are skipped, and an idle session receives one picture every 3 s | Does the session cost less at the same speed? |
+| D-duplex | Gemini Live Duplex 1 with audio | Does it reach the first input sooner than D-audio? |
+
+A change stays when its warm medians fall and its pass count does not.
+
+##### F voice
+
+The voice runs on the Mac. It reuses three parts of `main`: the speech detector
+(`speech_detect.py`, 20 ms blocks, speech after two voiced blocks), the list of short
+acknowledgements (`voice_overlap.py`) and the command spotter (`local_words.py`) where its model is
+installed. Parakeet writes the transcript while the person speaks.
+
+1. **Start during speech.** Each partial transcript goes to F. When a clause names a target, F asks
+   the model at once with the newest picture. During speech the worker keeps the system prefix,
+   the picture and the words so far computed. A new partial then adds only its new words.
+2. **Stop on talk-over.** After the request has ended (500 ms without speech), new speech holds the
+   hands through `arbiter.py` before any word is transcribed. Speech inside the request does not
+   hold the hands. Early actions continue during it. The partial transcript then decides: an acknowledgement
+   releases the hold, a correction replaces the request and cancels the running model call, and a
+   stop word ends the task.
+3. **Reply.** When a clause is complete and 200 ms pass without speech, the Mac plays a prepared
+   short acknowledgement. A result the request asks for, such as the calculator's sum, is spoken by
+   a local voice after the agent reads it on the screen.
+4. **Own voice.** The microphone input uses the echo cancellation of macOS voice processing.
+   Playback of the agent's reply then does not hold the hands.
+
+| Target | Path | Budget | Evidence |
+|---|---|---|---|
+| T1, ≤ 100 ms | two voiced blocks, then the hold cancels the pending input | about 60 to 90 ms | block size from `speech_detect.py`; the hold time is not measured |
+| T2, ≤ 0.5 s | word end to partial, then the new words and one action line, then the input | about 0.25 + 0.2 + 0.03 = 0.48 s | partial delay 239 to 301 ms in the warm mail runs of F17a and F17b; the other two parts are estimates |
+| T3, ≤ 300 ms | 200 ms without speech, then the prepared clip | about 0.23 s | estimate |
+| T9 | the talk-over hold, then the corrected request | the old goal stops within T1 | 10 of 11 and 12 of 12 corrections followed with the result check fix |
+
+T2 reaches Close only if the prepared worker answers a partial in about 0.2 s. The first model call
+took 0.5 to 0.9 s in F17a, with only the system prefix prepared. Parakeet's partials arrived every
+0.32 s in the median. A 0.16 s step, as in the command spotter, would leave more margin.
+
+##### v2 and the calculator
+
+v2 runs from the latest `main`, typed and with its live voice (`live_voice.py`, Gemini 4 Live by
+default), on all four tasks.
+
+The calculator request is "Open Calculator, calculate 129348 plus 92394283 and tell me the result."
+The trial passes when Calculator's display reads 92523631 and the spoken reply contains 92523631.
+T3 is measured to the first audible reply.
+
+##### Order
+
+1. Merge the latest `main` into the v3 branch and run the suites.
+2. Build the calculator task, the D rows, the F voice and the v2 rows. These four are independent.
+3. Pilot every row on the four tasks: three layouts, one cold and one warm run. Measure T1 and T3
+   for every voice row.
+4. Run three warm runs per seed and both click tests for the two leading rows.
+5. Add a dated results section with the scorecard, the per-frame profile and a picture-size
+   benchmark of the worker.
+
+##### What leaves the Mac
+
+1. D rows send window pictures, the control list and the transcript or audio to Google.
+2. F sends nothing.
+3. v2 with its live voice sends audio and window pictures to Google.
+4. Recordings of the runs stay on the Mac.
+
 #### Reference schedule
 Keep eight named rows. Link B and hybrid to the same desktop evidence when the resolved agent, model, tools and input path match. Compare their separate speech bench results. Schedule another hybrid desktop row once the talker runs there.
 
