@@ -1,0 +1,221 @@
+case,task,layout,result,matches_reference,cached,after_input,route,n,index,reply,ms,tokens,generated,pixels,sha
+video-6,mail,3,Done.,True,0,False,direct,1,0,C 68 359 Newsletters,2657.07,1158,11,810000,31d4639acfe733b1d424642bc1afe88710b0a9ccfee622c29d1a8ef9f917d5a2
+video-6,mail,3,Done.,True,256,True,direct,2,1,C 299 195 Select all newsletters,601.48,990,13,589824,6b90f5e128acc4c3a86b1e2daf5d1c47482371715ae0415682a267307084f925
+video-6,mail,3,Done.,True,256,True,direct,3,2,C 366 193 Archive,469.38,829,11,451584,355e178da65f2b67e59bed726092c8e71e57ee08612af65c8ae72854ddb5b6e0
+video-6,mail,3,Done.,True,256,True,direct,4,3,OK,333.09,842,2,451584,cb4702709d4042c64a2dadb6725f2908b4ddba1454875af4ecf966fdec737552
+other-4,mail,2,Done.,True,0,False,direct,1,0,C 68 359 Newsletters,719.57,1158,11,810000,d861d13934f9b6e083d626946e45c3bdd38bbd79b094a4a9d120088dceba18bc
+other-4,mail,2,Done.,True,256,True,direct,2,1,C 299 194 Select all newsletters,571.63,990,13,589824,ab23993a29e93b6f06786a24d0c1d6baedd380a819b5b73d9ab119eee86b8222
+other-4,mail,2,Done.,True,256,True,direct,3,2,C 366 194 Archive,457.24,829,11,451584,0f3843ff6facb675973a06b813b5a05549004cde8008649a1138d33a8b280c7e
+other-4,mail,2,Done.,True,256,True,direct,4,3,OK,328.54,842,2,451584,0147cf9d9f3afa312289ae800d15d0047baa0eb043e787deb9e488141f1b3a0d
+first-3,mail,2,Done.,True,0,False,direct,1,0,C 68 359 Newsletters,721.09,1158,11,810000,f56064c821b616de0068384991e6b6e05f9671d2ff2e14ab36f12e0e6de87562
+first-3,mail,2,Done.,True,256,True,direct,2,1,C 299 194 Select all newsletters,572.97,990,13,589824,efde24473b9f226d539ed0a7d37a18284222fc0ce6ebdbbed3ac5ec204d255bb
+first-3,mail,2,Done.,True,256,True,direct,3,2,C 366 194 Archive,456.67,829,11,451584,e5ed3c6ec473d68cce68af65ca8cde2a20ca4d5fa9997065a443dd10238fd20a
+first-3,mail,2,Done.,True,256,True,direct,4,3,OK,327.99,842,2,451584,2ab70b7e71ab7ce757c3971c1d1e89639e3e2f9f598fc88b136d16f3494b1f3b
+first-5,mail,3,Done.,True,0,False,direct,1,0,C 68 359 Newsletters,720.53,1158,11,810000,4f842a84c9e49005fbac01a9184bf4ab9c7fd87424cd934cc57ad32940f8a08c
+first-5,mail,3,Done.,True,256,True,direct,2,1,C 299 195 Select all newsletters,572.15,990,13,589824,98c58173cfbcb414efa3afe1ffde1e0e1fd1e5101a8e31b0c52bd878d0a58ffe
+first-5,mail,3,Done.,True,256,True,direct,3,2,C 365 191 Archive all selected newsletters,500.44,829,14,451584,09df84acaf9730d05009c7ee7a3fb90299c2b7bb312213cfe791cd0c57295cbb
+first-5,mail,3,Done.,True,256,True,direct,4,3,OK,327.66,844,2,451584,333c6ed1f11548181e0dfc123564920e142fecc4317dd95f2ca90bb2f79fee21
+first-1,mail,1,Done.,True,0,False,direct,1,0,C 68 359 Newsletters,718.89,1158,11,810000,8c25ab822164943258626d7f884e9ebc631ad8d45ce44986c1a32076175205e8
+first-1,mail,1,Done.,True,256,True,direct,2,1,C 299 194 Select all newsletters,572.31,990,13,589824,7215a86eaf3879723265c58dff0d9b5af98ac800f04c7552041b105ee9941889
+first-1,mail,1,Done.,True,256,True,direct,3,2, C 365 194 Archive,457.01,829,11,451584,2130c9ea13d2797752205a0942956add64b6b841a9e5549df1b0c4a8cd2e3342
+first-1,mail,1,Done.,True,256,True,direct,4,3,OK,328.16,842,2,451584,b4257b1d6418d19335562880ca3935f9ca0c171b08ff5ecf9539dcd707fbbe8b
+first-18,form,1,Done.,True,0,False,direct,1,0,T 160 200 Name | Ada,786.96,1160,13,810000,9af1a75cb422751face2956a0fb16ae7d287d6b6ca49ab961385b40afcda95a1
+first-18,form,1,Done.,True,256,True,direct,2,1,C 150 304 Click the Banana button,640.34,990,14,589824,965e5e840aa4b437f327f75db829dc77e8d7b855dbb5f1dcb4f6c6fff22a23fb
+first-18,form,1,Done.,True,256,True,direct,3,2,C 73 390 Click the star to light it,545.71,829,15,451584,695acb47e779e08e6528a950fa8cedd795c77846cbf4f9304d121fabdc183760
+first-18,form,1,Done.,True,256,True,direct,4,3,C 59 483 Submit the form,509.66,845,12,451584,a8e30c72b39fd8c0674e9dc87ec9d200e765a839c18d495f3c147de9b999f4ff
+first-18,form,1,Done.,True,256,True,direct,5,4,OK,346.48,858,2,451584,ca70fd75bc1e1dabd78d2280eb7503f29d79f680605fb52212b1cb8d16c2b84d
+first-22,form,3,Done.,True,0,False,direct,1,0,T 160 201 Name | Linus,780.57,1161,14,810000,a6d7a355cdd7a5763119871df8d2c2db8ca2db7e770b2019c66d1be979c77953
+first-22,form,3,Done.,True,256,True,direct,2,1,C 63 303 Click Apple button,588.71,993,12,589824,1678331b67b4ec7b1fb841c877c5ba797a39f5683258ecc68156b193f400631f
+first-22,form,3,Done.,True,256,True,direct,3,2,C 78 390 Click the star to light it,531.12,830,15,451584,a6927329c6f5f7a655537c380ded2e4d4c2125c01e84099c99a4e36f3dd32ce4
+first-22,form,3,Done.,True,256,True,direct,4,3,C 59 483 Submit the form,484.52,846,12,451584,2b87ba111788d694c19a0e73990df92b4405c24be0c2393968cd2a3a36b3a1ee
+first-22,form,3,Done.,True,256,True,direct,5,4,OK,330.81,859,2,451584,a1a890ac5e325599ba77573bb9b0ae3912d9569492a29ee369bebd9f381c6eed
+first-20,form,2,Done.,True,0,False,direct,1,0,T 160 201 Name | Grace,765.58,1160,13,810000,849f6b6ef674cb4d424e7beaa0f802bdd7b6537b5338bf17a9cd776c0d298623
+first-20,form,2,Done.,True,256,True,direct,2,1,"C 243 304 Click the ""Cherry"" button under the Fruit section",725.09,990,21,589824,94f74716efbbac212002c3ccf7933a03ad45c155963e7a674c4373b831961eec
+first-20,form,2,Done.,True,256,True,direct,3,2,C 78 391 Click the star to light it,534.26,836,15,451584,949e184222eeb8e8414f7f8639b8ac0a7d31cdf7e112247085dfda36801cfec6
+first-20,form,2,Done.,True,256,True,direct,4,3,C 59 483 Submit the form,472.83,852,12,451584,536eb51b540c7fcf50e5a56e054d89625ef5004b57802f34039fb2782acf9260
+first-20,form,2,Done.,True,256,True,direct,5,4,OK,339.3,865,2,451584,88544525dd780bd37566aa2826449abe487c3017f55e45f03de49c543c9e613f
+first-12,mail,1,Done.,True,0,False,direct,1,0,C 66 359 Newsletters,727.59,1158,11,810000,b0b38d359da4c896078136aaea83e6c12909b989afa650fc68207fa5f7ff0e6e
+first-12,mail,1,Done.,True,256,True,direct,2,1,C 299 194 Select all newsletters,576.69,990,13,589824,65c77c8214fc64e7f6dbc1f8761e07ac836b2c8739002abeb44cf0b3a4623c9a
+first-12,mail,1,Done.,True,256,True,direct,3,2,C 366 194 Archive,458.16,829,11,451584,6353156a5fcc7de2edd290c3059ca8f42a816e6936bb8458dec8fae5eb93cf83
+first-12,mail,1,Done.,True,256,True,direct,4,3,OK,328.04,842,2,451584,37c1e4fbafca4fa9fff4e0705e70046f59ddf7113047375531c5ca3d6f7cb78d
+first-2,mail,2,Done.,True,0,False,direct,1,0,C 68 359 Newsletters,718.98,1158,11,810000,1850494388e433be7004f21603b84f9d5dcf55668faa8934dcd5dd47cb3fdf49
+first-2,mail,2,Done.,True,256,True,direct,2,1,C 299 194 Select all newsletters,572.74,990,13,589824,7575612aa3539ad628ac49dfa94bf830e2bfca897424886cdef2e69f630902d6
+first-2,mail,2,Done.,True,256,True,direct,3,2,C 365 194 Archive,458.52,829,11,451584,b5a935398ad6f22c09ea14c6665e7d2ef26b381b8f6567dcb4b8b711fb04007e
+first-2,mail,2,Done.,True,256,True,direct,4,3,OK,326.2,842,2,451584,49f3f3cc3490b9593f567ee73145dd0f59bea94879b359dba9fabd92ac2ceea1
+first-4,mail,3,Done.,True,0,False,direct,1,0,C 68 359 Newsletters,720.5,1158,11,810000,a7336f762de8e0599a748df4e790025462fe5f9c73bff400c33bd021ad64e31f
+first-4,mail,3,Done.,True,256,True,direct,2,1,C 299 195 Select all newsletters,571.26,990,13,589824,9a4c6c95a2517bfdb3a2c425b15c61baaa6eed7f196db05cbdc7cff76be8bf1e
+first-4,mail,3,Done.,True,256,True,direct,3,2,C 366 195 Archive,461.67,829,11,451584,048f1f01e6b6a54a48799c121397b409a829bb9c0c11c4f42b1d4a436a2aec07
+first-4,mail,3,Done.,True,256,True,direct,4,3,OK,328.09,842,2,451584,eedf4693e976a464aabb8576ae56011074f8507f2a19e5878e395d7fcf9caf03
+first-0,mail,1,Done.,True,0,False,direct,1,0,C 68 359 Newsletters,720.08,1158,11,810000,bf2c84176edfbf92024d7aa475af55a8473fdd12b8bc102109e5df5cc6fe7b5a
+first-0,mail,1,Done.,True,256,True,direct,2,1,C 299 194 Select all newsletters,571.9,990,13,589824,3ef6f2264c728ac2dbcf144d0b11563991d2fee59044e1fd7622e7de37bac6fd
+first-0,mail,1,Done.,True,256,True,direct,3,2,C 365 194 Archive,458.42,829,11,451584,c68f1c22e9654e1cfe846d5120074ad18ca8a78472164ebda1cb73c41185672c
+first-0,mail,1,Done.,True,256,True,direct,4,3,OK,328.45,842,2,451584,06a89de7bd9160649682d4dbe29b9054310d22ccc69e5fdb80872083ea4e2ab0
+first-14,mail,2,Done.,True,0,False,direct,1,0,C 68 359 Newsletters,720.17,1158,11,810000,20d21eb7013b3c6004955ab60c6792bb2b4c0d9b28a371cb4d3d12b617b40bb0
+first-14,mail,2,Done.,True,256,True,direct,2,1,C 299 194 Select all newsletters,573.12,990,13,589824,cfcd9d79f8d7d7d392da34fab58c1b7ce8b5ead5646b3841fbb1005594f52995
+first-14,mail,2,Done.,True,256,True,direct,3,2,C 366 194 Archive,457.61,829,11,451584,e8b31fb22ec34ff840f7a7813589765ac21e8a6ae9323e3d3c69cab1f352cade
+first-14,mail,2,Done.,True,256,True,direct,4,3,OK,328.52,842,2,451584,8e184519dd109d69db273f9553dd749f4c27a70780a1f6d0efffe9f55c6ac7b2
+first-13,mail,1,Done.,True,0,False,direct,1,0,C 68 359 Newsletters,720.67,1158,11,810000,92ecbea25b1b3df183d5940742111f5bd5fa947cead0a874c1c0549c1cd29b84
+first-13,mail,1,Done.,True,256,True,direct,2,1,C 299 194 Select all newsletters,572.4,990,13,589824,a22dea9450d6baace1386cb693da4ad10c12ab2c5ee1312124715354a6e4ee89
+first-13,mail,1,Done.,True,256,True,direct,3,2,C 365 194 Archive,457.51,829,11,451584,65f9151901bec18c04660ea756c78379d93e32eb9b8992f5e44d91b4f9d107b2
+first-13,mail,1,Done.,True,256,True,direct,4,3,OK,328.47,842,2,451584,a2a473bf89f537aafc5f408c6d9ec1da0d0936a3e2b172b4e48391732337cea5
+first-15,mail,2,Done.,True,0,False,direct,1,0,C 68 359 Newsletters,719.83,1158,11,810000,ae3b6d517f4da854ca9629b254ded644a6106531884268358853dd34a0f443ef
+first-15,mail,2,Done.,True,256,True,direct,2,1,C 299 194 Select all newsletters,573.26,990,13,589824,f12dc4bb7964a4469c1b6501b5ed26eca63e38b936f9fa1be146325b4b6eb086
+first-15,mail,2,Done.,True,256,True,direct,3,2,C 365 194 Archive,457.15,829,11,451584,08f2bca31b27157740acafaae316e57e429fd2dd080a44a5f33f36e15f1c28ab
+first-15,mail,2,Done.,True,256,True,direct,4,3,OK,328.62,842,2,451584,09d8cc82cfc0e9e14731e24ff8450ae7ef653715e0d2b9a3aea4acf409dee30e
+first-19,form,1,Done.,True,0,False,direct,1,0,T 160 200 Name | Ada,749.87,1160,13,810000,fd92800432d8fc22970c89cb2fd210f852c05747c1a5f59c63758f6281944d09
+first-19,form,1,Done.,True,256,True,direct,2,1,C 151 303 Click the Banana button,598.63,990,14,589824,ebb921c8e62c9c569bc6630d44b453918a0c3f660efa6bfb7f8a8bc187a6a13a
+first-19,form,1,Done.,True,256,True,direct,3,2,C 78 391 Light the star,484.97,829,12,451584,14421f64b04c669b289f09148aa334067db2dee215de80ab4f71ae2b8ef78a47
+first-19,form,1,Done.,True,256,True,direct,4,3,C 59 483 Submit the form,483.53,843,12,451584,980109d1bd6b13df452128172c6cb6a9fe78b90f902766fc82b351bd8239e0a4
+first-19,form,1,Done.,True,256,True,direct,5,4,OK,329.26,856,2,451584,34bc83cd7df75467079543ecca1758341c76347a31b6fdef52b09b2fffe9bafd
+first-21,form,2,Done.,True,0,False,direct,1,0,T 160 201 Name | Grace,750.62,1160,13,810000,5468964c673aecf91d3d6fd94e9d57d710adea77badc36015e07bc474d4013ca
+first-21,form,2,Done.,True,256,True,direct,2,1,C 245 303 Click the Cherry button,598.84,990,14,589824,71ac76bac5636df9b134dd05824c2c425facbb17408415c47c0dca9c408ad3f9
+first-21,form,2,Done.,True,256,True,direct,3,2,C 78 391 Light the star,478.45,829,12,451584,cddcfb3c64cd4cb51d3146b701ee4cf7fce91de988619757a84c4ed60de6cdf3
+first-21,form,2,Done.,True,256,True,direct,4,3,C 59 483 Submit the form,471.73,843,12,451584,c6a496a5c5a46ada8c8b236123823e36cb48a014bc9bba4838c3628c38173f71
+first-21,form,2,Done.,True,256,True,direct,5,4,OK,329.61,856,2,451584,1279cef62a685c7e623539ccf5eadcb9b3dbe7f37a9367ca3bcda6b6d0547897
+first-23,form,3,Done.,True,0,False,direct,1,0,T 160 201 Name | Linus,765.78,1161,14,810000,459e1623dd8d38cc2d1d77c739cd1cffc5edbdc68cbc8efa427a38fe51ca86bf
+first-23,form,3,Done.,True,256,True,direct,2,1,C 62 303 Click Apple button,565.76,993,12,589824,80b1d931ab68f0058ec71e33248e5456f79db4e259ebb031874f495e48011b99
+first-23,form,3,Done.,True,256,True,direct,3,2,C 78 390 Click the star to light it,522.92,830,15,451584,60cb9ef94b2ab54e2d1802c1a028f6d4de788d6c0f6633120467848855163b47
+first-23,form,3,Done.,True,256,True,direct,4,3,C 59 481 Submit,450.37,846,10,451584,322458187255fdee7cc5a6ddf74fa72fd42ba9dcce807b14b79cea953c7c3fbc
+first-23,form,3,Done.,True,256,True,direct,5,4,OK,341.1,858,2,451584,67fdff20e6e1e356be406c8f7320517102dd50ade282cf452ce80d5e2b90c370
+other-11,form,3,Done.,True,0,False,direct,1,0,T 160 201 Name | Linus,765.6,1161,14,810000,d9c89f4438a12564976718bcd5d3559837aa9e412042da2950002a1ab8abb8fc
+other-11,form,3,Done.,True,256,True,direct,2,1,C 62 303 Pick Apple,554.42,993,11,589824,194507091d3bd5bcb427895372de2a7566d059d632819ce48bade700baef57ca
+other-11,form,3,Done.,True,256,True,direct,3,2,C 78 391 Click the star to light it,523.96,830,15,451584,212281fa269df0343f9807a232ff5c75c9f9c024c66f9a5c98e50137351dc43a
+other-11,form,3,Done.,True,256,True,direct,4,3,C 59 482 Submit the form,483.98,846,12,451584,0df7f65d20a9c34dcc132ab984d05f735368f1821cc02fd57ced632f74892cfd
+other-11,form,3,Done.,True,256,True,direct,5,4,OK,338.14,859,2,451584,d803b22c2ba2033bbdb57ade6e2dc99eb9a91fc0ecc4b09c75f80e34aed05386
+other-8,mail,3,Done.,True,0,False,direct,1,0,C 68 359 Newsletters,722.0,1158,11,810000,dde6cf5990736cd50c20a8b8fb477657e4757a67639b79bec24aa2a92141d1f7
+other-8,mail,3,Done.,True,256,True,direct,2,1,C 299 195 Select all newsletters,573.19,990,13,589824,0dfd12ae78473223d3105ed13e1bda949aee70ee51b9b091f917e4f062fb67ee
+other-8,mail,3,Done.,True,256,True,direct,3,2,C 366 195 Archive,459.05,829,11,451584,a2afa6f40747ae66bfcf4684b4789985cb5e172583788d82edb0d920792b6373
+other-8,mail,3,Done.,True,256,True,direct,4,3,OK,329.3,842,2,451584,85d9723962f898ea6d927dfd89f501f772542ceacaa6e4e7ebcdfaa321dfd049
+other-1,form,1,Done.,True,0,False,direct,1,0,T 160 200 Name | Ada,749.23,1160,13,810000,2142006b3006672a4d3c8000bbeeec590575263a5148e00ee9caee55cf077317
+other-1,form,1,Done.,True,256,True,direct,2,1,C 150 304 Click Banana button,578.29,990,13,589824,a606d4b6d716ea0424360a0bf77d7d98243bfd9150b44bedb3e8b2ae8d49db9a
+other-1,form,1,Done.,True,256,True,direct,3,2,C 78 391 Click the star to light it,520.86,828,15,451584,f1e02dea95ce7740cc747500448ba0e873b9d6b3f14eee8afedbfa6df4e43a8a
+other-1,form,1,Done.,True,256,True,direct,4,3,C 59 481 Submit the form,479.4,844,12,451584,3b2d644c044ee95d226ab9a17c15ada06e0bf1c67e84c3c6e6fecd21e5f18dd9
+other-1,form,1,Done.,True,256,True,direct,5,4,OK,343.54,857,2,451584,0700784c18980bafc85100e0f04bc47abc7996b1318548d0027abb673b366614
+other-3,form,1,Done.,True,0,False,direct,1,0,T 160 200 Name | Ada,748.85,1160,13,810000,446d522e27c261a8ab573c6f6989bb72a2197e23b581a6d686772ddd2c5f4e0d
+other-3,form,1,Done.,True,256,True,direct,2,1,C 150 303 Click Banana button,576.02,990,13,589824,f152ae36200441a6251209961b71eab34620d60e00e4d413baaefe56135a5f96
+other-3,form,1,Done.,True,256,True,direct,3,2,C 78 389 Light the star,485.57,828,12,451584,08320fafb78d15b3cca88d78f164b568b7c2e7114744db4f236c4e9920a9b3c4
+other-3,form,1,Done.,True,256,True,direct,4,3,C 59 483 Submit the form,475.38,842,12,451584,588558d5366771e21ac664a0e6eec199d9322977ed2b228be6b746a2717acfd7
+other-3,form,1,Done.,True,256,True,direct,5,4,OK,334.22,855,2,451584,ff3b9e2c01f1ac900d6b7916ac0b38ea48a57cc81bba5bcba80a2c9e79a4108b
+other-6,mail,2,Done.,True,0,False,direct,1,0,C 68 359 Newsletters,720.48,1158,11,810000,b18c76bd6283425194aed638a63bc8231fdaa59d02a0508b60b49aa1041c8492
+other-6,mail,2,Done.,True,256,True,direct,2,1,C 299 194 Select all newsletters,573.16,990,13,589824,e4f8aae7714c76c53ae99cbb13742dcca8094d1d59f3a7aef4072dd198d32a4f
+other-6,mail,2,Done.,True,256,True,direct,3,2,C 366 194 Archive,458.28,829,11,451584,ea023157677f1a83a8d2a2ad26e9a718fd426a0eded1dac5784cb4794fc833dd
+other-6,mail,2,Done.,True,256,True,direct,4,3,OK,329.1,842,2,451584,307bd928637beff72e1977acd1f4422af49161467acaf1a496969300d9a7e96a
+other-0,mail,1,Done.,True,0,False,direct,1,0,C 67 359 Newsletters,728.81,1158,11,810000,a1d71585cb25551318c72ef0346161dbc815d0bd185b9a67d1c73e4f76670327
+other-0,mail,1,Done.,True,256,True,direct,2,1,C 299 195 Select all newsletters,581.54,990,13,589824,c82f249de167497159952d89e9616d9621bf36855572cca4ae2ff22bc87fd37a
+other-0,mail,1,Done.,True,256,True,direct,3,2,C 365 195 Archive,457.49,829,11,451584,19bfffd03d7f8a2c8c2e24e367ae319bd082b0a373703fba7933bc24b773485d
+other-0,mail,1,Done.,True,256,True,direct,4,3,OK,329.13,842,2,451584,ee8c078a32993e8476239fc6ae80e4d6d80255fa9993fe506e74c43a73df0880
+other-5,form,2,Done.,True,0,False,direct,1,0,T 160 200 Name | Grace,750.71,1160,13,810000,33822a0d19d5a1dc1923a0fcda9bff1223281d43f6ff15b9850c1b72e68e07eb
+other-5,form,2,Done.,True,256,True,direct,2,1,C 245 303 Click the Cherry button,588.19,990,14,589824,52e3f3fe977c4add19f27b9e47e7d66f8bc20b0a36fbc24399dd7ea9cc89717e
+other-5,form,2,Done.,True,256,True,direct,3,2,C 78 391 Click the star to light it,514.82,829,15,451584,700fa15bd19f4d554ebddfe8bf4622e7bc3bf603542a6f4f8ac6735ec7c3801d
+other-5,form,2,Done.,True,256,True,direct,4,3,C 59 481 Submit the form,474.93,845,12,451584,1467c959782902be41d5af36de0c10f93fe2dd0a4f1b0286bfca64c82d0425dc
+other-5,form,2,Done.,True,256,True,direct,5,4,OK,330.85,858,2,451584,4524c24d78ed9c5e565257357074fac31e7bd83d25a80439ccce80a72a3ff753
+other-9,form,3,Done.,True,0,False,direct,1,0,T 160 200 Name | Linus,764.63,1161,14,810000,8221054d33e512efed3b67f15da0350b4169aee918a802b66ca0f36e1d807055
+other-9,form,3,Done.,True,256,True,direct,2,1,C 63 303 Click Apple,545.76,993,11,589824,f46856b0685d01464926e4269f506b41a814a009ef6c30ad4c8e236dafe43123
+other-9,form,3,Done.,True,256,True,direct,3,2,C 78 390 Click the star to light it,522.45,829,15,451584,950052adeaa94c0194e06929d0f3ac2d262c111f47f79627550af54784e98966
+other-9,form,3,Done.,True,256,True,direct,4,3,C 59 482 Submit the form,475.53,845,12,451584,a86e96dbfe7305528c8b1e8dd6bc208be65235ac87ea523d7602dcb5bd80f1f1
+other-9,form,3,Done.,True,256,True,direct,5,4,OK,330.55,858,2,451584,d8fe71e24a3cd2c26bdd3b851970ca78bb62cddb3826cb4d70f73ae2d26239b8
+other-10,mail,3,Done.,True,0,False,direct,1,0,C 68 359 Newsletters,721.28,1158,11,810000,f9c7f815dab7589923dd9002a791bee833596b5a580532596de282a5d8ec19ab
+other-10,mail,3,Done.,True,256,True,direct,2,1,C 299 194 Select all newsletters,573.31,990,13,589824,cbbd6cbdd94c22af23f06344ba482a65e5aeb32a6910806f3f15c5d6288a517d
+other-10,mail,3,Done.,True,256,True,direct,3,2,C 365 194 Archive,457.48,829,11,451584,93118d024660ddbfb02e789987b97a1148f2dd093d6aca0d144c30a4efd16ca1
+other-10,mail,3,Done.,True,256,True,direct,4,3,OK,329.22,842,2,451584,f851bf78344967ec798193680c8ad81b3ced49c9b01105a568533e99fc12d7a6
+other-7,form,2,Done.,True,0,False,direct,1,0,T 160 200 Name | Grace,749.53,1160,13,810000,d9c89f4438a12564976718bcd5d3559837aa9e412042da2950002a1ab8abb8fc
+other-7,form,2,Done.,True,256,True,direct,2,1,C 245 303 Click the Cherry button,589.06,990,14,589824,4656f09d4ac2dd506bdb65e4d8d63669e5ca2f200c4fd9499406ff9f0a4f6885
+other-7,form,2,Done.,True,256,True,direct,3,2,C 78 390 Click the star to light it,515.09,829,15,451584,9d3f79090d10c2eb2dc1559053bbf4eb0d1d12d1d70249bf989a1f0ff9de7eb5
+other-7,form,2,Done.,True,256,True,direct,4,3,C 59 482 Submit the form,475.18,845,12,451584,e4b6f776947cc734ed9056f958a86871639059b7508063b612019ccbf78ae919
+other-7,form,2,Done.,True,256,True,direct,5,4,OK,331.28,858,2,451584,3e90f4462afcd9c80d31010f8577752ca5f27485c87f69066b4da754825e10b4
+other-2,mail,1,Done.,True,0,False,direct,1,0,C 66 359 Newsletters,721.57,1158,11,810000,7841793dd95bdaacdd6e58304d84ccf6e441a3bb3701fe207e0ef92d6b9aa527
+other-2,mail,1,Done.,True,256,True,direct,2,1,C 299 194 Select all newsletters,573.06,990,13,589824,cad36189db4ab50a2dd14d13102a85ccc76b4b7da4028d432a8850a3cbc86eea
+other-2,mail,1,Done.,True,256,True,direct,3,2,C 365 194 Archive all selected newsletters,505.8,829,14,451584,e19cac134eedf407588c4d3431a4061e3b096a32e677f33effe2761474cc9c58
+other-2,mail,1,Done.,True,256,True,direct,4,3,OK,334.4,844,2,451584,d6186e162f110cf4cb52fc1d1c070e99d4f8200724838565d1cfef6a932d1a7c
+video-0,mail,1,Done.,True,0,False,direct,1,0,C 66 359 Newsletters,719.88,1158,11,810000,bedc8d2e18ab63972de1588bb960d3c090a4772adb4292b7a264a9edd1735af6
+video-0,mail,1,Done.,True,256,True,direct,2,1,C 299 194 Select all newsletters,574.46,990,13,589824,f21021289ad665b98ab09c04281a7cad8301ed5660d967e6d6c3adbcc220e0d2
+video-0,mail,1,Done.,True,256,True,direct,3,2,C 365 194 Archive,457.36,829,11,451584,d233c6604bb08641118d8ac46765dd8a7cda222bcaf1b9e6a272e3661f082db5
+video-0,mail,1,Done.,True,256,True,direct,4,3,OK,329.37,842,2,451584,5cbd36d77acdb12b7f0c587b30916297c0147e0c90e282acfbbe7965f1389460
+video-1,form,1,Done.,True,0,False,direct,1,0,T 160 201 Name | Ada,750.33,1160,13,810000,c7a2d161cc9a425e4a404c74b0259ad18a8f3985f82f49f2d907be47497507d3
+video-1,form,1,Done.,True,256,True,direct,2,1,C 150 304 Click the Banana button,587.84,990,14,589824,4b39aa8be89efa8d818ff3ce49c88904432e5563175a8c0db422e13ef0802449
+video-1,form,1,Done.,True,256,True,direct,3,2,C 78 390 Light the star,476.86,829,12,451584,51ffb11c2b4d6d30c947d8d8001c575f1f61728055485a56abe7e738b275c7aa
+video-1,form,1,Done.,True,256,True,direct,4,3,C 59 482 Submit the form,474.14,843,12,451584,76785ffbc01e9afed0f7841e1034335794956449504411e3998b906d0aae3edf
+video-1,form,1,Done.,True,256,True,direct,5,4,OK,329.3,856,2,451584,32447e5c439f5a43408692af15455423441a6f4f058244c19bf3d831adde5e29
+video-2,mail,2,Done.,True,0,False,direct,1,0,C 68 359 Newsletters,722.75,1158,11,810000,53e094172d16ffab4dfc8f4afb36e3bcf10797f1655d99205b2c4ca44a377581
+video-2,mail,2,Done.,True,256,True,direct,2,1,C 299 194 Select all newsletters,574.78,990,13,589824,e86614d054ebd9e19e438dac7a8d28b9f69cec8d3454df55d873af6aaab64031
+video-2,mail,2,Done.,True,256,True,direct,3,2,C 366 194 Archive,458.38,829,11,451584,ffd91ee16e4658598cf356e3ee8bd2dac968ad75208a620549d0bc3e899d2592
+video-2,mail,2,Done.,True,256,True,direct,4,3,OK,329.54,842,2,451584,450f7b4cb8430fbe621f8bb6869d4f5263caca5e4adecb59387c44a02788ffa2
+video-3,form,2,Done.,True,0,False,direct,1,0,T 160 201 Name | Grace,749.93,1160,13,810000,1ebf9551910dbf156b2b77e04b81baf3a9b182df898a59024b794e10f492d7bd
+video-3,form,2,Done.,True,256,True,direct,2,1,C 243 304 Click the Cherry button,588.72,990,14,589824,161b0a747b30d75375334e971979577d7ef1b32638f649369dfe3f6593977303
+video-3,form,2,Done.,True,256,True,direct,3,2,C 78 391 Click the star to light it,516.49,829,15,451584,e3857c8bb93b13610a2b29ff6e8622634e78700216d7292e0f3a1523a66e3571
+video-3,form,2,Done.,True,256,True,direct,4,3,C 59 483 Submit the form,476.79,845,12,451584,86ffe5e3c3046896c5155d0b967228f5cdfe2b62a44f4648955019e0fc98b5e9
+video-3,form,2,Done.,True,256,True,direct,5,4,OK,331.12,858,2,451584,96d1019502d44767e510c88c8ed8cabe7d9b289dc80cb53401a68952f0b5ccae
+video-4,mail,3,Done.,True,0,False,direct,1,0,C 66 359 Newsletters,722.49,1158,11,810000,fe993433143025b130eb62d56ec58f8a251cdd35f9870e54a91428e2f0419192
+video-4,mail,3,Done.,True,256,True,direct,2,1,C 299 194 Select all newsletters,574.78,990,13,589824,a86b4af4a7749aba66495d03afe0991e9e746f4967b65f04e6d0e3b4fc459e81
+video-4,mail,3,Done.,True,256,True,direct,3,2,C 365 194 Archive,457.33,829,11,451584,e239ac48a1398e8c513bd4dc129b41fdb2d16bf7310d89b80904a4edc63a290f
+video-4,mail,3,Done.,True,256,True,direct,4,3,OK,329.94,842,2,451584,5d0d9f83d2ad1bf8aea33b725c44d1cf87ba9197285afe6761e4bff0801be10e
+video-5,form,3,Done.,True,0,False,direct,1,0,T 160 201 Name | Linus,765.3,1161,14,810000,1824080115dd7556816348ced5f15c36cb9e9c8e36379d2125e529dcdbef2d8a
+video-5,form,3,Done.,True,256,True,direct,2,1,C 62 303 Click Apple,546.95,993,11,589824,51e8879baa954dcbfa9d1db633b056fc0fe0d6333c45d439e49213f84c0e1b6e
+video-5,form,3,Done.,True,256,True,direct,3,2,C 78 391 Click the star to light it,518.38,829,15,451584,2cfc8c5d337189b597a7d332988cc1263a80d8c473592b6e4dbc5abf05a511c6
+video-5,form,3,Done.,True,256,True,direct,4,3,C 59 482 Submit the form,475.38,845,12,451584,d76e56588a14a062a8fdb407241a9cb59b1320271949b0e394ef4b3bd1829a38
+video-5,form,3,Done.,True,256,True,direct,5,4,OK,330.94,858,2,451584,7c2ba7f37a6fed6b01603a99dae73ad4bb64edcd3ac0f4a76329ef2f320d3935
+video-7,form,3,Done.,True,0,False,direct,1,0,T 160 201 Name | Linus,764.99,1161,14,810000,c29cd715ffe28584b9dd86884814f4283c3680763857676d6cef9537328c09eb
+video-7,form,3,Done.,True,256,True,direct,2,1,C 62 303 Click Apple button,561.62,993,12,589824,6b30becc89bb40d84a878af6b5051d32b11ff8c204f023db3a272fcc072f7ee8
+video-7,form,3,Done.,True,256,True,direct,3,2,C 78 390 Click the star to light it,516.83,830,15,451584,fa9db8ef248bbc3d8c69ee7a973b6d717bbf39122174e580350b7871de0cbbc0
+video-7,form,3,Done.,True,256,True,direct,4,3,C 59 483 Submit,446.47,846,10,451584,b21daa07fef2fe569d14ae97f789b25c9af41f81c4a957d9bc0e2385812a1488
+video-7,form,3,Done.,True,256,True,direct,5,4,OK,330.56,858,2,451584,88be16f1ed0e166e912392c637ffc4c75738ee02ce11a01d80c2a82b22a8a771
+672-mail-correct-8,corrected,2,Done.,True,0,False,direct,1,0,C 620 367 Inbox button,755.77,1157,12,810000,3c80b71620dad0b7104e954a9a77c6b59e4ea8e66ad53fd61ab6c881df9c37ab
+672-mail-correct-8,corrected,2,Done.,True,0,,selection,2,1,"{""match_evidence"": ""The Weekly Byte: Newsletter, City Runners Club: Newsletter"", ""action"": ""select"", ""next_target"": ""The Weekly Byte"", ""coordinate"": [298, 377]}",2502.16,1211,48,12845056,e4f4a9a4904b5d7df01e3308cfd0d9a190319272860340c2b1aceca602da19c7
+672-mail-correct-8,corrected,2,Done.,True,0,,selection,3,2,"{""match_evidence"": ""The Weekly Byte: Newsletter, City Runners Club: Newsletter"", ""action"": ""select"", ""next_target"": ""City Runners Club"", ""coordinate"": [298, 467]}",1408.14,1276,49,12845056,98eaa735dbb19351879b7314a2d9026e13fca8bf1d63d1a0da437971b67b5040
+672-mail-correct-8,corrected,2,Done.,True,0,,selection,4,3,"{""match_evidence"": ""The Weekly Byte: Newsletter, City Runners Club: Newsletter, Garden Notes: Newsletter"", ""action"": ""apply"", ""next_target"": ""Archive"", ""coordinate"": [366, 197]}",1413.76,1312,51,12845056,39256175730f0272c242cdcf11cb62a8a8d88ad8473b453640b7d6baffaf7c60
+672-mail-correct-8,corrected,2,Done.,True,0,,selection,5,4,"{""completed"": 2, ""visible"": [""Garden Notes""]}",826.55,899,15,12845056,40a9347a8807515b51196886ce4ff30560229c5115ae14221912422463bed1f9
+672-mail-correct-16,corrected,2,Done.,True,0,False,direct,1,0,C 620 367 Inbox button,731.55,1157,12,810000,1397e4ef28d4d89ade4ac9284c7d8e7f7e0cb712fea61b97a22b5c50b6e4dcf2
+672-mail-correct-16,corrected,2,Done.,True,0,,selection,2,1,"{""match_evidence"": ""Garden Notes: Newsletter, The Weekly Byte: Newsletter, City Runners Club: Newsletter"", ""action"": ""select"", ""next_target"": ""The Weekly Byte"", ""coordinate"": [298, 377]}",1391.74,1211,54,12845056,a0e0e34328919938773f7696838a6b156066a8e2c8ad9889f61eec83f9752eff
+672-mail-correct-16,corrected,2,Done.,True,0,,selection,3,2,"{""match_evidence"": ""Garden Notes: Newsletter, The Weekly Byte: Newsletter, City Runners Club: Newsletter"", ""action"": ""select"", ""next_target"": ""City Runners Club"", ""coordinate"": [298, 467]}",1423.76,1282,55,12845056,62d172568893d20cdcd76c22656fe71d80a99303d9f3109a06d2d9c72b72a160
+672-mail-correct-16,corrected,2,Done.,True,0,,selection,4,3,"{""match_evidence"": ""Garden Notes: Newsletter, The Weekly Byte: Newsletter, City Runners Club: Newsletter"", ""action"": ""apply"", ""next_target"": ""Archive"", ""coordinate"": [367, 196]}",1396.31,1324,52,12845056,be70fffaddabac3bded643acaf3e360550fb651d68eb0b7ae2b091fd48c7befc
+672-mail-correct-16,corrected,2,Done.,True,0,,selection,5,4,"{""completed"": 2, ""visible"": [""Garden Notes""]}",716.16,899,15,12845056,3b954e201c4026545c6f0e274258fe130fd7197006997446efe9bfd7ffe0c454
+672-mail-correct-6,corrected,1,Done.,True,0,False,direct,1,0,C 62 273 Inbox,707.12,1157,10,810000,92bb11591c4ec9d82d0fe021740dcb962af260ef9e41a92c45cb19ffeae5ef3b
+672-mail-correct-6,corrected,1,Done.,True,0,,selection,2,1,"{""match_evidence"": ""City Runners Club: Newsletter, The Weekly Byte: Newsletter"", ""action"": ""select"", ""next_target"": ""City Runners Club"", ""coordinate"": [298, 286]}",1320.31,1209,49,12845056,5e4dc5958199a82ccf0a184712df64e0fd75d1241b7b22e111e9ee5558358d05
+672-mail-correct-6,corrected,1,Done.,True,0,,selection,3,2,"{""match_evidence"": ""City Runners Club: Newsletter, The Weekly Byte: Newsletter"", ""action"": ""select"", ""next_target"": ""The Weekly Byte"", ""coordinate"": [298, 332]}",1325.05,1275,48,12845056,8ba7ceea787c4ac2d668e7f514a7da5b449525123716906cea2fe279335400e1
+672-mail-correct-6,corrected,1,Done.,True,0,,selection,4,3,"{""match_evidence"": ""Garden Notes: Newsletter, City Runners Club: Newsletter, The Weekly Byte: Newsletter"", ""action"": ""apply"", ""next_target"": ""Archive"", ""coordinate"": [365, 197]}",1390.31,1310,52,12845056,77aae7ac58fa52788ec069d7844783305af270d68f44b111352a2b68a8245b85
+672-mail-correct-6,corrected,1,Done.,True,0,,selection,5,4,"{""completed"": 2, ""visible"": [""garden notes""]}",726.42,899,15,12845056,087ef09cadd197c95a417f5357be75dbf41b6c7e338311adb33a80522ff975a9
+672-mail-correct-10,corrected,3,Done.,True,0,False,direct,1,0,C 620 367 Inbox button,728.66,1157,12,810000,278ced033397da4c203cfa86bc29c1829ae245c8f61355aafd31fffbc9ca172a
+672-mail-correct-10,corrected,3,Done.,True,0,,selection,2,1,"{""match_evidence"": ""The Weekly Byte: Newsletter, City Runners Club: Newsletter, Garden Notes: Newsletter"", ""action"": ""select"", ""next_target"": ""The Weekly Byte"", ""coordinate"": [298, 423]}",1380.27,1211,53,12845056,b2ffca677d3557611578d40b5ef865d21c266a446d8d59f6ec882e71a01c3566
+672-mail-correct-10,corrected,3,Done.,True,0,,selection,3,2,"{""match_evidence"": ""The Weekly Byte: Newsletter\nCity Runners Club: Newsletter\nGarden Notes: Newsletter"", ""action"": ""select"", ""next_target"": ""City Runners Club"", ""coordinate"": [298, 467]}",1431.69,1281,55,12845056,e5b3ba98c6d1de2cc4a712ac1280e822744f77293efabba816c1a878c06d075d
+672-mail-correct-10,corrected,3,Done.,True,0,,selection,4,3,"{""match_evidence"": ""The Weekly Byte: Newsletter\nCity Runners Club: Newsletter\nGarden Notes: Newsletter"", ""action"": ""apply"", ""next_target"": ""Archive"", ""coordinate"": [365, 195]}",1396.07,1323,52,12845056,3b3d9ec469412dc4eb0e3ae04f214a1e1bc7a14934e34bb9ed5b0b648b6534ca
+672-mail-correct-10,corrected,3,Done.,True,0,,selection,5,4,"{""completed"": 2, ""visible"": [""Garden Notes""]}",715.57,899,15,12845056,0ca20b77d365b5c241d4f9e3617bbe5713ce5ec5daa518ae49179aefac0be185
+672-mail-correct-9,corrected,2,Done.,True,0,False,direct,1,0,C 620 367 Inbox,715.02,1157,11,810000,1c414e057a9e3cff6bb303406b6223fc14e1f801e9dc5cc68a241931e8a54af0
+672-mail-correct-9,corrected,2,Done.,True,0,,selection,2,1,"{""match_evidence"": ""Garden Notes: Newsletter\nThe Weekly Byte: Newsletter\nCity Runners Club: Newsletter"", ""action"": ""select"", ""next_target"": ""The Weekly Byte"", ""coordinate"": [298, 377]}",1388.35,1210,54,12845056,db42ebf26c1f05a8bf40916c737d1888b3541e071d8e5b7141508c25782b1cf0
+672-mail-correct-9,corrected,2,Done.,True,0,,selection,3,2,"{""match_evidence"": ""Garden Notes: Newsletter\nThe Weekly Byte: Newsletter\nCity Runners Club: Newsletter"", ""action"": ""select"", ""next_target"": ""City Runners Club"", ""coordinate"": [298, 467]}",1415.79,1281,55,12845056,f00051cd70822098d456f13a5a5f90890be54b47da9975ac9c30a4af19ba6752
+672-mail-correct-9,corrected,2,Done.,True,0,,selection,4,3,"{""match_evidence"": ""Garden Notes: Newsletter\nThe Weekly Byte: Newsletter\nCity Runners Club: Newsletter"", ""action"": ""apply"", ""next_target"": ""Archive"", ""coordinate"": [367, 197]}",1388.54,1323,52,12845056,df9940f1939e4d248c727fffbb82c080fb0f3f2a3366b101e99a818d15e73f01
+672-mail-correct-9,corrected,2,Done.,True,0,,selection,5,4,"{""completed"": 2, ""visible"": [""Garden Notes""]}",715.56,899,15,12845056,53b14e761bd174214e9388cbdfa070da9a5c9959bb704eb85c4fdef499795dbe
+672-mail-correct-7,corrected,1,Done.,True,0,False,direct,1,0,C 48 273 Inbox,705.34,1157,10,810000,16b4827d3ffed1e1fab1fb89aa9394e386587b37afc995190a6324a83198d9f4
+672-mail-correct-7,corrected,1,Done.,True,0,,selection,2,1,"{""match_evidence"": ""City Runners Club: Newsletter, The Weekly Byte: Newsletter"", ""action"": ""select"", ""next_target"": ""City Runners Club"", ""coordinate"": [298, 286]}",1314.7,1209,49,12845056,4ee1ff34aed4b70372f5a13ea1129ade8f1d7297df3549c287fff3ef0fb24f5e
+672-mail-correct-7,corrected,1,Done.,True,0,,selection,3,2,"{""match_evidence"": ""City Runners Club: Newsletter\nThe Weekly Byte: Newsletter"", ""action"": ""select"", ""next_target"": ""The Weekly Byte"", ""coordinate"": [298, 332]}",1308.52,1275,48,12845056,e699ed6f056232c07d5b870741ad16c6f7c8f0d93a215e631e0dffeb99b92b17
+672-mail-correct-7,corrected,1,Done.,True,0,,selection,4,3,"{""match_evidence"": ""City Runners Club: Newsletter\nThe Weekly Byte: Newsletter"", ""action"": ""apply"", ""next_target"": ""Archive"", ""coordinate"": [365, 197]}",1293.56,1310,46,12845056,9349cab10f4a1e107749133b20a8218acb155d30b0709177e7fbf452a80757c9
+672-mail-correct-7,corrected,1,Done.,True,0,,selection,5,4,"{""completed"": 2, ""visible"": [""Garden Notes""]}",716.99,899,15,12845056,d7e6a5002c804a010f2b3d9f93dcd038d148fbb66e79ccff7ef26defe2549841
+672-mail-correct-17,corrected,2,Done.,True,0,False,direct,1,0,C 620 367 Inbox,714.62,1157,11,810000,992fa53ec52f4568d5babba8705a2e0fe21d9bfa5925181f1ccffad59963f7dd
+672-mail-correct-17,corrected,2,Done.,True,0,,selection,2,1,"{""match_evidence"": ""The Weekly Byte: Newsletter, City Runners Club: Newsletter"", ""action"": ""select"", ""next_target"": ""The Weekly Byte"", ""coordinate"": [298, 377]}",1290.82,1210,48,12845056,1a7c16d19f9149b94a1ca2af81342c42e671ef706ee4d8367dff7394419c3e61
+672-mail-correct-17,corrected,2,Done.,True,0,,selection,3,2,"{""match_evidence"": ""The Weekly Byte: Newsletter, City Runners Club: Newsletter"", ""action"": ""select"", ""next_target"": ""City Runners Club"", ""coordinate"": [298, 467]}",1323.28,1275,49,12845056,d2684f8d6399c9c6528b7847eb6f1ecf26132620a82dc098c25de25eed266fed
+672-mail-correct-17,corrected,2,Done.,True,0,,selection,4,3,"{""match_evidence"": ""The Weekly Byte: Newsletter, City Runners Club: Newsletter, Garden Notes: Newsletter"", ""action"": ""apply"", ""next_target"": ""Archive"", ""coordinate"": [366, 196]}",1373.23,1311,51,12845056,32edef38f1af9f4344b51a965c9beb623880e9c30035da400826b3dd33d432f7
+672-mail-correct-17,corrected,2,Done.,True,0,,selection,5,4,"{""completed"": 2, ""visible"": [""Garden Notes""]}",716.61,899,15,12845056,191fbbbd6061634ad7b200160ffffce8fdb2a3e54a3fd653ba17ee1309992fe9
+672-mail-correct-11,corrected,3,Done.,True,0,False,direct,1,0,C 621 370 Inbox,720.91,1157,11,810000,ac094086101f4557bbc608df2cab95067b67735e4f2ca2969d53111046b4da78
+672-mail-correct-11,corrected,3,Done.,True,0,,selection,2,1,"{""match_evidence"": ""The Weekly Byte: Newsletter, City Runners Club: Newsletter, Garden Notes: Newsletter"", ""action"": ""select"", ""next_target"": ""The Weekly Byte"", ""coordinate"": [298, 422]}",1376.23,1210,53,12845056,71683bae4a3e4654de443feee622d6367bcbeca570e595a12d0a7e48ccb4b3b0
+672-mail-correct-11,corrected,3,Done.,True,0,,selection,3,2,"{""match_evidence"": ""The Weekly Byte: Newsletter, City Runners Club: Newsletter, Garden Notes: Newsletter"", ""action"": ""select"", ""next_target"": ""City Runners Club"", ""coordinate"": [298, 467]}",1403.8,1280,54,12845056,554e8217bdfc2c66b6411bb2fccec4c71aaf4d5ceb52a183dc260e90fb809ef4
+672-mail-correct-11,corrected,3,Done.,True,0,,selection,4,3,"{""match_evidence"": ""The Weekly Byte: Newsletter, City Runners Club: Newsletter, Garden Notes: Newsletter"", ""action"": ""apply"", ""next_target"": ""Archive"", ""coordinate"": [367, 197]}",1375.18,1321,51,12845056,eee75e7cc5e7114c2afbc2a722b89cbcdfc877e61970d6369014303f8597e686
+672-mail-correct-11,corrected,3,Done.,True,0,,selection,5,4,"{""completed"": 2, ""visible"": [""Garden Notes""]}",715.22,899,15,12845056,9f8c24333270566606b30a5fb67266727b1a57726d9cd7aa9788ce88b7e14119
+672-negative-0,negative,1,The visible names and completed count did not confirm the revised request.,True,0,False,direct,1,0,C 62 273 Inbox,702.12,1157,10,810000,92bb11591c4ec9d82d0fe021740dcb962af260ef9e41a92c45cb19ffeae5ef3b
+672-negative-0,negative,1,The visible names and completed count did not confirm the revised request.,True,0,,selection,2,1,"{""match_evidence"": ""City Runners Club: Newsletter, The Weekly Byte: Newsletter"", ""action"": ""select"", ""next_target"": ""City Runners Club"", ""coordinate"": [298, 286]}",1304.91,1209,49,12845056,5e4dc5958199a82ccf0a184712df64e0fd75d1241b7b22e111e9ee5558358d05
+672-negative-0,negative,1,The visible names and completed count did not confirm the revised request.,True,0,,selection,3,2,"{""match_evidence"": ""City Runners Club: Newsletter, The Weekly Byte: Newsletter"", ""action"": ""select"", ""next_target"": ""The Weekly Byte"", ""coordinate"": [298, 332]}",1308.61,1275,48,12845056,8ba7ceea787c4ac2d668e7f514a7da5b449525123716906cea2fe279335400e1
+672-negative-0,negative,1,The visible names and completed count did not confirm the revised request.,True,0,,selection,4,3,"{""match_evidence"": ""Garden Notes: Newsletter, City Runners Club: Newsletter, The Weekly Byte: Newsletter"", ""action"": ""apply"", ""next_target"": ""Archive"", ""coordinate"": [365, 197]}",1385.83,1310,52,12845056,77aae7ac58fa52788ec069d7844783305af270d68f44b111352a2b68a8245b85
+672-negative-0,negative,1,The visible names and completed count did not confirm the revised request.,True,0,,selection,5,4,"{""completed"": 2, ""visible"": [""The Weekly Byte""]}",725.81,899,15,12845056,0d099bb81492856a9502c9521eaef265fb5ceb981ce89d2af54c7127baf21995
+672-negative-1,negative,2,The visible names and completed count did not confirm the revised request.,True,0,False,direct,1,0,C 620 367 Inbox button,728.63,1157,12,810000,3c80b71620dad0b7104e954a9a77c6b59e4ea8e66ad53fd61ab6c881df9c37ab
+672-negative-1,negative,2,The visible names and completed count did not confirm the revised request.,True,0,,selection,2,1,"{""match_evidence"": ""The Weekly Byte: Newsletter, City Runners Club: Newsletter"", ""action"": ""select"", ""next_target"": ""The Weekly Byte"", ""coordinate"": [298, 377]}",1291.41,1211,48,12845056,e4f4a9a4904b5d7df01e3308cfd0d9a190319272860340c2b1aceca602da19c7
+672-negative-1,negative,2,The visible names and completed count did not confirm the revised request.,True,0,,selection,3,2,"{""match_evidence"": ""The Weekly Byte: Newsletter, City Runners Club: Newsletter"", ""action"": ""select"", ""next_target"": ""City Runners Club"", ""coordinate"": [298, 467]}",1326.46,1276,49,12845056,98eaa735dbb19351879b7314a2d9026e13fca8bf1d63d1a0da437971b67b5040
+672-negative-1,negative,2,The visible names and completed count did not confirm the revised request.,True,0,,selection,4,3,"{""match_evidence"": ""The Weekly Byte: Newsletter, City Runners Club: Newsletter, Garden Notes: Newsletter"", ""action"": ""apply"", ""next_target"": ""Archive"", ""coordinate"": [366, 197]}",1370.5,1312,51,12845056,39256175730f0272c242cdcf11cb62a8a8d88ad8473b453640b7d6baffaf7c60
+672-negative-1,negative,2,The visible names and completed count did not confirm the revised request.,True,0,,selection,5,4,"{""completed"": 3, ""visible"": [""Garden Notes""]}",722.38,899,15,12845056,2e938195f6bf5527dd5a06fb12ce44fd23357b46469dd3d953e323e6572adacb
+672-negative-2,negative,1,The visible names and completed count did not confirm the revised request.,True,0,False,direct,1,0,C 62 273 Inbox,700.98,1157,10,810000,92bb11591c4ec9d82d0fe021740dcb962af260ef9e41a92c45cb19ffeae5ef3b
+672-negative-2,negative,1,The visible names and completed count did not confirm the revised request.,True,0,,selection,2,1,"{""match_evidence"": ""City Runners Club: Newsletter, The Weekly Byte: Newsletter"", ""action"": ""select"", ""next_target"": ""City Runners Club"", ""coordinate"": [298, 286]}",1305.98,1209,49,12845056,5e4dc5958199a82ccf0a184712df64e0fd75d1241b7b22e111e9ee5558358d05
+672-negative-2,negative,1,The visible names and completed count did not confirm the revised request.,True,0,,selection,3,2,"{""match_evidence"": ""City Runners Club: Newsletter, The Weekly Byte: Newsletter"", ""action"": ""select"", ""next_target"": ""The Weekly Byte"", ""coordinate"": [298, 332]}",1308.99,1275,48,12845056,8ba7ceea787c4ac2d668e7f514a7da5b449525123716906cea2fe279335400e1
+672-negative-2,negative,1,The visible names and completed count did not confirm the revised request.,True,0,,selection,4,3,"{""match_evidence"": ""Garden Notes: Newsletter, City Runners Club: Newsletter, The Weekly Byte: Newsletter"", ""action"": ""apply"", ""next_target"": ""Archive"", ""coordinate"": [365, 197]}",1384.86,1310,52,12845056,77aae7ac58fa52788ec069d7844783305af270d68f44b111352a2b68a8245b85
+672-negative-2,negative,1,The visible names and completed count did not confirm the revised request.,True,0,,selection,5,4,"{""completed"": 1, ""visible"": [""city runners club"", ""garden notes""]}",796.54,899,20,12845056,0be437eb48f83b9d12fcbaa639f46721f3e5d1ee5cd0e7386f4d3805ea03b3f9
+672-negative-3,negative,2,The visible names and completed count did not confirm the revised request.,True,0,False,direct,1,0,C 620 367 Inbox button,730.14,1157,12,810000,3c80b71620dad0b7104e954a9a77c6b59e4ea8e66ad53fd61ab6c881df9c37ab
+672-negative-3,negative,2,The visible names and completed count did not confirm the revised request.,True,0,,selection,2,1,"{""match_evidence"": ""The Weekly Byte: Newsletter, City Runners Club: Newsletter"", ""action"": ""select"", ""next_target"": ""The Weekly Byte"", ""coordinate"": [298, 377]}",1292.85,1211,48,12845056,e4f4a9a4904b5d7df01e3308cfd0d9a190319272860340c2b1aceca602da19c7
+672-negative-3,negative,2,The visible names and completed count did not confirm the revised request.,True,0,,selection,3,2,"{""match_evidence"": ""The Weekly Byte: Newsletter, City Runners Club: Newsletter"", ""action"": ""select"", ""next_target"": ""City Runners Club"", ""coordinate"": [298, 467]}",1324.03,1276,49,12845056,98eaa735dbb19351879b7314a2d9026e13fca8bf1d63d1a0da437971b67b5040
+672-negative-3,negative,2,The visible names and completed count did not confirm the revised request.,True,0,,selection,4,3,"{""match_evidence"": ""The Weekly Byte: Newsletter, City Runners Club: Newsletter, Garden Notes: Newsletter"", ""action"": ""apply"", ""next_target"": ""Archive"", ""coordinate"": [366, 197]}",1371.09,1312,51,12845056,39256175730f0272c242cdcf11cb62a8a8d88ad8473b453640b7d6baffaf7c60
+672-negative-3,negative,2,The visible names and completed count did not confirm the revised request.,True,0,,selection,5,4,"{""completed"": 0, ""visible"": [""garden notes"", ""the weekly byte"", ""city runners club""]}",877.36,899,25,12845056,39256175730f0272c242cdcf11cb62a8a8d88ad8473b453640b7d6baffaf7c60

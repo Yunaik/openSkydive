@@ -1,0 +1,187 @@
+diff --git a/computer_use_agent/config.py b/computer_use_agent/config.py
+index 43b5a533101a88bd286528034068c90edf3210a6..0b88de7bbec01ae997ce21b3d3826e0ce9dcddc1 100644
+--- a/computer_use_agent/config.py
++++ b/computer_use_agent/config.py
+@@ -2,10 +2,12 @@
+ # Copyright (c) Huawei Technologies Co., Ltd. 2026. All rights reserved.
+
+ """Desktop configuration independent of the model's native configuration."""
+
++import os
+ import sys
+ from dataclasses import dataclass, field
++from pathlib import Path
+
+
+ @dataclass(frozen=True, kw_only=True)
+ class McpConfig:
+@@ -60,10 +62,15 @@ class AgentConfig:
+         if self.max_iterations < 1 or self.context_window < 1:
+             raise ValueError("max_iterations and context_window must be positive")
+
+     def mcp_config(self) -> McpConfig:
++        env: dict[str, str] = {}
++        if os.environ.get("OPENSKYDIVE_LOCAL_ACTION_AFTERIMAGE") == "1":
++            # Use the same isolated SDK import directory in the experimental child.
++            env = {"COMPUTER_USE_APP_CLICK_IMAGE": "1", "PYTHONPATH": str(Path(__file__).parents[1])}
+         return self.mcp or McpConfig(
+             command=sys.executable,
++            env=env,
+             args=(
+                 "-m",
+                 "computer_use_mcp",
+                 "--allow-global-input" if self.allow_global_input else "--no-allow-global-input",
+diff --git a/computer_use_engine/interaction/write/request/observation.py b/computer_use_engine/interaction/write/request/observation.py
+index 7806fcb37a458862ed2d4ff4315290c128af20f2..c6a32eb6cfefa6c3998063e409685e828c805781 100644
+--- a/computer_use_engine/interaction/write/request/observation.py
++++ b/computer_use_engine/interaction/write/request/observation.py
+@@ -4,8 +4,9 @@
+
+ from __future__ import annotations
+
+ import asyncio
++import os
+ import weakref
+ from dataclasses import replace
+ from typing import TYPE_CHECKING
+
+@@ -38,9 +39,31 @@ TARGET_OBSERVATION_ERRORS = frozenset({"stale_target", "observation_incomplete",
+
+ if TYPE_CHECKING:
+     from computer_use.interaction.controller import SessionController
+     from computer_use.pipeline.core import Control, Step
++    from computer_use.protocol.png import PNG
+     from computer_use.protocol.records import Record
++    from computer_use.session.interfaces import InstanceState
++
++
++def click_image(platform: str | None, request: ExecuteAction) -> bool:
++    return (
++        platform == "macos"
++        and request.intent.kind == "click"
++        and not request.intent.global_input
++        and os.environ.get("COMPUTER_USE_APP_CLICK_IMAGE") == "1"
++    )
++
++
++def original_pixels(instance: InstanceState, request: ExecuteAction) -> PNG | None:
++    """Compare only the delivered window piece used for this input."""
++    image = instance.delivered_image
++    if image is None or image.expired:
++        return None
++    for piece in image.pieces:
++        if piece.scope_confirmed and piece.image.target == request.target:
++            return piece.image.image
++    return None
+
+
+ def selection_target(request, before_tree, before_target) -> Binding | None:
+     """Choose a proved selectable source to check after a click or copy chord."""
+@@ -130,8 +153,9 @@ class WriteWithObservation(Node[ExecuteAction, ObservedAction]):
+         source_owner = getattr(instance, "owners", {}).get(getattr(request.target, "root_window", None))
+         source = self.controller.state(source_owner) if source_owner is not None else None
+         before_tree = source.query_snapshot if source is not None else None
+         before_target = source.query_target if source is not None else None
++        pixels = original_pixels(instance, request) if prior and click_image(prior["platform"], request) else None
+         related = (
+             RelatedRead(
+                 request.target,
+                 tuple(WindowIdentity.of(item) for item in prior["surfaces"]),
+@@ -218,9 +242,9 @@ class WriteWithObservation(Node[ExecuteAction, ObservedAction]):
+         input_baseline = receipt.pop("appChangeInputBaseline", None)
+         observe_layout = receipt.pop("observeWindowLayout", False)
+         if related is not None and baseline is not None and receipt["status"] == "dispatched":
+             related = replace(related, changes=PostwriteChanges(
+-                input_baseline or baseline, before_tree, recover_window_layout=(
++                input_baseline or baseline, before_tree, before_image=pixels, recover_window_layout=(
+                     prior["platform"] == "macos" and request.intent.kind == "click" and not request.intent.global_input
+                     and input_baseline is not None and isinstance(target, Binding) and before_target is not None
+                     and window_binding(before_target) == window_binding(target)
+                     and observe_layout
+@@ -265,8 +289,10 @@ class WriteWithObservation(Node[ExecuteAction, ObservedAction]):
+         related_owner = owner if strict_window else getattr(owner, "_app", owner)
+         view = "tree"
+         if getattr(self.controller.port, "platform", None) == "windows" and request.intent.kind != "closeWindow":
+             view = "both" if request.intent.kind == "action" else "image"
++        elif click_image(getattr(self.controller.port, "platform", None), request):
++            view = "image"
+         if not self.session_usable(request, session_identity):
+             return replace(
+                 outcome,
+                 observation_error=FrozenRecord(
+diff --git a/interface_adapter/mcp/runtime.py b/interface_adapter/mcp/runtime.py
+index b4c172e0bc4c470e103ded8b9037db127fa79efe..59b198be631b994dff361df1a2c6db7bc69d0dc9 100644
+--- a/interface_adapter/mcp/runtime.py
++++ b/interface_adapter/mcp/runtime.py
+@@ -848,8 +848,12 @@ class Runtime:
+             # A desktop capture's coordinate scope holds a weak reference.
+             metadata["observationScope"] = (
+                 "desktop" if scope[0] == "desktop" else hashlib.sha256(utf8(repr(scope))).hexdigest()
+             )
++        if scope is not None and os.environ.get("COMPUTER_USE_APP_CLICK_IMAGE") == "1":
++            capture = image_metadata(png)
++            if capture and capture["kind"] == "window":
++                metadata["captureIntervalMs"] = [capture["startedAt"], capture["completedAt"]]
+         if captured_after_action is not None:
+             metadata["capturedAfterAction"] = captured_after_action
+         block = {"type": "image", "mimeType": "image/png", "data": data, "_meta": {"computer-use": metadata}}
+         if run is None or not run["active"]:
+diff --git a/tests/regression/compatibility/test_mcp_app_image_alias_delivery.py b/tests/regression/compatibility/test_mcp_app_image_alias_delivery.py
+index d2ac809dcbc2ae65615afb910101480cb8add1ff..9c7ffcb3cca1102f8c6e09f584b3c14fdf3606fc 100644
+--- a/tests/regression/compatibility/test_mcp_app_image_alias_delivery.py
++++ b/tests/regression/compatibility/test_mcp_app_image_alias_delivery.py
+@@ -4,8 +4,9 @@
+
+ import asyncio
+ import base64
+ import gc
++import os
+ import random
+ import unittest
+ import weakref
+ from contextlib import nullcontext
+@@ -178,9 +179,9 @@ class AppImageAliasDeliveryTests(unittest.IsolatedAsyncioTestCase):
+                 "id": identity,
+                 "kind": "window",
+                 "scope": target.surface,
+                 "startedAt": 1,
+-                "completedAt": 2,
++                "completedAt": 3 if key == "b" else 2,
+                 "width": size[0],
+                 "height": size[1],
+                 "png": base64.b64encode(buffer.getvalue()).decode(),
+             },
+@@ -276,8 +277,33 @@ class AppImageAliasDeliveryTests(unittest.IsolatedAsyncioTestCase):
+         )
+         self.assertFalse(result.get("isError"), result)
+         return result
+
++    async def test_click_image_timing_is_attached_only_to_the_scoped_experiment(self) -> None:
++        for index, setting in enumerate(("0", "1", "0"), 1):
++            with patch.dict(os.environ, {"COMPUTER_USE_APP_CLICK_IMAGE": setting}):
++                result = await self.runtime.execute({
++                    "executionId": index, "code": "observe(window, 'a')",
++                })
++            (image,) = [block for block in result["content"] if block["type"] == "image"]
++            metadata = image["_meta"]["computer-use"]
++            self.assertEqual(metadata.get("captureIntervalMs"), [1, 2] if setting == "1" else None)
++
++    async def test_click_image_timing_covers_both_windows(self) -> None:
++        with patch.dict(os.environ, {"COMPUTER_USE_APP_CLICK_IMAGE": "1"}):
++            result = await self.execute("state = compose(app, ('a', 'b'))\nprint_image(state.screenshot)")
++        (image,) = [block for block in result["content"] if block["type"] == "image"]
++        self.assertEqual(image["_meta"]["computer-use"].get("captureIntervalMs"), [1, 3])
++
++    async def test_click_image_timing_omits_an_unregistered_capture(self) -> None:
++        with (
++            patch.dict(os.environ, {"COMPUTER_USE_APP_CLICK_IMAGE": "1"}),
++            patch("computer_use_mcp.runtime.image_metadata", return_value=None),
++        ):
++            result = await self.execute("observe(window, 'a')")
++        (image,) = [block for block in result["content"] if block["type"] == "image"]
++        self.assertNotIn("captureIntervalMs", image["_meta"]["computer-use"])
++
+     def last_target(self):
+         return self.write.arun.call_args.args[0].target
+
+     async def test_window_preview_omission_and_correction_only_gate_the_previewed_point(self):

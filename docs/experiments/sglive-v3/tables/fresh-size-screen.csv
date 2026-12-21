@@ -1,0 +1,19 @@
+index,size,kind,task,frame,valid,output,tokens,generated,decision_ms
+-1,672,control,correct,correct-3.jpg,True,C 622 270 Inbox,726,11,1714.51
+0,672,control,mail,mail-1.jpg,True,C 70 259 Newsletters,727,11,580.97
+1,672,control,form,form-1.jpg,True,T 160 104 Name | Ada,727,13,606.95
+2,672,control,correct,correct-1.jpg,True,C 622 270 Inbox,726,11,577.08
+3,672,control,mail,mail-2.jpg,True,C 70 259 Newsletters,727,11,577.15
+4,672,control,form,form-2.jpg,True,T 160 105 Your name | Grace,727,14,619.9
+6,672,control,mail,mail-3.jpg,True,C 70 259 Newsletters,727,11,579.54
+7,672,control,form,form-3.jpg,True,T 160 104 Name | Linus,728,14,620.59
+-1,672,short,correct,correct-3.jpg,False,C 47 133 Inbox,602,10,703.64
+-1,544,control,correct,correct-3.jpg,True,C 50 175 Inbox,615,10,546.44
+0,544,control,mail,mail-1.jpg,True,C 75 258 Newsletters,616,11,554.82
+1,544,control,form,form-1.jpg,True,T 161 104 Name | Ada,616,13,544.92
+2,544,control,correct,correct-1.jpg,True,C 50 175 Inbox,615,10,501.78
+3,544,control,mail,mail-2.jpg,True,C 62 262 Newsletters,616,11,523.87
+4,544,control,form,form-2.jpg,True,T 160 103 Name | Grace,616,13,552.71
+6,544,control,mail,mail-3.jpg,True,C 62 259 Newsletters,616,11,516.25
+7,544,control,form,form-3.jpg,True,T 161 104 Name | Linus,617,14,590.72
+-1,544,short,correct,correct-3.jpg,False,C 43 134 Inbox,491,10,495.24

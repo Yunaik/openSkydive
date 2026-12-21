@@ -1,0 +1,25 @@
+case,index,proposed,expected,delta_x,delta_y,count,control_count
+672-mail-correct-8,1,The Weekly Byte,The Weekly Byte,0,0,48,54
+672-mail-correct-8,2,City Runners Club,City Runners Club,0,0,49,55
+672-mail-correct-8,3,Archive,Archive,-1,0,51,52
+672-mail-correct-16,1,The Weekly Byte,The Weekly Byte,0,0,54,54
+672-mail-correct-16,2,City Runners Club,City Runners Club,0,0,55,55
+672-mail-correct-16,3,Archive,Archive,1,1,52,52
+672-mail-correct-6,1,City Runners Club,City Runners Club,0,0,49,49
+672-mail-correct-6,2,The Weekly Byte,The Weekly Byte,0,0,48,54
+672-mail-correct-6,3,Archive,Archive,-1,2,52,52
+672-mail-correct-10,1,The Weekly Byte,The Weekly Byte,0,1,53,53
+672-mail-correct-10,2,City Runners Club,City Runners Club,0,0,55,54
+672-mail-correct-10,3,Archive,Archive,0,0,52,51
+672-mail-correct-9,1,The Weekly Byte,The Weekly Byte,0,0,54,54
+672-mail-correct-9,2,City Runners Club,City Runners Club,0,0,55,55
+672-mail-correct-9,3,Archive,Archive,0,0,52,52
+672-mail-correct-7,1,City Runners Club,City Runners Club,0,0,49,49
+672-mail-correct-7,2,The Weekly Byte,The Weekly Byte,0,0,48,48
+672-mail-correct-7,3,Archive,Archive,0,0,46,46
+672-mail-correct-17,1,The Weekly Byte,The Weekly Byte,0,0,48,48
+672-mail-correct-17,2,City Runners Club,City Runners Club,0,0,49,49
+672-mail-correct-17,3,Archive,Archive,1,-1,51,46
+672-mail-correct-11,1,The Weekly Byte,The Weekly Byte,0,0,53,53
+672-mail-correct-11,2,City Runners Club,City Runners Club,0,0,54,54
+672-mail-correct-11,3,Archive,Archive,0,0,51,51

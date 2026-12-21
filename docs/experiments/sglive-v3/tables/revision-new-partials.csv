@@ -1,0 +1,305 @@
+voice,case,speech,ms,cost,text,extra
+Moira,0,"Type the name Grace, pick cherry, light the star, then submit the form.",960,31.86,Take the name Grey.,[]
+Moira,0,"Type the name Grace, pick cherry, light the star, then submit the form.",1280,32.85,Like the name Grave.,[]
+Moira,0,"Type the name Grace, pick cherry, light the star, then submit the form.",1600,35.35,Type the name Grace.,"[[80, 'Type the name Grace, pick.', 32.89]]"
+Moira,0,"Type the name Grace, pick cherry, light the star, then submit the form.",1920,34.1,Type the name Grace picture.,"[[80, 'Type the name Grace, pick cherry.', 36.32]]"
+Moira,0,"Type the name Grace, pick cherry, light the star, then submit the form.",2240,35.82,"Type the name Grace, pig cherry.","[[80, 'Type the name Grace, pig cherry.', 35.0]]"
+Moira,0,"Type the name Grace, pick cherry, light the star, then submit the form.",2560,42.36,"Type the name Grace, pig cherry, like.","[[80, 'Type the name Grace, pig cherry, like', 37.62]]"
+Moira,0,"Type the name Grace, pick cherry, light the star, then submit the form.",2880,42.15,"Type the name Grace, pig cherry, like the","[[80, 'Type the name Grace, pig cherry, like the star.', 39.29]]"
+Moira,0,"Type the name Grace, pick cherry, light the star, then submit the form.",3200,39.86,"Type the name Grace, pig cherry, like the star.","[[80, 'Type the name Grace, pig cherry, light the star.', 38.58]]"
+Moira,0,"Type the name Grace, pick cherry, light the star, then submit the form.",3840,45.84,"Type the name Grace, pig cherry, like the star, then.","[[80, 'Type the name Grace, Pig Cherry, Light the Star, then submit.', 44.85]]"
+Moira,0,"Type the name Grace, pick cherry, light the star, then submit the form.",4160,44.97,"Type the name Grace, pig cherry, like the star, then submit.","[[80, 'Type the name Grace, Pig Cherry, Light the Star, then submit the', 47.11]]"
+Moira,0,"Type the name Grace, pick cherry, light the star, then submit the form.",4480,48.82,"Type the name Grace, pig cherry, light the star, then submit the form.","[[80, 'Type the name Grace, Pig Cherry, Light the Star, then submit the form.', 45.21]]"
+Moira,0,"Type the name Grace, pick cherry, light the star, then submit the form.",4800,48.3,"Type the name Grace, pig cherry, like the star, then submit the forum.","[[80, 'Type the name Grace, Pig Cherry, Light the Star, then submit the form.', 44.46]]"
+Moira,1,"Type the name Alex, pick banana, light the star, then submit the form.",320,24.84,T.,[]
+Moira,1,"Type the name Alex, pick banana, light the star, then submit the form.",640,26.42,,[]
+Moira,1,"Type the name Alex, pick banana, light the star, then submit the form.",1280,30.35,Type the name Alex.,"[[80, 'Type the name Alex.', 30.47]]"
+Moira,1,"Type the name Alex, pick banana, light the star, then submit the form.",2240,40.62,Type the name Alex Dig Band.,"[[80, 'Type the name Alex, pick banana.', 34.33]]"
+Moira,1,"Type the name Alex, pick banana, light the star, then submit the form.",2560,41.92,Type the name Alex Dig Bandanda.,"[[80, 'Type the name Alex, pick banana.', 35.49]]"
+Moira,1,"Type the name Alex, pick banana, light the star, then submit the form.",2880,45.26,Type the name Alex Dig Bandanda like,"[[80, 'Type the name Alex, pick banana, like the name.', 41.53]]"
+Moira,1,"Type the name Alex, pick banana, light the star, then submit the form.",3200,45.68,Type the name Alex Dig Bandanda like the,"[[80, 'Type the name Alex, pick banana, like the star.', 39.34]]"
+Moira,1,"Type the name Alex, pick banana, light the star, then submit the form.",3520,43.24,Type the name Alex Dig Bandana Light the Star.,"[[80, 'Type the name Alex, pick banana, light the star.', 39.83]]"
+Moira,1,"Type the name Alex, pick banana, light the star, then submit the form.",3840,45.15,Type the name Alex Dig Bandana Light the Star,"[[80, 'Type the name Alex, pick banana, light the star, then', 44.16]]"
+Moira,1,"Type the name Alex, pick banana, light the star, then submit the form.",4160,48.02,"Type the name Alex, take banana, like the star, then sub.","[[80, 'Type the name Alex, pick banana, light the star, then submit', 44.52]]"
+Moira,1,"Type the name Alex, pick banana, light the star, then submit the form.",4480,50.72,Type the name Alex Dig Bandanda Light the Star then submit the,"[[80, 'Type the name Alex, pick banana, light the star, then submit the form.', 46.2]]"
+Moira,1,"Type the name Alex, pick banana, light the star, then submit the form.",4800,50.07,"Type the name Alex, take banana, light the star, then submit the form.","[[80, 'Type the name Alex, pick banana, light the star, then submit the form.', 45.16]]"
+Moira,1,"Type the name Alex, pick banana, light the star, then submit the form.",5120,51.74,"Type the name Alex Dig Bandanda Light the Star, then submit the form.",[]
+Moira,2,"Open the Newsletters label, then archive all the newsletters.",320,24.86,Open.,[]
+Moira,2,"Open the Newsletters label, then archive all the newsletters.",640,26.91,Open the new,"[[160, 'Open the newsletter.', 29.92]]"
+Moira,2,"Open the Newsletters label, then archive all the newsletters.",960,30.55,Open the newsletter.,"[[160, 'Open the newsletters later.', 33.24]]"
+Moira,2,"Open the Newsletters label, then archive all the newsletters.",1280,33.95,Open the newsletters label.,"[[160, 'Open the newsletters label.', 31.94]]"
+Moira,2,"Open the Newsletters label, then archive all the newsletters.",1920,40.29,"Open the newsletters label, then.","[[160, 'Open the newsletters label, then R', 39.16]]"
+Moira,2,"Open the Newsletters label, then archive all the newsletters.",2240,41.92,"Open the newsletters label, then okay.","[[160, 'Open the newsletters label, then archive.', 40.41]]"
+Moira,2,"Open the Newsletters label, then archive all the newsletters.",2560,39.89,"Open the newsletters label, then archive all.","[[160, 'Open the newsletters label, then archive all the newsletters.', 42.02]]"
+Moira,2,"Open the Newsletters label, then archive all the newsletters.",2880,43.96,"Open the newsletters label, then archive all the newsletters.","[[160, 'Open the newsletters label, then archive all the newsletters.', 41.8]]"
+Moira,3,Open the inbox and archive all the newsletters.,320,24.12,Open.,[]
+Moira,3,Open the inbox and archive all the newsletters.,640,26.33,,[]
+Moira,3,Open the inbox and archive all the newsletters.,960,31.0,Who can be in both?,[]
+Moira,3,Open the inbox and archive all the newsletters.,1280,31.84,Open the inbox and,"[[160, 'Open the inbox and archive.', 31.91]]"
+Moira,3,Open the inbox and archive all the newsletters.,1600,32.92,Open the inbox and archive.,"[[160, 'Open the inbox and archive all the time.', 37.16]]"
+Moira,3,Open the inbox and archive all the newsletters.,1920,34.21,Open the inbox and archive all,"[[160, 'Open the inbox and archive all the new.', 38.03]]"
+Moira,3,Open the inbox and archive all the newsletters.,2240,37.15,Open the inbox and archive all the new.,"[[160, 'Open the inbox and archive all the newsletter.', 37.85]]"
+Moira,3,Open the inbox and archive all the newsletters.,2560,38.02,Open the inbox and archive all the newsletters.,"[[160, 'Open the inbox and archive all the newsletters.', 36.04]]"
+Moira,4,"Type the name Grace Hopper, pick cherry, light the star, then submit the form.",960,32.28,Like the name Grey.,[]
+Moira,4,"Type the name Grace Hopper, pick cherry, light the star, then submit the form.",1280,32.96,Type the name Grace Hub.,"[[80, 'Type the name Grace Hopper.', 32.02]]"
+Moira,4,"Type the name Grace Hopper, pick cherry, light the star, then submit the form.",1600,34.0,Type the name Grace Hopter.,"[[80, 'Type the name Grace Hopper.', 31.35]]"
+Moira,4,"Type the name Grace Hopper, pick cherry, light the star, then submit the form.",1920,35.96,"Type the name Grace Hooker, hey.","[[80, 'Type the name Grace Hopper, Picture.', 35.76]]"
+Moira,4,"Type the name Grace Hopper, pick cherry, light the star, then submit the form.",2240,38.6,Type the name Gracehood or take check,"[[80, 'Type the name Gracehopper, pig cherry.', 37.77]]"
+Moira,4,"Type the name Grace Hopper, pick cherry, light the star, then submit the form.",2560,39.25,Type the name Gracehood or Peg Cherry.,"[[80, 'Type the name Gracehopper, Pig Cherry, Lady.', 41.3]]"
+Moira,4,"Type the name Grace Hopper, pick cherry, light the star, then submit the form.",2880,44.67,"Type the name Gracehopter, peg cherry, like","[[80, 'Type the name Gracehopper, pig cherry, like the', 39.87]]"
+Moira,4,"Type the name Grace Hopper, pick cherry, light the star, then submit the form.",3200,45.93,"Type the name Gracehopper, take cherry, like the stuff.","[[80, 'Type the name Gracehopper, pig cherry, like the star.', 40.55]]"
+Moira,4,"Type the name Grace Hopper, pick cherry, light the star, then submit the form.",3520,42.92,"Type the name Grace Hopter, take cherry, like the star.","[[80, 'Type the name Gracehopper, Pig Cherry, Light the Star.', 42.54]]"
+Moira,4,"Type the name Grace Hopper, pick cherry, light the star, then submit the form.",3840,48.78,"Type the name Grace Hopter, take cherry, like the star, then","[[80, 'Type the name Gracehopper, Pig Cherry, Light the Star, then.', 46.96]]"
+Moira,4,"Type the name Grace Hopper, pick cherry, light the star, then submit the form.",4160,51.5,"Type the name Gracehopper, take cherry, light the star, then subject.","[[80, 'Type the name Gracehopper, Pig Cherry, Light the Star, then submit.', 46.24]]"
+Moira,4,"Type the name Grace Hopper, pick cherry, light the star, then submit the form.",4480,49.26,"Type the name Gracehopper, take cherry, light the star, then submit the","[[80, 'Type the name Gracehopper, Pig Cherry, Light the Star, then submit the form.', 47.21]]"
+Moira,4,"Type the name Grace Hopper, pick cherry, light the star, then submit the form.",4800,49.52,"Type the name Gracehopper, take cherry, light the star, then submit the form.","[[80, 'Type the name Gracehopper, Pig Cherry, Light the Star, then submit the form.', 46.63]]"
+Moira,4,"Type the name Grace Hopper, pick cherry, light the star, then submit the form.",5120,50.07,"Type the name Gracehooder, take cherry, light the star, then submit the form.",[]
+Moira,5,"Type the name Mary Jane, pick banana, light the star, then submit the form.",960,31.05,Take the name Mary.,[]
+Moira,5,"Type the name Mary Jane, pick banana, light the star, then submit the form.",1280,31.48,Take the name Mary J.,[]
+Moira,5,"Type the name Mary Jane, pick banana, light the star, then submit the form.",1600,32.63,Take the name Mary Jane.,[]
+Moira,5,"Type the name Mary Jane, pick banana, light the star, then submit the form.",2560,38.55,"Type the name Mary Jane, pick banana.","[[80, 'Type the name Mary Jane, pig banana, left.', 39.33]]"
+Moira,5,"Type the name Mary Jane, pick banana, light the star, then submit the form.",2880,41.01,"Type the name Mary Jane, pick banana, like","[[80, 'Type the name Mary Jane, pick banana, like the', 41.13]]"
+Moira,5,"Type the name Mary Jane, pick banana, light the star, then submit the form.",3200,43.43,"Type the name Mary Jane, click banana, like the star.","[[80, 'Type the name Mary Jane, pick banana, light the star.', 39.51]]"
+Moira,5,"Type the name Mary Jane, pick banana, light the star, then submit the form.",3840,45.41,"Type the name Mary Jane, click banana, light the star, that","[[80, 'Type the name Mary Jane, pick banana, light the star, then', 44.23]]"
+Moira,5,"Type the name Mary Jane, pick banana, light the star, then submit the form.",4160,54.69,"Type the name Mary Jane, click banana, light the star, then sub-","[[80, 'Type the name Mary Jane, pick banana, light the star, then submit.', 43.42]]"
+Moira,5,"Type the name Mary Jane, pick banana, light the star, then submit the form.",4480,49.35,"Type the name Mary Jane, click banana, light the star, then submit the","[[80, 'Type the name Mary Jane, pick banana, light the star, then submit the form.', 44.97]]"
+Moira,5,"Type the name Mary Jane, pick banana, light the star, then submit the form.",4800,47.62,"Type the name Mary Jane, click banana, light the star, then submit the form.","[[80, 'Type the name Mary Jane, pick banana, light the star, then submit the form.', 45.29]]"
+Moira,6,"Type the name Alexander, pick apple, light the star, then submit the form.",960,31.35,Type the name L.,"[[80, 'Type the name Alexander.', 30.73]]"
+Moira,6,"Type the name Alexander, pick apple, light the star, then submit the form.",1280,32.27,Type the name Alexander.,"[[80, 'Type the name Alexander.', 31.8]]"
+Moira,6,"Type the name Alexander, pick apple, light the star, then submit the form.",1920,34.32,Type the name Alexander,"[[80, 'Type the name Alexander, pig', 33.84]]"
+Moira,6,"Type the name Alexander, pick apple, light the star, then submit the form.",2240,39.16,"Type the name Alexander, click Alexander.","[[80, 'Type the name Alexander, pig apple.', 33.91]]"
+Moira,6,"Type the name Alexander, pick apple, light the star, then submit the form.",2560,36.82,"Type the name Alexander, click Apple.","[[80, 'Type the name Alexander, pig apple.', 34.93]]"
+Moira,6,"Type the name Alexander, pick apple, light the star, then submit the form.",2880,42.73,"Type the name Alexander, click Accle, like","[[80, 'Type the name Alexander, pig apple, like the', 47.23]]"
+Moira,6,"Type the name Alexander, pick apple, light the star, then submit the form.",3200,44.38,"Type the name Alexander, like Accle, like the","[[80, 'Type the name Alexander, pick apple, like the star.', 38.43]]"
+Moira,6,"Type the name Alexander, pick apple, light the star, then submit the form.",3520,41.25,"Type the name Alexander, like Apple, like the star.","[[80, 'Type the name Alexander, pick apple, light the star.', 39.71]]"
+Moira,6,"Type the name Alexander, pick apple, light the star, then submit the form.",4160,49.38,"Type the name Alexander, click Apple, light the star, then supply.","[[80, 'Type the name Alexander, pick Apple, Light the Star, then submit.', 44.08]]"
+Moira,6,"Type the name Alexander, pick apple, light the star, then submit the form.",4480,55.82,"Type the name Alexander, click Accle, Light the Star, then submit the","[[80, 'Type the name Alexander, pick Apple, Light the Star, then submit the form.', 48.29]]"
+Moira,6,"Type the name Alexander, pick apple, light the star, then submit the form.",4800,47.27,"Type the name Alexander, click Apple, light the star, then submit the form.","[[80, 'Type the name Alexander, pick Apple, Light the Star, then submit the form.', 45.2]]"
+Moira,6,"Type the name Alexander, pick apple, light the star, then submit the form.",5120,47.9,"Type the name Alexander, click echo, light the star, then submit the form.",[]
+Moira,7,"Open the project updates folder, then read the latest message.",320,24.99,Open.,[]
+Moira,7,"Open the project updates folder, then read the latest message.",640,28.61,Open the process.,"[[160, 'Open the project.', 29.86]]"
+Moira,7,"Open the project updates folder, then read the latest message.",960,28.12,Open the project.,"[[160, 'Open the project up.', 30.98]]"
+Moira,7,"Open the project updates folder, then read the latest message.",1280,30.59,Open the project up to,"[[160, 'Open the project updates.', 30.6]]"
+Moira,7,"Open the project updates folder, then read the latest message.",1600,31.77,Open the project updates.,"[[160, 'Open the project updates folder.', 33.18]]"
+Moira,7,"Open the project updates folder, then read the latest message.",1920,32.56,Open the project updates folder.,"[[160, 'Open the project updates folder.', 32.35]]"
+Moira,7,"Open the project updates folder, then read the latest message.",2560,41.25,"Open the project updates folder, then re-pide.","[[160, 'Open the project updates folder, then read', 35.74]]"
+Moira,7,"Open the project updates folder, then read the latest message.",2880,39.85,"Open the project updates folder, then read the link.","[[160, 'Open the project updates folder, then read the latest.', 42.34]]"
+Moira,7,"Open the project updates folder, then read the latest message.",3200,39.74,"Open the project updates folder, then read the latest.","[[160, 'Open the project updates folder, then read the latest men.', 41.7]]"
+Moira,7,"Open the project updates folder, then read the latest message.",3520,41.43,"Open the project updates folder, then read the latest message.","[[160, 'Open the project updates folder, then read the latest message.', 41.38]]"
+Moira,8,"Type the name Grace, actually, make that Alice, then pick banana.",960,32.92,Take the name Grey.,[]
+Moira,8,"Type the name Grace, actually, make that Alice, then pick banana.",1280,34.07,Like the name Grave.,[]
+Moira,8,"Type the name Grace, actually, make that Alice, then pick banana.",1600,36.34,Type the name Grace.,"[[80, 'Type the name Grace, act.', 35.23]]"
+Moira,8,"Type the name Grace, actually, make that Alice, then pick banana.",1920,36.82,Like the name Grace actually.,[]
+Moira,8,"Type the name Grace, actually, make that Alice, then pick banana.",2240,35.74,"Like the name Grace, actually.",[]
+Moira,8,"Type the name Grace, actually, make that Alice, then pick banana.",2560,32.75,,[]
+Moira,8,"Type the name Grace, actually, make that Alice, then pick banana.",2880,40.21,"Type the name Grave. Actually, make that ad","[[80, 'Type the name Grace, actually, make that Ali.', 36.48]]"
+Moira,8,"Type the name Grace, actually, make that Alice, then pick banana.",3200,41.94,"Type the name Grave. Actually, make that Alice.","[[80, 'Type the name Grace, actually, make that Alice.', 35.93]]"
+Moira,8,"Type the name Grace, actually, make that Alice, then pick banana.",3520,42.06,"Type the name Grace, actually, make that Alice.","[[80, 'Type the name Grace, actually, make that Alice, then.', 39.68]]"
+Moira,8,"Type the name Grace, actually, make that Alice, then pick banana.",3840,46.63,"Type the name Grace. Actually, make that Alice Gampi.","[[80, 'Type the name Grace, actually, make that Alice, then pick', 40.09]]"
+Moira,8,"Type the name Grace, actually, make that Alice, then pick banana.",4160,48.98,"Type the name Grace, actually, make that Alice, then pick the name.","[[80, 'Type the name Grace, actually, make that Alice, then pick banana.', 42.69]]"
+Moira,8,"Type the name Grace, actually, make that Alice, then pick banana.",4480,45.58,"Type the name Grace, actually, make that Alice, then pick banana.","[[80, 'Type the name Grace, actually, make that Alice, then pick banana.', 41.8]]"
+Moira,9,"Open the inbox, no, open the sent folder, then read the latest message.",320,24.31,Open.,[]
+Moira,9,"Open the inbox, no, open the sent folder, then read the latest message.",640,31.47,Who can be in the world?,[]
+Moira,9,"Open the inbox, no, open the sent folder, then read the latest message.",960,37.8,Open the end of the,"[[160, 'Open the inbox.', 29.67]]"
+Moira,9,"Open the inbox, no, open the sent folder, then read the latest message.",1280,34.01,Open the indoor code.,"[[160, 'Open the inbox.', 31.35]]"
+Moira,9,"Open the inbox, no, open the sent folder, then read the latest message.",1600,36.03,Open the inbox. No.,"[[160, 'Open the inbox, no.', 30.61]]"
+Moira,9,"Open the inbox, no, open the sent folder, then read the latest message.",1920,37.04,Open the indoor c no.,"[[160, 'Open the inbox, no, open-', 34.93]]"
+Moira,9,"Open the inbox, no, open the sent folder, then read the latest message.",2240,39.23,"Open the indoc. No, open.","[[160, 'Open the inbox, no, open the s.', 37.49]]"
+Moira,9,"Open the inbox, no, open the sent folder, then read the latest message.",2560,40.15,"Open the indoc. No, open the sand.","[[160, 'Open the inbox, no, open the sent phone.', 36.55]]"
+Moira,9,"Open the inbox, no, open the sent folder, then read the latest message.",2880,41.77,"Open the indoc. No, open the sand fold.","[[160, 'Open the inbox, no, open the sent folder.', 35.94]]"
+Moira,9,"Open the inbox, no, open the sent folder, then read the latest message.",3200,40.54,"Open the indoc. No, open the send folder.","[[160, 'Open the inbox, no, open the sent folder.', 37.56]]"
+Moira,9,"Open the inbox, no, open the sent folder, then read the latest message.",3520,44.28,"Open the indoc. No, open the send folder, then.","[[160, 'Open the inbox, no, open the sent folder, then read.', 42.21]]"
+Moira,9,"Open the inbox, no, open the sent folder, then read the latest message.",3840,44.24,"Open the indoc, no, open the send folder, then read.","[[160, 'Open the inbox, no, open the sent folder, then read the', 41.86]]"
+Moira,9,"Open the inbox, no, open the sent folder, then read the latest message.",4160,47.08,"Open the indoc, no, open the send folder, then rate the link.","[[160, 'Open the inbox, no, open the sent folder, then read the latest.', 42.87]]"
+Moira,9,"Open the inbox, no, open the sent folder, then read the latest message.",4480,47.23,"Open the indoc, no, open the send folder, then rate the latest.","[[160, 'Open the inbox, no, open the sent folder, then read the latest message.', 45.0]]"
+Moira,9,"Open the inbox, no, open the sent folder, then read the latest message.",4800,48.89,"Open the indoc, no, open the send folder, then rate the latest message.","[[160, 'Open the inbox, no, open the sent folder, then read the latest message.', 45.28]]"
+Moira,9,"Open the inbox, no, open the sent folder, then read the latest message.",5120,45.97,"Open the indoc, no, open the send folder, then read the latest message.",[]
+Moira,10,"Type the name Jack, wait, stop typing.",960,29.48,Type the name just,"[[80, 'Type the name Jack.', 29.79]]"
+Moira,10,"Type the name Jack, wait, stop typing.",1280,34.35,Type the name jacket.,"[[80, 'Type the name Jack.', 33.77]]"
+Moira,10,"Type the name Jack, wait, stop typing.",1600,34.94,Type the name jacket wait,"[[80, 'Type the name Jack, wait.', 30.82]]"
+Moira,10,"Type the name Jack, wait, stop typing.",1920,36.21,Type the name Jack. Wait.,"[[80, 'Type the name Jack, wait, save.', 37.55]]"
+Moira,10,"Type the name Jack, wait, stop typing.",2240,39.61,Type the name Jack Wait.,"[[80, 'Type the name Jack, wait, stop talking.', 37.49]]"
+Moira,10,"Type the name Jack, wait, stop typing.",2560,39.72,"Type the name Jack. Wait, stop typing.","[[80, 'Type the name Jack, wait, stop typing.', 35.18]]"
+Moira,11,"Open the archive folder, stop, do not open it.",320,24.88,Open.,[]
+Moira,11,"Open the archive folder, stop, do not open it.",640,35.25,Open the,[]
+Moira,11,"Open the archive folder, stop, do not open it.",960,28.27,Open the archive.,"[[160, 'Open the archive phone.', 31.61]]"
+Moira,11,"Open the archive folder, stop, do not open it.",1280,31.51,Open the archive phone.,"[[160, 'Open the archive folder.', 28.81]]"
+Moira,11,"Open the archive folder, stop, do not open it.",1600,30.1,Open the archive folder.,"[[160, 'Open the archive folder.', 31.34]]"
+Moira,11,"Open the archive folder, stop, do not open it.",2880,38.55,Open the archive folder. Up do not,"[[160, 'Open the archive folder, stop, do not open', 38.51]]"
+Moira,11,"Open the archive folder, stop, do not open it.",3200,42.89,Open the archive folder. Do not open the floor.,"[[160, 'Open the archive folder, stop, do not open it.', 36.84]]"
+Moira,11,"Open the archive folder, stop, do not open it.",3520,39.79,"Open the archive folder. Bob, do not open it.",[]
+Moira,12,Do not type the name Grace. Read the name already in the field.,320,24.16,No.,[]
+Moira,12,Do not type the name Grace. Read the name already in the field.,640,27.11,Do not type.,[]
+Moira,12,Do not type the name Grace. Read the name already in the field.,960,29.62,Do not type the name.,"[[80, 'Do not type the name.', 30.94]]"
+Moira,12,Do not type the name Grace. Read the name already in the field.,1280,34.16,Do not type the name Graham.,"[[80, 'Do not type the name Grey.', 31.29]]"
+Moira,12,Do not type the name Grace. Read the name already in the field.,1600,32.78,Do not type the name Gray.,"[[80, 'Do not type the name Grace.', 29.64]]"
+Moira,12,Do not type the name Grace. Read the name already in the field.,1920,35.12,Do not type the name Grey.,"[[80, 'Do not type the name Grace.', 33.99]]"
+Moira,12,Do not type the name Grace. Read the name already in the field.,2240,35.49,Do not type the name great. Read.,"[[80, 'Do not type the name Grace, read the name.', 38.11]]"
+Moira,12,Do not type the name Grace. Read the name already in the field.,2560,40.39,Do not type the name great. Read the name.,"[[80, 'Do not type the name Grace, read the name of the name.', 41.01]]"
+Moira,12,Do not type the name Grace. Read the name already in the field.,2880,41.0,Do not type the name great. Read the name already.,"[[80, 'Do not type the name Grace, read the name already.', 37.36]]"
+Moira,12,Do not type the name Grace. Read the name already in the field.,3200,44.66,Do not type the name great. Read the name already in the,"[[80, 'Do not type the name Grace, read the name already in the', 49.37]]"
+Moira,12,Do not type the name Grace. Read the name already in the field.,3520,44.38,Do not type the name grave. Read the name already in the feed.,"[[80, 'Do not type the name Grace, read the name already in the field.', 40.88]]"
+Moira,12,Do not type the name Grace. Read the name already in the field.,3840,42.59,"Do not type the name grave, read the name already in the field.","[[80, 'Do not type the name Grace, read the name already in the field.', 41.07]]"
+Moira,13,"Before you open the inbox, ask me first.",320,25.8,Before,[]
+Moira,13,"Before you open the inbox, ask me first.",640,26.89,Before you,[]
+Moira,13,"Before you open the inbox, ask me first.",960,38.37,Before you open the,[]
+Moira,13,"Before you open the inbox, ask me first.",1280,33.73,Before you open the inner,"[[160, 'Before you open the inbox.', 32.27]]"
+Moira,13,"Before you open the inbox, ask me first.",1600,32.29,Before you open the inbox.,"[[160, 'Before you open the inbox.', 33.36]]"
+Moira,13,"Before you open the inbox, ask me first.",2560,40.06,"Before you open the inbox, ask me for","[[160, 'Before you open the inbox, ask me first.', 34.72]]"
+Moira,13,"Before you open the inbox, ask me first.",2880,36.16,"Before you open the inbox, ask me first.","[[160, 'Before you open the inbox, ask me first.', 35.08]]"
+Tessa,0,"Type the name Grace, pick cherry, light the star, then submit the form.",320,24.78,Like,[]
+Tessa,0,"Type the name Grace, pick cherry, light the star, then submit the form.",640,29.22,Like the name.,[]
+Tessa,0,"Type the name Grace, pick cherry, light the star, then submit the form.",1280,33.05,Like the name Grace.,[]
+Tessa,0,"Type the name Grace, pick cherry, light the star, then submit the form.",1920,35.56,"Type the name Grace, picture.","[[80, 'Type the name Grace, picture.', 36.16]]"
+Tessa,0,"Type the name Grace, pick cherry, light the star, then submit the form.",2240,37.65,"Like the name Grace, big cherry.",[]
+Tessa,0,"Type the name Grace, pick cherry, light the star, then submit the form.",2560,31.51,,[]
+Tessa,0,"Type the name Grace, pick cherry, light the star, then submit the form.",2880,42.54,"Like the name Grace, big cherry.",[]
+Tessa,0,"Type the name Grace, pick cherry, light the star, then submit the form.",3200,42.9,"Type the name Grace, big cherry, like the star.","[[80, 'Type the name Grace, picturey, like the star.', 38.89]]"
+Tessa,0,"Type the name Grace, pick cherry, light the star, then submit the form.",3840,46.23,"Type the name Grace, big cherry, like the star, then","[[80, 'Type the name Grace, picturey, like the star, then subject.', 47.14]]"
+Tessa,0,"Type the name Grace, pick cherry, light the star, then submit the form.",4160,48.8,"Type the name Grace, big cherry, like the star, then support.","[[80, 'Type the name Grace, Picchery, Light the Star, then submit.', 44.69]]"
+Tessa,0,"Type the name Grace, pick cherry, light the star, then submit the form.",4480,48.27,"Type the name Grace, picture, like the star, then submit the","[[80, 'Type the name Grace, Picchery, Light the Star, then submit the form.', 47.64]]"
+Tessa,0,"Type the name Grace, pick cherry, light the star, then submit the form.",4800,50.69,"Type the name Grace, picture, like the star, then submit the full.","[[80, 'Type the name Grace, Picchery, like the star, then submit the form.', 45.19]]"
+Tessa,1,"Type the name Alex, pick banana, light the star, then submit the form.",320,24.94,Like,[]
+Tessa,1,"Type the name Alex, pick banana, light the star, then submit the form.",640,29.59,Like the name.,[]
+Tessa,1,"Type the name Alex, pick banana, light the star, then submit the form.",960,33.11,Like the name Ellie.,[]
+Tessa,1,"Type the name Alex, pick banana, light the star, then submit the form.",1280,35.11,Like the name Alex.,[]
+Tessa,1,"Type the name Alex, pick banana, light the star, then submit the form.",1600,36.14,Yeah.,[]
+Tessa,1,"Type the name Alex, pick banana, light the star, then submit the form.",1920,44.67,Like the name Alexander.,[]
+Tessa,1,"Type the name Alex, pick banana, light the star, then submit the form.",2240,37.97,,[]
+Tessa,1,"Type the name Alex, pick banana, light the star, then submit the form.",2560,47.7,Try the name Alex an honor.,[]
+Tessa,1,"Type the name Alex, pick banana, light the star, then submit the form.",2880,37.69,,[]
+Tessa,1,"Type the name Alex, pick banana, light the star, then submit the form.",3520,52.11,"The name Alex, like an honor, like the star.",[]
+Tessa,1,"Type the name Alex, pick banana, light the star, then submit the form.",3840,41.76,,[]
+Tessa,1,"Type the name Alex, pick banana, light the star, then submit the form.",4480,54.32,"Type the name Alex, make an honor, like the star, then submit.","[[80, 'Type the name Alex, pick banana, light the star, then submit the', 45.6]]"
+Tessa,1,"Type the name Alex, pick banana, light the star, then submit the form.",4800,50.27,"Type the name Alex, make the nana, like the star, then submit the form.","[[80, 'Type the name Alex, pick banana, light the star, then submit the form.', 45.82]]"
+Tessa,2,"Open the Newsletters label, then archive all the newsletters.",320,24.18,Open.,[]
+Tessa,2,"Open the Newsletters label, then archive all the newsletters.",640,28.77,Open the new.,"[[160, 'Open the newsletter.', 29.14]]"
+Tessa,2,"Open the Newsletters label, then archive all the newsletters.",960,31.5,Open the newsletter.,"[[160, 'Open the newsletters.', 31.5]]"
+Tessa,2,"Open the Newsletters label, then archive all the newsletters.",1280,26.73,,[]
+Tessa,2,"Open the Newsletters label, then archive all the newsletters.",1600,37.36,Open the newsletters label.,"[[160, 'Open the newsletters label.', 31.99]]"
+Tessa,2,"Open the Newsletters label, then archive all the newsletters.",1920,34.28,Open the news lectures label.,"[[160, 'Open the newsletters label, this', 35.16]]"
+Tessa,2,"Open the Newsletters label, then archive all the newsletters.",2240,39.16,"Open the newsletters label, then.","[[160, 'Open the newsletters label, then are', 36.97]]"
+Tessa,2,"Open the Newsletters label, then archive all the newsletters.",2560,39.86,"Open the newsletters label, then it","[[160, 'Open the newsletters label, then archive.', 37.22]]"
+Tessa,2,"Open the Newsletters label, then archive all the newsletters.",2880,41.55,"Open the newsletters label, then archive.","[[160, 'Open the newsletters label, then archive all', 39.22]]"
+Tessa,2,"Open the Newsletters label, then archive all the newsletters.",3200,41.98,"Open the newsletters label, then archive all the news.","[[160, 'Open the newsletters label, then archive all the newsletters.', 42.57]]"
+Tessa,2,"Open the Newsletters label, then archive all the newsletters.",3520,45.38,"Open the newsletters label, then archive all the newsletters.","[[160, 'Open the newsletters label, then archive all the newsletters.', 43.58]]"
+Tessa,3,Open the inbox and archive all the newsletters.,320,24.28,Open.,[]
+Tessa,3,Open the inbox and archive all the newsletters.,640,34.56,It can be in the,[]
+Tessa,3,Open the inbox and archive all the newsletters.,960,28.71,,[]
+Tessa,3,Open the inbox and archive all the newsletters.,1280,32.24,Open the inbox and,"[[160, ""Open the inbox and I'll be able to do it."", 40.09]]"
+Tessa,3,Open the inbox and archive all the newsletters.,1600,35.46,Open the inbox and all cut.,"[[160, 'Open the inbox and archive.', 34.39]]"
+Tessa,3,Open the inbox and archive all the newsletters.,1920,38.27,Open the inbox and archive all.,"[[160, 'Open the inbox and archive all the', 43.64]]"
+Tessa,3,Open the inbox and archive all the newsletters.,2240,40.16,Open the inbox and archive or the new.,"[[160, 'Open the inbox and archive all the news.', 37.54]]"
+Tessa,3,Open the inbox and archive all the newsletters.,2560,40.08,Open the inbox and archive all the newsletter.,"[[160, 'Open the inbox and archive all the newsletters.', 37.38]]"
+Tessa,3,Open the inbox and archive all the newsletters.,2880,38.16,Open the inbox and archive all the newsletters.,"[[160, 'Open the inbox and archive all the newsletters.', 36.57]]"
+Tessa,4,"Type the name Grace Hopper, pick cherry, light the star, then submit the form.",320,25.37,Time.,[]
+Tessa,4,"Type the name Grace Hopper, pick cherry, light the star, then submit the form.",640,26.79,,[]
+Tessa,4,"Type the name Grace Hopper, pick cherry, light the star, then submit the form.",1920,36.67,Cite the name Grace Hawker?,[]
+Tessa,4,"Type the name Grace Hopper, pick cherry, light the star, then submit the form.",2240,33.07,,[]
+Tessa,4,"Type the name Grace Hopper, pick cherry, light the star, then submit the form.",2560,40.55,"Type the name Grace Hawker, then Cherry.","[[80, 'Type the name Grace Hopper, Picchery.', 39.34]]"
+Tessa,4,"Type the name Grace Hopper, pick cherry, light the star, then submit the form.",2880,44.49,"Type the name Grace Hawker, then Cherry, L.","[[80, 'Type the name Grace Hopper, picturey, like.', 42.08]]"
+Tessa,4,"Type the name Grace Hopper, pick cherry, light the star, then submit the form.",3200,46.72,"Type the name Grace Hawker, then Cherry, like the","[[80, 'Type the name Grace Hopper, picturey, like the style.', 44.4]]"
+Tessa,4,"Type the name Grace Hopper, pick cherry, light the star, then submit the form.",3520,46.0,"Type the name Gracehawker, and Cherry, like the star.","[[80, 'Type the name Grace Hopper, picturey, light the star.', 41.36]]"
+Tessa,4,"Type the name Grace Hopper, pick cherry, light the star, then submit the form.",4160,49.21,"Type the name Gracehawker, then Cherry, like the star, then","[[80, 'Type the name Grace Hopper, picturey, light the star, then sort of', 48.17]]"
+Tessa,4,"Type the name Grace Hopper, pick cherry, light the star, then submit the form.",4480,49.1,"Type the name Gracehawker, then Cherry, Light the Star, then Support.","[[80, 'Type the name Grace Hopper, Picchery, Light the Star, then submit.', 47.92]]"
+Tessa,4,"Type the name Grace Hopper, pick cherry, light the star, then submit the form.",4800,48.99,"Type the name Grace Hawker, then Cherry, like the star, then submit the","[[80, 'Type the name Grace Hopper, Picchery, Light the Star, then submit the form.', 50.36]]"
+Tessa,4,"Type the name Grace Hopper, pick cherry, light the star, then submit the form.",5120,51.24,"Type the name Gracehow, then Cherry, like the star, then submit the form.","[[80, 'Type the name Grace Hopper, Picchery, Light the Star, then submit the form.', 49.23]]"
+Tessa,5,"Type the name Mary Jane, pick banana, light the star, then submit the form.",320,24.86,Time.,[]
+Tessa,5,"Type the name Mary Jane, pick banana, light the star, then submit the form.",640,26.43,,[]
+Tessa,5,"Type the name Mary Jane, pick banana, light the star, then submit the form.",1600,32.62,Type the name Mary Jane.,"[[80, 'Type the name Mary Jane.', 32.76]]"
+Tessa,5,"Type the name Mary Jane, pick banana, light the star, then submit the form.",1920,37.57,"Type the name Mary Jane, and","[[80, 'Type the name Mary Jane, pig.', 36.4]]"
+Tessa,5,"Type the name Mary Jane, pick banana, light the star, then submit the form.",2240,39.56,"Type the name Mary Jane, take the name.","[[80, 'Type the name Mary Jane, pick banana.', 38.88]]"
+Tessa,5,"Type the name Mary Jane, pick banana, light the star, then submit the form.",2560,41.37,"Type the name Mary Jane, pink banana.","[[80, 'Type the name Mary Jane, pig banana.', 36.22]]"
+Tessa,5,"Type the name Mary Jane, pick banana, light the star, then submit the form.",2880,44.98,"Type the name Mary Jane, pick banana, no.","[[80, 'Type the name Mary Jane Pig Banana Lion.', 42.08]]"
+Tessa,5,"Type the name Mary Jane, pick banana, light the star, then submit the form.",3200,48.08,"Type the name Mary Jane, paint banana, like the name.","[[80, 'Type the name Mary Jane, pick banana, like the', 42.65]]"
+Tessa,5,"Type the name Mary Jane, pick banana, light the star, then submit the form.",3520,45.31,"Type the name Mary Jang, pink banana, like the star.","[[80, 'Type the name Mary Jane, pick banana, like the star.', 39.82]]"
+Tessa,5,"Type the name Mary Jane, pick banana, light the star, then submit the form.",3840,43.5,"Type the name Mary Jang, pink banana, light the star.","[[80, 'Type the name Mary Jane, pick banana, light the star.', 41.77]]"
+Tessa,5,"Type the name Mary Jane, pick banana, light the star, then submit the form.",4160,49.77,"Type the name Mary Jang, pink banana, light the star, name.","[[80, 'Type the name Mary Jane, pick banana, light the star, then', 44.66]]"
+Tessa,5,"Type the name Mary Jane, pick banana, light the star, then submit the form.",4480,51.55,"Type the name Mary Jang, pink banana, light the star, then supply.","[[80, 'Type the name Mary Jane, pick banana, light the star, then submit.', 44.03]]"
+Tessa,5,"Type the name Mary Jane, pick banana, light the star, then submit the form.",4800,51.61,"Type the name Mary Jane, paint banana, light the star, then submit the.","[[80, 'Type the name Mary Jane, pick banana, light the star, then submit the free.', 47.67]]"
+Tessa,5,"Type the name Mary Jane, pick banana, light the star, then submit the form.",5120,49.8,"Type the name Mary Jane, paint banana, light the star, then submit the form.","[[80, 'Type the name Mary Jane, pick banana, light the star, then submit the form.', 46.2]]"
+Tessa,6,"Type the name Alexander, pick apple, light the star, then submit the form.",320,24.8,Time.,[]
+Tessa,6,"Type the name Alexander, pick apple, light the star, then submit the form.",640,29.29,Like the name.,[]
+Tessa,6,"Type the name Alexander, pick apple, light the star, then submit the form.",960,27.31,,[]
+Tessa,6,"Type the name Alexander, pick apple, light the star, then submit the form.",1280,32.03,Type the name Alexander,"[[80, 'Type the name Alexander.', 32.02]]"
+Tessa,6,"Type the name Alexander, pick apple, light the star, then submit the form.",1600,33.15,Type the name Alexander.,"[[80, 'Type the name Alexander.', 31.24]]"
+Tessa,6,"Type the name Alexander, pick apple, light the star, then submit the form.",2240,38.51,Type the name Alexander okay.,"[[80, 'Type the name Alexander, pick apple.', 34.93]]"
+Tessa,6,"Type the name Alexander, pick apple, light the star, then submit the form.",2560,40.3,Type the name Alexander.,"[[80, 'Type the name Alexander Pick Apple.', 38.17]]"
+Tessa,6,"Type the name Alexander, pick apple, light the star, then submit the form.",2880,44.13,Type the name Alexander Capital like,"[[80, 'Type the name Alexander Pick Apple Light.', 40.31]]"
+Tessa,6,"Type the name Alexander, pick apple, light the star, then submit the form.",3200,42.39,Type the name Alexander like this.,"[[80, 'Type the name Alexander, pick Apple, like the star.', 39.96]]"
+Tessa,6,"Type the name Alexander, pick apple, light the star, then submit the form.",3520,44.39,Type the name Alexander like the star.,"[[80, 'Type the name Alexander, pick Apple, light the star.', 39.78]]"
+Tessa,6,"Type the name Alexander, pick apple, light the star, then submit the form.",4160,49.32,Type the name Alexander Capital Like the Star.,"[[80, 'Type the name Alexander, pick Apple, light the star, then subject.', 46.87]]"
+Tessa,6,"Type the name Alexander, pick apple, light the star, then submit the form.",4480,49.22,"Type the name Alexander and Capital, like the star, names of men.","[[80, 'Type the name Alexander, pick Apple, Light the Star, then submit the', 46.61]]"
+Tessa,6,"Type the name Alexander, pick apple, light the star, then submit the form.",4800,52.66,Type the name Alexander Capital Light the Star and submit the phone.,"[[80, 'Type the name Alexander, pick Apple, Light the Star, then submit the form.', 46.28]]"
+Tessa,6,"Type the name Alexander, pick apple, light the star, then submit the form.",5120,49.65,"Type the name Alexander, a capital, like the star, then submit the form.","[[80, 'Type the name Alexander, pick Apple, Light the Star, then submit the form.', 46.08]]"
+Tessa,7,"Open the project updates folder, then read the latest message.",320,24.23,Open.,[]
+Tessa,7,"Open the project updates folder, then read the latest message.",640,29.27,Open the process.,"[[160, 'Open the project.', 29.02]]"
+Tessa,7,"Open the project updates folder, then read the latest message.",960,29.79,Open the project.,"[[160, 'Open the project up.', 30.82]]"
+Tessa,7,"Open the project updates folder, then read the latest message.",1280,32.09,Open the project up.,"[[160, 'Open the project update.', 30.73]]"
+Tessa,7,"Open the project updates folder, then read the latest message.",1600,32.85,Open the project updates.,"[[160, 'Open the project updates fold.', 34.88]]"
+Tessa,7,"Open the project updates folder, then read the latest message.",1920,43.28,Open the project updates from the,"[[160, 'Open the project updates folder.', 32.63]]"
+Tessa,7,"Open the project updates folder, then read the latest message.",2240,36.82,Open the project updates for order.,"[[160, 'Open the project updates folder.', 33.36]]"
+Tessa,7,"Open the project updates folder, then read the latest message.",2560,38.66,Open the project updates folder.,"[[160, 'Open the project updates folder, then', 36.71]]"
+Tessa,7,"Open the project updates folder, then read the latest message.",2880,41.71,"Open the project updates folder, then read.","[[160, 'Open the project updates folder, then read the', 38.87]]"
+Tessa,7,"Open the project updates folder, then read the latest message.",3200,46.06,"Open the project updates folder, then read the next.","[[160, 'Open the project updates folder, then read the latest.', 42.16]]"
+Tessa,7,"Open the project updates folder, then read the latest message.",3520,44.57,"Open the project updates for order, then read the latest.","[[160, 'Open the project updates folder, then read the latest menu.', 40.88]]"
+Tessa,7,"Open the project updates folder, then read the latest message.",3840,47.23,"Open the project updates for order, then read the latest message.","[[160, 'Open the project updates folder, then read the latest message.', 41.03]]"
+Tessa,8,"Type the name Grace, actually, make that Alice, then pick banana.",320,25.14,Like,[]
+Tessa,8,"Type the name Grace, actually, make that Alice, then pick banana.",640,29.96,Like the name.,[]
+Tessa,8,"Type the name Grace, actually, make that Alice, then pick banana.",1280,33.0,Like the name Grace.,[]
+Tessa,8,"Type the name Grace, actually, make that Alice, then pick banana.",1920,32.63,,[]
+Tessa,8,"Type the name Grace, actually, make that Alice, then pick banana.",2240,38.87,"Like the name Grace, actually.",[]
+Tessa,8,"Type the name Grace, actually, make that Alice, then pick banana.",2560,34.38,,[]
+Tessa,8,"Type the name Grace, actually, make that Alice, then pick banana.",3520,41.42,"Type the name Grace. Actually, make that Alice.","[[80, 'Type the name Grace, actually, make that Alice.', 38.24]]"
+Tessa,8,"Type the name Grace, actually, make that Alice, then pick banana.",3840,45.37,"Type the name Grace, actually, make that Alice, then.","[[80, 'Type the name Grace, actually, make that Alice, then', 39.02]]"
+Tessa,8,"Type the name Grace, actually, make that Alice, then pick banana.",4160,49.35,"Type the name Grace, actually, make that Alice, then pick up the first one.","[[80, 'Type the name Grace, actually, make that Alice, then pick the name.', 42.55]]"
+Tessa,8,"Type the name Grace, actually, make that Alice, then pick banana.",4480,48.11,"Type the name Grace, actually, make that Alice, then pick the name.","[[80, 'Type the name Grace, actually, make that Alice, then pick banana.', 41.96]]"
+Tessa,8,"Type the name Grace, actually, make that Alice, then pick banana.",4800,45.85,"Type the name Grace, actually, make that Alice, then pick banana.","[[80, 'Type the name Grace, actually, make that Alice, then pick banana.', 44.15]]"
+Tessa,9,"Open the inbox, no, open the sent folder, then read the latest message.",320,24.57,Open.,[]
+Tessa,9,"Open the inbox, no, open the sent folder, then read the latest message.",640,29.68,It can be in the right.,[]
+Tessa,9,"Open the inbox, no, open the sent folder, then read the latest message.",960,29.83,It can be in the,[]
+Tessa,9,"Open the inbox, no, open the sent folder, then read the latest message.",1600,34.4,Open the airbox.,"[[160, 'Open the inbox, no.', 31.4]]"
+Tessa,9,"Open the inbox, no, open the sent folder, then read the latest message.",1920,34.02,Open the airbox? No.,"[[160, 'Open the inbox, no, open.', 36.27]]"
+Tessa,9,"Open the inbox, no, open the sent folder, then read the latest message.",2240,38.03,"Open the airbox. No, open.","[[160, 'Open the inbox, no, open the', 35.93]]"
+Tessa,9,"Open the inbox, no, open the sent folder, then read the latest message.",2560,37.76,"Open the inbox. No, open the scene.","[[160, 'Open the inbox, no, open the sent file.', 37.41]]"
+Tessa,9,"Open the inbox, no, open the sent folder, then read the latest message.",2880,38.95,"Open the inbox. No, open the send phone.","[[160, 'Open the inbox, no, open the sent fold.', 36.39]]"
+Tessa,9,"Open the inbox, no, open the sent folder, then read the latest message.",3200,39.99,"Open the inbox, no, open the send folder.","[[160, 'Open the inbox, no, open the sent folder.', 36.81]]"
+Tessa,9,"Open the inbox, no, open the sent folder, then read the latest message.",3520,38.81,"Open the inbox. No, open the send folder.","[[160, 'Open the inbox, no, open the sent folder, then.', 40.74]]"
+Tessa,9,"Open the inbox, no, open the sent folder, then read the latest message.",3840,42.09,"Open the inbox, no, open the send folder, then","[[160, 'Open the inbox, no, open the sent folder, then read.', 42.68]]"
+Tessa,9,"Open the inbox, no, open the sent folder, then read the latest message.",4160,42.96,"Open the inbox, no, open the send folder, then read.","[[160, 'Open the inbox, no, open the sent folder, then read the link.', 44.4]]"
+Tessa,9,"Open the inbox, no, open the sent folder, then read the latest message.",4480,46.35,"Open the inbox, no, open the sent folder, then read the late.","[[160, 'Open the inbox, no, open the sent folder, then read the latest.', 43.24]]"
+Tessa,9,"Open the inbox, no, open the sent folder, then read the latest message.",4800,48.28,"Open the inbox, no, open the sent folder, then read the latest.","[[160, 'Open the inbox, no, open the sent folder, then read the latest message.', 46.11]]"
+Tessa,9,"Open the inbox, no, open the sent folder, then read the latest message.",5120,48.67,"Open the inbox, no, open the send folder, then read the latest message.","[[160, 'Open the inbox, no, open the sent folder, then read the latest message.', 45.85]]"
+Tessa,9,"Open the inbox, no, open the sent folder, then read the latest message.",5440,48.69,"Open the index, no, open the send folder, then read the latest message.",[]
+Tessa,10,"Type the name Jack, wait, stop typing.",320,24.97,Like,[]
+Tessa,10,"Type the name Jack, wait, stop typing.",640,29.1,Like the name.,[]
+Tessa,10,"Type the name Jack, wait, stop typing.",960,30.28,Like the name Jack.,[]
+Tessa,10,"Type the name Jack, wait, stop typing.",1600,33.31,Type the name Jack.,"[[80, 'Type the name Jack, wait.', 35.72]]"
+Tessa,10,"Type the name Jack, wait, stop typing.",1920,33.4,Fight the name Jack.,[]
+Tessa,10,"Type the name Jack, wait, stop typing.",2240,37.65,Type the name Jack. Wait.,"[[80, 'Type the name Jack, wait stop typing.', 35.96]]"
+Tessa,10,"Type the name Jack, wait, stop typing.",2560,37.39,"Type the name Jack. Wait, stop typing.","[[80, 'Type the name Jack, wait stop typing.', 36.46]]"
+Tessa,11,"Open the archive folder, stop, do not open it.",320,24.19,Open.,[]
+Tessa,11,"Open the archive folder, stop, do not open it.",640,28.91,Open the eye.,"[[160, 'Open the arc.', 27.95]]"
+Tessa,11,"Open the archive folder, stop, do not open it.",960,29.93,Open the archive.,"[[160, 'Open the archives.', 30.86]]"
+Tessa,11,"Open the archive folder, stop, do not open it.",1280,33.04,Open the archive file.,"[[160, 'Open the archive fold.', 32.02]]"
+Tessa,11,"Open the archive folder, stop, do not open it.",1600,31.6,Open the archive folder.,"[[160, 'Open the archive folder.', 30.76]]"
+Tessa,11,"Open the archive folder, stop, do not open it.",2560,34.54,Open the archive folder. Stop.,"[[160, 'Open the archive folder, stop, do', 33.83]]"
+Tessa,11,"Open the archive folder, stop, do not open it.",2880,38.49,Open the archive folder. Stop doing,"[[160, 'Open the archive folder, stop, do not', 34.79]]"
+Tessa,11,"Open the archive folder, stop, do not open it.",3200,41.72,Open the archive folder. Stop. Do not,"[[160, 'Open the archive folder, stop, do not open.', 37.48]]"
+Tessa,11,"Open the archive folder, stop, do not open it.",3520,41.26,Open the archive folder. Stop. Do not open,"[[160, 'Open the archive folder, stop, do not open it.', 37.17]]"
+Tessa,11,"Open the archive folder, stop, do not open it.",3840,39.74,Open the archive folder. Stop. Do not open it.,[]
+Tessa,12,Do not type the name Grace. Read the name already in the field.,1280,32.59,Do not like the name.,[]
+Tessa,12,Do not type the name Grace. Read the name already in the field.,1600,32.15,Do not like the name Grace.,[]
+Tessa,12,Do not type the name Grace. Read the name already in the field.,2240,37.26,"Do not like the name Grace, Ray.",[]
+Tessa,12,Do not type the name Grace. Read the name already in the field.,2560,37.78,"Do not take the name Grace, read the name Grace.",[]
+Tessa,12,Do not type the name Grace. Read the name already in the field.,2880,40.5,"Do not take the name Grace, read the name already.",[]
+Tessa,12,Do not type the name Grace. Read the name already in the field.,3200,40.74,Do not take the name Grace. Read the name already.,[]
+Tessa,12,Do not type the name Grace. Read the name already in the field.,3520,46.04,Do not like the name Grace. Write the name already in the floor.,[]
+Tessa,12,Do not type the name Grace. Read the name already in the field.,3840,43.51,"Do not like the name Grace, read the name already in the field.",[]
+Tessa,13,"Before you open the inbox, ask me first.",320,25.24,Yeah.,[]
+Tessa,13,"Before you open the inbox, ask me first.",640,30.58,Before you and the other.,[]
+Tessa,13,"Before you open the inbox, ask me first.",960,30.72,Before you open,[]
+Tessa,13,"Before you open the inbox, ask me first.",1280,34.15,Before you open the inner,"[[160, 'Before you open the inbox.', 33.33]]"
+Tessa,13,"Before you open the inbox, ask me first.",1600,34.86,Before you open the inbox.,"[[160, 'Before you open the inbox.', 33.23]]"
+Tessa,13,"Before you open the inbox, ask me first.",2240,36.95,"Before you open the inbox, ask.","[[160, 'Before you open the inbox, ask me first.', 38.27]]"
+Tessa,13,"Before you open the inbox, ask me first.",2560,36.73,"Before you open the inbox, ask me first.","[[160, 'Before you open the inbox, ask me first.', 35.4]]"

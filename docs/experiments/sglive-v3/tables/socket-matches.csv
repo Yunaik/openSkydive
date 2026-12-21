@@ -1,0 +1,29 @@
+id,task,passed,end,socket_s,pipe_s,requests,equal,images_equal,decisions_mean_ms,confirmation_ms,routes
+672-mail-12,mail,True,Done.,2.235,2.214,4,True,True,602.15,402.82,direct/direct/direct/direct
+672-mail-correct-8,mail-correct,True,Done.,6.954,6.963,5,True,True,1533.27,782.75,direct/schema/schema/schema/schema
+672-mail-0,mail,True,Done.,2.231,2.217,4,True,True,599.56,402.08,direct/direct/direct/direct
+672-form-18,form,True,Done.,2.834,2.809,5,True,True,598.22,408.5,direct/direct/direct/direct/direct
+672-mail-correct-16,mail-correct,True,Done.,6.065,6.081,5,True,True,1311.45,780.0,direct/schema/schema/schema/schema
+672-mail-correct-6,mail-correct,True,Done.,5.914,5.941,5,True,True,1273.61,780.46,direct/schema/schema/schema/schema
+672-mail-2,mail,True,Done.,2.273,2.267,4,True,True,612.99,403.65,direct/direct/direct/direct
+672-form-20,form,True,Done.,2.897,2.895,5,True,True,613.93,408.66,direct/direct/direct/direct/direct
+672-mail-correct-10,mail-correct,True,Done.,6.04,6.037,5,True,True,1304.66,781.83,direct/schema/schema/schema/schema
+672-mail-4,mail,True,Done.,2.23,2.228,4,True,True,598.94,402.5,direct/direct/direct/direct
+672-form-22,form,True,Done.,2.883,2.853,5,True,True,610.33,409.58,direct/direct/direct/direct/direct
+672-mail-14,mail,True,Done.,2.236,2.208,4,True,True,601.37,402.62,direct/direct/direct/direct
+672-mail-correct-9,mail-correct,True,Done.,6.032,6.071,5,True,True,1303.61,780.46,direct/schema/schema/schema/schema
+672-mail-13,mail,True,Done.,2.23,2.215,4,True,True,598.8,402.9,direct/direct/direct/direct
+672-mail-1,mail,True,Done.,2.277,2.251,4,True,True,614.54,403.62,direct/direct/direct/direct
+672-mail-correct-7,mail-correct,True,Done.,5.79,5.765,5,True,True,1242.18,782.64,direct/schema/schema/schema/schema
+672-mail-correct-17,mail-correct,True,Done.,5.737,5.747,5,True,True,1229.57,781.55,direct/schema/schema/schema/schema
+672-mail-3,mail,True,Done.,2.226,2.216,4,True,True,598.41,403.19,direct/direct/direct/direct
+672-mail-5,mail,True,Done.,2.236,2.228,4,True,True,601.4,402.16,direct/direct/direct/direct
+672-mail-correct-11,mail-correct,True,Done.,6.023,6.022,5,True,True,1300.56,781.78,direct/schema/schema/schema/schema
+672-mail-15,mail,True,Done.,2.23,2.215,4,True,True,599.62,402.66,direct/direct/direct/direct
+672-form-19,form,True,Done.,2.846,2.823,5,True,True,601.9,408.7,direct/direct/direct/direct/direct
+672-form-21,form,True,Done.,2.852,2.821,5,True,True,602.95,409.75,direct/direct/direct/direct/direct
+672-form-23,form,True,Done.,2.881,2.858,5,True,True,609.88,409.58,direct/direct/direct/direct/direct
+672-negative-0,negative,False,The visible names and completed count did not confirm the revised request.,5.935,5.94,5,True,True,1279.76,781.21,direct/schema/schema/schema/schema
+672-negative-1,negative,False,The visible names and completed count did not confirm the revised request.,6.04,6.037,5,True,True,1306.62,781.17,direct/schema/schema/schema/schema
+672-negative-2,negative,False,The visible names and completed count did not confirm the revised request.,5.985,5.974,5,True,True,1274.32,852.91,direct/schema/schema/schema/schema
+672-negative-3,negative,False,The visible names and completed count did not confirm the revised request.,6.19,6.176,5,True,True,1308.34,923.75,direct/schema/schema/schema/schema

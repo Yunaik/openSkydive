@@ -1,0 +1,7 @@
+id,request,sha,route,ok,end,expected_pass,control,experiment,control_ms,trial_ms,tokens,generated,original_count,control_total,trial_total
+672-warmup-12,1,b0b38d359da4c896078136aaea83e6c12909b989afa650fc68207fa5f7ff0e6e,direct,True,Done.,True,C 66 359 Newsletters,C 66 359 Newsletters,2462.3,2354.37,1158,11,11,5.449,5.173
+672-warmup-12,2,65c77c8214fc64e7f6dbc1f8761e07ac836b2c8739002abeb44cf0b3a4623c9a,direct,True,Done.,True,C 299 194 Select all newsletters,C 299 194 Select all newsletters,606.41,611.13,814,13,13,5.449,5.173
+672-warmup-12,3,6353156a5fcc7de2edd290c3059ca8f42a816e6936bb8458dec8fae5eb93cf83,direct,True,Done.,True,C 365 194 Archive,C 365 194 Archive,547.27,539.04,829,11,11,5.449,5.173
+672-warmup-12,4,37c1e4fbafca4fa9fff4e0705e70046f59ddf7113047375531c5ca3d6f7cb78d,direct,True,Done.,True,OK,OK,406.33,403.57,842,2,2,5.449,5.173
+672-mail-correct-8,1,3c80b71620dad0b7104e954a9a77c6b59e4ea8e66ad53fd61ab6c881df9c37ab,direct,False,Ambiguous match evidence.,True,C 620 367 Inbox button,C 620 367 Inbox button,734.77,738.53,1157,12,12,6.954,2.662
+672-mail-correct-8,2,e4f4a9a4904b5d7df01e3308cfd0d9a190319272860340c2b1aceca602da19c7,schema,False,Ambiguous match evidence.,True,"{""match_evidence"": ""Garden Notes: Newsletter, The Weekly Byte: Newsletter, City Runners Club: Newsletter"", ""action"": ""select"", ""next_target"": ""The Weekly Byte"", ""coordinate"": [298, 377]}","{""match_evidence"":"":["",""action"":""select"",""next_target"":""The Weekly Byte"",""coordinate"":[298,377]}",2372.91,1907.54,1211,29,54,6.954,2.662

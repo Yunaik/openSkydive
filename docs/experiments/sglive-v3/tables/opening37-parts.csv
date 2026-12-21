@@ -1,0 +1,11 @@
+field,control_mean,updated_mean,saved,median_saved,count_positive
+final,560.68,515.52,45.17,52.35,6
+pending_after_final,133.22,61.72,71.5,45.85,6
+after_both,353.37,354.3,-0.93,-1.15,2
+select_delivery,229.58,228.5,1.08,1.35,5
+archive_ms,512.98,501.02,11.96,5.23,4
+archive_delivery,164.37,163.82,0.55,0.15,4
+archive,1954.18,1824.87,129.32,123.2,6
+to_first,1895.43,1700.05,195.38,191.15,6
+goal,7925.73,7796.55,129.18,122.85,6
+wall,8525.22,8406.43,118.78,117.4,6

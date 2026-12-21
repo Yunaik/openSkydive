@@ -1,0 +1,30 @@
+batch,mode,side,hits,active,recheck,wrong,end_ok,end_frames,first_exception,reply,mean_ms,median_ms,p95_ms
+screen17,base,448,15,16,1,0,2,2,seed3-10.jpg,OK,374.33,374.31,381.47
+screen17,base,416,4,5,1,0,2,2,seed3-10.jpg,OK,366.47,359.13,390.95
+screen17,percent,448,0,1,1,0,2,2,seed3-10.jpg,OK,,,
+screen17,percent,384,3,4,0,1,2,2,proof-020.jpg,44 54,329.81,321.36,348.43
+screen17,short,416,16,16,0,0,2,2,,,355.89,354.45,383.24
+screen17,short,448,16,16,0,0,2,2,,,368.37,365.77,401.64
+screen17,steady,416,1,2,1,0,2,2,seed3-00.jpg,OK,357.98,357.98,357.98
+screen17,steady,448,0,1,1,0,2,2,seed3-10.jpg,OK,,,
+screen17,compact,448,2,3,0,0,2,2,proof-016.jpg,ok,360.65,360.65,360.74
+extend17,short,416,87,88,0,1,0,0,control-123.jpg,310 865,353.62,352.25,358.54
+extend17,short,448,30,31,0,1,0,0,proof-115.jpg,310 520,365.45,365.12,367.75
+clean17,plain,448,0,1,1,0,2,2,proof-115.jpg,OK,,,
+clean17,center,448,0,0,0,0,0,1,proof-213.jpg,W,,,
+clean17,plainshort,448,0,1,1,0,2,2,proof-115.jpg,OK,,,
+clean17,plain,416,0,1,1,0,2,2,proof-115.jpg,OK,,,
+clean17,center,416,0,0,0,0,1,2,control-219.jpg,W,,,
+clean17,plainshort,416,0,1,1,0,2,2,proof-115.jpg,OK,,,
+locate17,visible,448,0,1,0,0,2,2,proof-115.jpg,250750,,,
+locate17,locate,448,0,1,0,0,2,2,proof-115.jpg,"253,722",,,
+locate17,verify,448,0,0,0,0,0,1,proof-213.jpg,CHECK,,,
+locate17,visible,416,3,4,0,0,2,2,seed3-00.jpg,"520,584",354.42,354.45,354.75
+locate17,locate,416,3,4,0,0,2,2,seed3-00.jpg,"522,586",353.23,352.76,354.79
+locate17,verify,416,0,0,0,0,0,1,proof-213.jpg,FAIL,,,
+comma17,visible,416,3,4,0,0,0,0,proof-042.jpg,"786
+858",357.04,355.92,360.56
+comma17,locate,416,0,1,0,0,0,0,proof-016.jpg,"x[163, 197]",,,
+comma17,locate,448,1,2,0,0,0,0,seed3-10.jpg,"[210, 228]",368.27,368.27,368.27
+control17,base,448,174,175,1,0,2,2,seed3-10.jpg,OK,371.17,371.35,373.55
+control17,base,416,145,147,2,0,0,0,seed2-04.jpg,OK,357.3,357.08,361.37

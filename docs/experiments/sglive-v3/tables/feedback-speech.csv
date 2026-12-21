@@ -1,0 +1,4 @@
+layout,batch,word_end,bridge_task,frame_ready,model_done,dispatch_s,first_page_s,speech_end,during_speech_ms,word_to_task_ms,image_ms,model_ms,dispatch_to_page_ms,word_to_page_ms,word_to_second_input_ms,residual_ms
+1,R10e,3.809,4.592,4.776,5.776,5.776,5.93,6.166,236.0,782.663,184.0,999.5,154.0,2120.861,2622.447,0.698
+2,R10e,3.807,4.5,4.706,5.688,5.688,5.851,6.164,313.0,693.145,206.5,980.9,163.0,2044.116,1332.586,0.571
+3,R10d,3.807,4.559,4.728,5.671,5.672,5.836,6.168,332.0,751.593,168.9,942.8,164.0,2028.371,1308.063,1.078

@@ -1,0 +1,51 @@
+task,quiet_ms,ends,valid
+mail,280,[312],True
+mail,260,[311],True
+mail,240,[310],True
+mail,220,"[215, 309]",False
+mail,200,"[126, 214, 308]",False
+mail,180,"[125, 213, 307]",False
+mail,160,"[124, 212, 306]",False
+mail,140,"[123, 211, 305]",False
+mail,120,"[122, 210, 304]",False
+mail,100,"[121, 209, 303]",False
+correct,280,"[139, 295]",True
+correct,260,"[138, 294]",True
+correct,240,"[137, 199, 293]",False
+correct,220,"[135, 198, 292]",False
+correct,200,"[134, 197, 290]",False
+correct,180,"[133, 196, 289]",False
+correct,160,"[132, 195, 288]",False
+correct,140,"[131, 194, 287]",False
+correct,120,"[130, 193, 286]",False
+correct,100,"[129, 192, 285]",False
+Ada,280,[364],True
+Ada,260,[363],True
+Ada,240,"[135, 362]",False
+Ada,220,"[134, 292, 361]",False
+Ada,200,"[133, 197, 291, 359]",False
+Ada,180,"[132, 196, 242, 290, 358]",False
+Ada,160,"[131, 195, 241, 289, 357]",False
+Ada,140,"[130, 194, 240, 288, 356]",False
+Ada,120,"[129, 193, 239, 287, 355]",False
+Ada,100,"[128, 192, 238, 286, 354]",False
+Grace,280,[365],True
+Grace,260,[364],True
+Grace,240,"[135, 363]",False
+Grace,220,"[134, 202, 362]",False
+Grace,200,"[133, 201, 243, 292, 360]",False
+Grace,180,"[132, 200, 242, 291, 359]",False
+Grace,160,"[131, 199, 241, 290, 358]",False
+Grace,140,"[130, 198, 240, 289, 357]",False
+Grace,120,"[129, 197, 239, 288, 356]",False
+Grace,100,"[128, 196, 238, 287, 355]",False
+Linus,280,[371],True
+Linus,260,[370],True
+Linus,240,"[135, 369]",False
+Linus,220,"[134, 205, 368]",False
+Linus,200,"[133, 204, 249, 298, 366]",False
+Linus,180,"[132, 203, 248, 297, 365]",False
+Linus,160,"[131, 202, 247, 296, 364]",False
+Linus,140,"[130, 201, 246, 295, 363]",False
+Linus,120,"[129, 200, 245, 294, 362]",False
+Linus,100,"[128, 199, 244, 293, 361]",False

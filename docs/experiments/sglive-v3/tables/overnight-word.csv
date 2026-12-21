@@ -1,0 +1,4 @@
+layout,clause_ready_ms,frame_and_setup_ms,model_ms,delivery_ms,word_to_page_ms,lead_ms,draft_start_after_speech_ms,accepted
+1,625.32,178.0,977.0,148.0,1928.33,432.0,2.0,True
+2,679.67,190.0,964.0,157.0,1990.67,368.0,58.7,True
+3,674.92,170.0,1002.0,147.0,1993.92,365.0,75.1,True

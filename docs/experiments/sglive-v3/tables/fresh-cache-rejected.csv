@@ -1,0 +1,5 @@
+index,mode,frame,task,prepare_ms,decision_ms,total_ms,tokens,cached,generated,output,valid
+-1,text,correct-3.jpg,correct,1447.51,554.47,2001.98,726,295,11,C 622 270 Inbox,True
+-1,prior,correct-3.jpg,correct,0.0,576.42,576.42,726,0,11,C 622 270 Inbox,True
+0,prior,mail-1.jpg,mail,0.0,579.23,579.23,727,0,11,C 70 259 Newsletters,True
+0,text,mail-1.jpg,mail,184.88,526.54,711.41,727,295,12,C 500 187 Newsletters,False

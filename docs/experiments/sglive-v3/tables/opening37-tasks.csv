@@ -1,0 +1,49 @@
+id,layout,task,passed,expected,end,requests,inputs,seconds,earlier_seconds,all_images_match,same_replies
+video-6,3,mail,True,True,Done.,4,3,3.45,5.445,True,4
+other-4,2,mail,True,True,Done.,4,3,1.922,2.108,True,3
+first-3,2,mail,True,True,Done.,4,3,1.934,2.108,True,2
+first-5,3,mail,True,True,Done.,4,3,1.959,2.149,True,1
+first-1,1,mail,True,True,Done.,4,3,1.909,2.106,True,4
+first-18,1,form,True,True,Done.,5,4,2.649,2.855,True,5
+first-22,3,form,True,True,Done.,5,4,2.539,2.745,True,4
+first-20,2,form,True,True,Done.,5,4,2.664,2.866,True,4
+first-12,1,mail,True,True,Done.,4,3,1.907,2.121,True,2
+first-2,2,mail,True,True,Done.,4,3,1.913,2.107,True,2
+first-4,3,mail,True,True,Done.,4,3,1.92,2.11,True,3
+first-0,1,mail,True,True,Done.,4,3,1.909,2.109,True,4
+first-14,2,mail,True,True,Done.,4,3,1.907,2.107,True,2
+first-13,1,mail,True,True,Done.,4,3,1.906,2.108,True,4
+first-15,2,mail,True,True,Done.,4,3,1.905,2.109,True,2
+first-19,1,form,True,True,Done.,5,4,2.466,2.676,True,5
+first-21,2,form,True,True,Done.,5,4,2.458,2.659,True,4
+first-23,3,form,True,True,Done.,5,4,2.475,2.676,True,4
+other-11,3,form,True,True,Done.,5,4,2.494,2.7,True,4
+other-8,3,mail,True,True,Done.,4,3,1.912,2.114,True,3
+other-1,1,form,True,True,Done.,5,4,2.494,2.705,True,5
+other-3,1,form,True,True,Done.,5,4,2.455,2.654,True,5
+other-6,2,mail,True,True,Done.,4,3,1.911,2.111,True,2
+other-0,1,mail,True,True,Done.,4,3,1.913,2.128,True,1
+other-5,2,form,True,True,Done.,5,4,2.497,2.697,True,5
+other-9,3,form,True,True,Done.,5,4,2.477,2.675,True,5
+other-10,3,mail,True,True,Done.,4,3,1.908,2.113,True,3
+other-7,2,form,True,True,Done.,5,4,2.495,2.697,True,5
+other-2,1,mail,True,True,Done.,4,3,1.926,2.164,True,2
+video-0,1,mail,True,True,Done.,4,3,1.913,2.112,True,2
+video-1,1,form,True,True,Done.,5,4,2.456,2.654,True,4
+video-2,2,mail,True,True,Done.,4,3,1.908,2.116,True,2
+video-3,2,form,True,True,Done.,5,4,2.499,2.7,True,4
+video-4,3,mail,True,True,Done.,4,3,1.912,2.116,True,3
+video-5,3,form,True,True,Done.,5,4,2.467,2.673,True,4
+video-7,3,form,True,True,Done.,5,4,2.455,2.658,True,4
+672-mail-correct-8,2,mail-correct,True,True,Done.,5,4,7.385,6.939,True,1
+672-mail-correct-16,2,mail-correct,True,True,Done.,5,4,5.483,5.697,True,3
+672-mail-correct-6,1,mail-correct,True,True,Done.,5,4,5.232,5.503,True,2
+672-mail-correct-10,3,mail-correct,True,True,Done.,5,4,5.358,5.688,True,1
+672-mail-correct-9,2,mail-correct,True,True,Done.,5,4,5.48,5.662,True,1
+672-mail-correct-7,1,mail-correct,True,True,Done.,5,4,5.271,5.376,True,2
+672-mail-correct-17,2,mail-correct,True,True,Done.,5,4,5.257,5.457,True,5
+672-mail-correct-11,3,mail-correct,True,True,Done.,5,4,5.344,5.628,True,3
+672-negative-0,1,wrong ending,False,False,The visible names and completed count did not confirm the revised request.,5,4,5.201,5.46,True,2
+672-negative-1,2,wrong ending,False,False,The visible names and completed count did not confirm the revised request.,5,4,5.851,5.474,True,1
+672-negative-2,1,wrong ending,False,False,The visible names and completed count did not confirm the revised request.,5,4,5.28,5.532,True,2
+672-negative-3,2,wrong ending,False,False,The visible names and completed count did not confirm the revised request.,5,4,6.004,5.628,True,1

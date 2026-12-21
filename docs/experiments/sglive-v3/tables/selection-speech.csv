@@ -1,0 +1,21 @@
+mode,task,chunk_ms,ready_audio_ms,earliest_clause,result,then_audio_ms,then_prediction,median_decode_ms
+stream,mail,320,4160.0,open the newsletters label,right,5440.0,"In the mail window in Google Chrome for testing, open the newsletters label, then archive all the newsletters.",79.9
+stream,form,320,4480.0,type the name ada,right,6720.0,"In the form in the Google Chrome for testing window, type the name Ada, then submit the form.",75.5
+stream,correct,320,1280.0,open the inbox,right,,,63.2
+stream,keep,320,,,no early action,,,62.2
+stream,mail,240,4800.0,open the newsletter's label,wrong,5040.0,"In the mail window in Google Chrome for testing, open the newsletter's label, then archive the website.",79.0
+stream,form,240,4320.0,type the name ada,right,6720.0,"In the form in the Google Chrome for testing window, type the name Ada, pick banana, like the star, then submit the form.",78.8
+stream,correct,240,1680.0,open the inbox,right,,,64.5
+stream,keep,240,,,no early action,,,64.2
+stream,mail,160,3520.0,open the newsletter,wrong,5440.0,"The mail window and Google Prime for testing. Open the newsletters label, then archive out the newsletter.",81.3
+stream,form,160,4160.0,type the name ada,right,6720.0,"In the form in the cocoa frame for testing window. Type the name Ada, like banana, like a star, then submit the form.",83.5
+stream,correct,160,1440.0,open the unbox,wrong,,,66.4
+stream,keep,160,,,no early action,,,65.6
+stream,mail,400,4000.0,open the newsletters label,right,5600.0,"In the mail window and Google Chrome for testing, open the newsletters label, then archive all the newsletters.",83.8
+stream,form,400,4400.0,type the name ada,right,6800.0,"In the form in the Google Chrome for testing window, type the name Ada, pick banana, light the star, then submit the form.",79.4
+stream,correct,400,1200.0,open the inbox,right,,,64.7
+stream,keep,400,,,no early action,,,61.8
+full_prefix,mail,160,4480.0,open the newsletters label,right,5440.0,"The mail window in Google Chrome for testing. Open the newsletters label, then archive all the newsletters.",48.1
+full_prefix,form,160,4160.0,type the name eta,wrong,6720.0,"In the form in the Google Chrome for testing window, type the name Ada, pick banana, light the star, then submit the form.",51.2
+full_prefix,correct,160,960.0,open the inbox,right,,,34.5
+full_prefix,keep,160,,,no early action,,,32.5

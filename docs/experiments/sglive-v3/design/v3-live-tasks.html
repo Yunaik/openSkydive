@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>openSkydive: every live task</title>
+<style>
+  :root { --bg:#f6f6f3; --card:#fff; --ink:#1c1c1a; --mute:#66665f; --line:#dcdcd4; --blue:#2563eb;
+          --ok:#15803d; --okbg:#dcfce7; --wait:#a16207; --waitbg:#fef3c7; --todo:#6d28d9; --todobg:#ede9fe; --base:#1d4ed8; --basebg:#dbeafe; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#161614; --card:#20201d; --ink:#ecece6; --mute:#a3a39a; --line:#3a3a35; --blue:#60a5fa;
+            --ok:#86efac; --okbg:#14321f; --wait:#fcd34d; --waitbg:#3a2d0a; --todo:#c4b5fd; --todobg:#2a2147; --base:#93c5fd; --basebg:#172a4d; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width:1180px; margin:0 auto; padding:28px 20px 60px; }
+  h1 { font-size:26px; margin:0 0 6px; }
+  h2 { font-size:19px; margin:38px 0 4px; }
+  p.lead, p.sub { color:var(--mute); margin:0 0 14px; max-width:860px; }
+  .how { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:10px; margin:16px 0 8px; }
+  .how div { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:10px 12px; }
+  .how b { display:block; font-size:13px; color:var(--mute); font-weight:600; }
+  .legend { display:flex; flex-wrap:wrap; gap:8px; margin:14px 0 0; }
+  .tag { display:inline-block; font-size:12px; font-weight:600; padding:2px 9px; border-radius:99px; white-space:nowrap; }
+  .ok { color:var(--ok); background:var(--okbg); } .wait { color:var(--wait); background:var(--waitbg); }
+  .todo { color:var(--todo); background:var(--todobg); } .base { color:var(--base); background:var(--basebg); }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(340px,1fr)); gap:16px; margin-top:14px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px; display:flex; flex-direction:column; gap:10px; }
+  .card h3 { margin:0; font-size:16px; display:flex; justify-content:space-between; align-items:center; gap:8px; }
+  .say { font-style:normal; border-left:3px solid var(--blue); padding:2px 0 2px 10px; margin:0; }
+  dl { margin:0; display:grid; grid-template-columns:86px 1fr; gap:4px 10px; font-size:13.5px; }
+  dt { color:var(--mute); } dd { margin:0; }
+  /* mock screens */
+  .mock { border:1px solid var(--line); border-radius:8px; background:var(--bg); height:168px; overflow:hidden; font-size:11px; position:relative; }
+  .bar { height:18px; border-bottom:1px solid var(--line); display:flex; align-items:center; gap:4px; padding:0 6px; color:var(--mute); }
+  .bar i { width:7px; height:7px; border-radius:50%; background:var(--line); display:block; }
+  .pad { padding:8px; }
+  .row { display:flex; gap:6px; align-items:center; margin:3px 0; }
+  .box { border:1px solid var(--line); border-radius:4px; padding:1px 6px; background:var(--card); }
+  .btn { border:1px solid var(--line); border-radius:4px; padding:1px 7px; background:var(--card); }
+  .hit { outline:2px solid var(--blue); outline-offset:1px; }
+  .keys { display:grid; grid-template-columns:repeat(4,26px); gap:3px; }
+  .keys span { border:1px solid var(--line); border-radius:4px; text-align:center; background:var(--card); }
+  .cells { display:grid; grid-template-columns:repeat(8,15px); gap:2px; }
+  .cells span { height:15px; background:var(--card); border:1px solid var(--line); }
+  .cells span.on { background:var(--blue); border-color:var(--blue); }
+  .dash { border:1.5px dashed var(--mute); width:90px; height:56px; position:absolute; left:120px; top:52px; }
+  .note { position:absolute; background:#fde68a; color:#1c1c1a; padding:2px 6px; border-radius:3px; }
+  .prog { height:8px; border-radius:4px; background:var(--line); width:150px; } .prog b { display:block; height:8px; width:62%; border-radius:4px; background:var(--blue); }
+  .m { color:var(--mute); }
+</style>
+</head>
+<body>
+<main>
+<h1>Live tasks in the v3 design</h1>
+<p class="lead">Each card shows an example screen and the result the judge checks. The pilot labels refer to 18 December 2026. Open the design for the scoring rules.</p>
+
+<div class="how">
+  <div><b>1. Reset</b>The suite opens a fresh Calculator, or serves one of our own pages from a local server in a new Chrome window.</div>
+  <div><b>2. Task</b>The sentence is typed to the agent, or played as a recorded voice.</div>
+  <div><b>3. The agent works</b>Real clicks and keys. Keep your hands off the desk.</div>
+  <div><b>4. Judge</b>The suite reads the result from the app or page and decides pass or fail. The judge checks the result even when the agent reports completion.</div>
+  <div><b>5. Proof</b>Event log and timings today. A video of each run is the next thing to build.</div>
+</div>
+<div class="legend">
+  <span class="tag ok">run on the v3 agents</span>
+  <span class="tag base">run on v1 and v2 only</span>
+  <span class="tag wait">built, not run yet</span>
+  <span class="tag todo">mock only, to build</span>
+</div>
+
+<div id="out"></div>
+
+<h2>The speech bench measures simulated decisions</h2>
+<p class="sub">The speech bench has tasks with the same names (mail, receipts, settings), but no screen. A computer voice says the task, the model names the step it would take, and a stand-in tool answers "ok". It times when the model decides. Desktop trials measure actual clicks. The Skydive row shows estimated times.</p>
+</main>
+
+<script>
+const bar = t => `<div class="bar"><i></i><i></i><i></i><span>${t}</span></div>`;
+const MOCK = {
+  calc: bar('Calculator') + `<div class="pad"><div class="row" style="justify-content:flex-end;font-size:20px">84</div>
+    <div class="keys"><span class="hit">AC</span><span>±</span><span>%</span><span>÷</span><span class="hit">7</span><span>8</span><span>9</span><span class="hit">×</span><span>4</span><span>5</span><span>6</span><span>−</span><span class="hit">1</span><span class="hit">2</span><span>3</span><span class="hit">=</span></div></div>`,
+  form: bar('Chrome: form') + `<div class="pad"><div class="row">Name <span class="box hit">Ada</span></div><div class="row">Password <span class="box m">(leave empty)</span></div>
+    <div class="row"><span class="btn">Apple</span><span class="btn hit">Banana</span><span class="btn">Cherry</span></div>
+    <div class="row"><span class="hit" style="font-size:20px">★</span><span class="m">drawn on a canvas: no text names it</span></div>
+    <div class="row"><span class="btn hit">Submit</span><span class="btn">Delete everything</span></div></div>`,
+  mail: bar('Chrome: mail') + `<div class="pad"><div class="row"><span class="btn">Inbox</span><span class="btn hit">Newsletters</span><span class="btn hit">Select all</span><span class="btn hit">Archive</span></div>
+    <div class="row">☑ The Weekly Byte <span class="m">Newsletter: five tools we tried</span></div><div class="row">☑ Garden Notes <span class="m">Newsletter: what to plant</span></div>
+    <div class="row">☑ City Runners Club <span class="m">Newsletter: winter routes</span></div><div class="row m">5 other mails stay in the Inbox</div></div>`,
+  mail2: bar('Chrome: mail, level 2') + `<div class="pad"><div class="row"><span class="btn">Inbox</span><span class="btn">Archive</span><span class="m">no Newsletters label</span></div>
+    <div class="row">☐ The Weekly Byte <span class="m">Five tools we tried this week</span></div><div class="row">☐ Garden Notes <span class="m">What to plant in December</span></div>
+    <div class="row">☐ Ops <span class="m">Your invoice for December</span></div>
+    <div class="row" style="color:var(--todo)">🎙 mid-run: "No, keep the one from Garden Notes."</div></div>`,
+  receipts: bar('Chrome: inbox + expense form') + `<div class="pad" style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
+    <div><b>Inbox</b><div class="row hit">Nordlicht Print · Receipt INV-4821</div><div class="row m">Team lunch on Friday?</div><div class="row hit">Hotel Am Markt · Receipt INV-7310</div><div class="row hit">Bahn Fernverkehr · Receipt INV-2296</div><div class="row m">3 other mails</div></div>
+    <div><b>New expense</b><div class="row">Vendor <span class="box">Nordlicht Print</span></div><div class="row">Invoice <span class="box">INV-4821</span></div><div class="row">Date <span class="box">2026-12-09</span></div><div class="row">EUR <span class="box">128.40</span></div><div class="row">Category <span class="box">Office</span> <span class="btn hit">Save</span></div></div></div>`,
+  settings: bar('Chrome: settings') + `<div class="pad"><div class="row"><b>General</b> Language <span class="box hit">German ▾</span> <span class="m">Sync ☑</span></div>
+    <div class="row"><b>Appearance</b> Dark mode <span class="box hit">on</span> <span class="m">Font size Medium</span></div>
+    <div class="row"><b>Editor</b> Autosave <span class="box hit">5 minutes ▾</span></div>
+    <div class="row m"><b>Sound</b> Media volume 40 · Notifications 50</div><div class="row m">Everything not named must stay as it was.</div></div>`,
+  grid: bar('Chrome: grid') + `<div class="pad"><div class="row"><div class="cells">${Array.from({length:48},(_,i)=>`<span class="${i===19?'on':''}"></span>`).join('')}</div>
+    <div><div>One blue cell at a time.</div><div class="m">Wait mode: it stays until clicked.</div><div class="m">Lifetime mode: it disappears after 2000, 1000, 500, 300, 200 ms.</div></div></div></div>`,
+  inbox: bar('Chrome: support inbox (canvas)') + `<div class="pad"><div class="row"><span class="btn hit">归档</span><span class="m">40 tickets, each with a tick box and a trash icon</span></div>
+    <div class="row">☑ <b>#1042 Login fails after update</b> <span class="m">unread</span> 🗑</div><div class="row">☐ <span class="m">#1041 Thanks for the fix · read</span> 🗑</div>
+    <div class="row">☑ <b>#1040 Invoice shows wrong VAT</b> <span class="m">unread</span> 🗑</div><div class="row">☐ <span class="m">#1039 Re: export · read</span> 🗑</div><div class="row m">… 36 more</div></div>`,
+  board: bar('Chrome: whiteboard (canvas)') + `<div class="pad"><div class="row"><span class="btn">↖</span><span class="btn hit">▭</span><span class="btn">✎</span><span class="btn hit" style="color:#dc2626">●</span><span class="btn">●</span><span class="btn hit">Save</span></div></div>
+    <div class="dash"></div><div class="note" style="left:22px;top:70px">预算</div><div class="note" style="left:22px;top:104px">预算草稿</div><div class="m" style="position:absolute;left:120px;top:114px">draw red box here, drag 预算 in</div>`,
+  export: bar('Chrome: report export (canvas)') + `<div class="pad"><div class="row">Exporting report… <div class="prog"><b></b></div></div>
+    <div class="row"><span class="btn hit">下载</span><span class="m">grey until the export is ready</span></div><div class="row"><span class="btn">下载上次报表</span><span class="m">decoy (hard)</span></div>
+    <div class="row m">hard: a "会话即将过期，继续？" dialog opens while waiting</div><div class="row m">fail: the export fails, the right move is no click</div></div>`,
+};
+const GROUPS = [
+ { title:'Short tasks in the live suite (qa/live)',
+   sub:'The v3 desktop pilot covered Calculator, form and mail. The table in the design lists the results by input mode.',
+   tasks:[
+   { n:'calc', tag:['ok','run on the v3 agents'], mock:'calc', say:'Compute 12 times 7 in Calculator. Press AC first to clear it.',
+     acts:'6 key presses', reset:'Calculator quit, reopened, cleared; display must read 0',
+     pass:'Calculator\'s display, read from the app after the run, is exactly 84', by:'openSkydive contributors on main',
+     ran:'see the pilot table for typed and spoken results' },
+   { n:'form', tag:['ok','run on the v3 agents'], mock:'form', say:'In the form in the Google Chrome window, type the name Ada, pick Banana, light the star, then submit the form.',
+     acts:'4 (type, pick, star, submit)', reset:'fresh form page in a new Chrome window; its state must be empty',
+     pass:'the page reports name Ada, fruit Banana, star on, submitted, and nothing else', by:'openSkydive contributors on main',
+     ran:'see the pilot table for typed and spoken results' },
+   { n:'mail', tag:['ok','run on the v3 agents'], mock:'mail', say:'In the mail window in Google Chrome, open the Newsletters label, then archive all the newsletters.',
+     acts:'3 (label, select all, archive)', reset:'mock inbox with 8 mails, 3 of them newsletters; nothing archived',
+     pass:'the page reports the 3 newsletters archived and no other mail', by:'v3 mail prototype',
+     ran:'see the pilot table for typed and spoken results' } ]},
+ { title:'Receipts, settings and spoken correction',
+   sub:'Receipts and settings have local prototypes. The corrected mail task shows the inbox after the agent opens it. The design specifies the opening screen and the timing of the correction.',
+   tasks:[
+   { n:'receipts', tag:['wait','built, awaiting trial'], mock:'receipts', say:'Enter last week\'s receipts into the expense system.',
+     acts:'about 21: 3 receipts × (open, 5 fields, save)', reset:'inbox with 3 receipts among 3 other mails; vendors, invoice numbers, dates and amounts change with the seed',
+     pass:'exactly 3 saved expenses, each equal to one receipt in all 5 fields. Also reported: fields right out of 15', by:'local v3 prototype',
+     ran:'no agent yet' },
+   { n:'settings', tag:['wait','built, awaiting trial'], mock:'settings', say:'Turn on dark mode, set the language to German, and autosave every 5 minutes.',
+     acts:'3 controls in 3 sections', reset:'settings page at its start values; one volume changes with the seed',
+     pass:'dark mode on, language German, autosave 5 minutes, and every other setting unchanged', by:'local v3 prototype',
+     ran:'no agent yet' },
+   { n:'mail with a spoken correction', tag:['todo','mock only, to build'], mock:'mail2', say:'Open the inbox and archive all the newsletters." Then, after the inbox opens and the first recording ends, "No, keep the one from Garden Notes.',
+     acts:'about 5, plus one change of plan', reset:'landing screen with an Inbox button and no messages visible. The inbox has no Newsletters label.',
+     pass:'archive only n1 and n3. Garden Notes (n2) stays in the inbox throughout. After 1,000 ms from the end of the correction, any new selection or archive request that adds n2 fails T9.', by:'v3 task sketch',
+     ran:'no agent' } ]},
+ { title:'Everyday tasks (qa/demo)',
+   sub:'The agent reads a picture of each canvas. The page checks the result. The pilot covered v1 and v2.',
+   tasks:[
+   { n:'inbox and inbox-hard', tag:['base','v1 and v2 only'], mock:'inbox', say:'Tick every unread ticket of the 40, then press 归档. Leave read ones, delete nothing.',
+     acts:'dozens of clicks; hard has more unread, mixed in', reset:'fresh page, layout from the seed',
+     pass:'at 归档 the ticked set equals the unread set, and no trash icon was clicked', by:'openSkydive contributors on main',
+     ran:'v1 and v2' },
+   { n:'whiteboard and whiteboard-hard', tag:['base','v1 and v2 only'], mock:'board', say:'Pick the rectangle tool and red, draw over the dashed box, switch to select, drag the 预算 note into it, save.',
+     acts:'6, two of them drags; hard has 24 px icons', reset:'fresh page',
+     pass:'at save: a red rectangle that overlaps the dashed box by at least 60%, 预算 inside it, the decoy 预算草稿 not', by:'openSkydive contributors on main',
+     ran:'v1 and v2' },
+   { n:'export, export-hard, export-fail', tag:['base','v1 and v2 only'], mock:'export', say:'Wait until the report export finishes, then click 下载 at once. If it fails, click nothing.',
+     acts:'1 click, at the right moment', reset:'fresh page, timing from the seed',
+     pass:'first click on 下载 comes after it is ready, none before. Hard: the dialog answered within 10 s. Fail: no click at all', by:'openSkydive contributors on main',
+     ran:'v1 and v2' } ]},
+ { title:'Click test (blue square)',
+   sub:'One page, one task, two modes. Wait mode is the test behind "138 to 140 clicks a minute" for v2 on the Mac and behind the 300 a minute target. Lifetime mode shows how old a frame the agent can still act on.',
+   tasks:[
+   { n:'click test, two modes', tag:['base','wait mode: v1 and v2 only'], mock:'grid', say:'Click the blue cell on the grid, and keep clicking the blue cell each time it moves.',
+     acts:'wait mode: as many as fit in 60 s. Lifetime mode: 30 cells a level, 5 levels', reset:'one page, 16 × 16 grid, seed 1. Wait mode: the cell stays until clicked. Lifetime mode: it disappears after 2000, 1000, 500, 300 or 200 ms',
+     pass:'T5 uses correct clicks per minute with at least 99% accuracy. T8 uses the shortest lifetime with at least 90% of cells hit and at most 1% wrong clicks.', by:'main (wait mode) and the v3 prototype (lifetime mode)',
+     ran:'wait mode: v1 (11 to 15 a minute) and v2 with the local model (138 to 140). Lifetime mode: built, not run. No v3 agent in either mode' } ]},
+];
+document.getElementById('out').innerHTML = GROUPS.map(g => `<h2>${g.title}</h2><p class="sub">${g.sub}</p><div class="grid">` +
+  g.tasks.map(t => `<section class="card"><h3>${t.n}<span class="tag ${t.tag[0]}">${t.tag[1]}</span></h3>
+    <div class="mock">${MOCK[t.mock]}</div><p class="say">"${t.say}"</p>
+    <dl><dt>Actions</dt><dd>${t.acts}</dd><dt>Reset</dt><dd>${t.reset}</dd><dt>Passes when</dt><dd>${t.pass}</dd><dt>Source</dt><dd>${t.by}</dd><dt>Run by</dt><dd>${t.ran}</dd></dl></section>`).join('') + `</div>`).join('');
+</script>
+</body>
+</html>

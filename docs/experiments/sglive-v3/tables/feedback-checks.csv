@@ -1,0 +1,83 @@
+test,result
+Bridge and live suite before four additional after_click cases,"3436 passed, 100 skipped, 2772 warnings in 157.98s (0:02:37)"
+SDK unit suite,"703 passed, 5 skipped, 28 warnings, 7 subtests passed in 36.84s"
+Bridge after_click with extra cases,"32 passed, 5 warnings in 3.49s"
+Report and evidence with recorded fixtures,9 passed in 0.10s
+dryer --changed,No duplicate candidates in bridge or SDK
+crapper --changed --no-coverage,_named_steps complexity 68. Coverage unmeasured.
+mutator --lines,14 bridge and 10 SDK mutations detected on selected lines. SDK code tested under the computer_use import name.
+Ruff on new modules and tests,Passed. Three existing style findings remain in SDK production modules.
+ffmpeg -xerror,50 new spoken clips and one timed click clip decoded
+Offline Chromium at 390 and 1340 px,"Checked tables, chart bounds, page width and local links"
+git apply,Bridge patch applies to the overnight worktree. SDK patch base 8f79c0b. Both reverse checks passed.
+skip,SKIPPED [1] bridge/tests/test_gui_actor_mlx.py:63: torch is not installed: the reference is checked against torch.nn here
+skip,SKIPPED [1] bridge/tests/test_gui_actor_torch.py:36: torch is not installed: the PyTorch backend's tensors cannot be built
+skip,SKIPPED [1] bridge/tests/test_gui_actor_torch.py:61: torch is not installed: the PyTorch backend's tensors cannot be built
+skip,SKIPPED [1] bridge/tests/test_gui_actor_torch.py:132: torch is not installed: the PyTorch backend's tensors cannot be built
+skip,SKIPPED [1] bridge/tests/test_gui_actor_torch.py:144: torch is not installed: the PyTorch backend's tensors cannot be built
+skip,SKIPPED [1] bridge/tests/test_gui_actor_torch.py:163: torch is not installed: the PyTorch backend's tensors cannot be built
+skip,SKIPPED [1] bridge/tests/test_live.py:69: needs OPENROUTER_API_KEY
+skip,SKIPPED [1] bridge/tests/test_live.py:104: live run: set OPENSKYDIVE_LIVE=1
+skip,SKIPPED [1] bridge/tests/test_pointer.py:142: needs an X display
+skip,SKIPPED [1] bridge/tests/test_real_agent_unavailable.py:28: computer-use is installed
+skip,"SKIPPED [1] bridge/tests/test_screen_stream.py:390: switches the app in front on this desktop: OSD_LIVE_FRONT_SWITCH=1, macOS helper built"
+skip,SKIPPED [1] bridge/tests/test_screen_stream.py:438: the macOS helper is not built here
+skip,SKIPPED [1] bridge/tests/test_screen_stream.py:451: the helper is not built here
+skip,SKIPPED [1] bridge/tests/test_screen_stream.py:570: the macOS helper is not built here
+skip,SKIPPED [1] bridge/tests/test_screen_stream.py:628: the macOS helper is not built here
+skip,SKIPPED [1] bridge/tests/test_screen_stream.py:662: the macOS helper is not built here
+skip,SKIPPED [1] bridge/tests/test_screen_stream.py:690: the macOS helper is not built here
+skip,SKIPPED [1] bridge/tests/test_screen_stream.py:722: the macOS helper is not built here
+skip,SKIPPED [1] bridge/tests/test_screen_stream.py:730: the macOS helper is not built here
+skip,SKIPPED [1] bridge/tests/test_screen_stream_linux.py:50: Linux under X11 with the screen stream helper built
+skip,SKIPPED [1] bridge/tests/test_screen_stream_linux.py:55: Linux under X11 with the screen stream helper built
+skip,SKIPPED [1] bridge/tests/test_screen_stream_linux.py:64: Linux under X11 with the screen stream helper built
+skip,SKIPPED [1] bridge/tests/test_screen_stream_linux.py:69: Linux under X11 with the screen stream helper built
+skip,SKIPPED [1] bridge/tests/test_screen_stream_linux.py:102: Linux under X11 with the screen stream helper built
+skip,SKIPPED [2] bridge/tests/test_screen_stream_linux.py:110: Linux under X11 with the screen stream helper built
+skip,SKIPPED [1] bridge/tests/test_screen_stream_linux.py:191: Linux under X11 with the screen stream helper built
+skip,SKIPPED [1] bridge/tests/test_screen_stream_linux.py:220: Linux under X11 with the screen stream helper built
+skip,SKIPPED [1] bridge/tests/test_screen_stream_linux.py:244: Linux under X11 with the screen stream helper built
+skip,SKIPPED [1] bridge/tests/test_screen_stream_linux.py:261: Linux under X11 with the screen stream helper built
+skip,SKIPPED [2] bridge/tests/test_screen_stream_linux.py:399: Linux under X11 with the screen stream helper built
+skip,SKIPPED [2] bridge/tests/test_screen_stream_linux.py:404: Linux under X11 with the screen stream helper built
+skip,SKIPPED [2] bridge/tests/test_screen_stream_linux.py:409: Linux under X11 with the screen stream helper built
+skip,SKIPPED [2] bridge/tests/test_screen_stream_linux.py:414: Linux under X11 with the screen stream helper built
+skip,SKIPPED [2] bridge/tests/test_screen_stream_linux.py:419: Linux under X11 with the screen stream helper built
+skip,SKIPPED [2] bridge/tests/test_screen_stream_linux.py:423: Linux under X11 with the screen stream helper built
+skip,SKIPPED [2] bridge/tests/test_screen_stream_linux.py:428: Linux under X11 with the screen stream helper built
+skip,SKIPPED [4] bridge/tests/test_screen_stream_linux.py:456: Linux under X11 with the screen stream helper built
+skip,SKIPPED [2] bridge/tests/test_screen_stream_linux.py:484: Linux under X11 with the screen stream helper built
+skip,SKIPPED [2] bridge/tests/test_screen_stream_linux.py:489: Linux under X11 with the screen stream helper built
+skip,SKIPPED [2] bridge/tests/test_screen_stream_linux.py:493: Linux under X11 with the screen stream helper built
+skip,SKIPPED [2] bridge/tests/test_screen_stream_linux.py:499: Linux under X11 with the screen stream helper built
+skip,SKIPPED [2] bridge/tests/test_screen_stream_linux.py:504: Linux under X11 with the screen stream helper built
+skip,SKIPPED [2] bridge/tests/test_screen_stream_linux.py:542: Linux under X11 with the screen stream helper built
+skip,SKIPPED [12] bridge/tests/test_screen_stream_linux.py:548: Linux under X11 with the screen stream helper built
+skip,SKIPPED [2] bridge/tests/test_screen_stream_linux.py:555: Linux under X11 with the screen stream helper built
+skip,SKIPPED [2] bridge/tests/test_screen_stream_linux.py:566: Linux under X11 with the screen stream helper built
+skip,SKIPPED [2] bridge/tests/test_screen_stream_linux.py:589: Linux under X11 with the screen stream helper built
+skip,SKIPPED [2] bridge/tests/test_screen_stream_linux.py:602: Linux under X11 with the screen stream helper built
+skip,SKIPPED [2] bridge/tests/test_screen_stream_linux.py:723: Linux under X11 with the screen stream helper built
+skip,SKIPPED [2] bridge/tests/test_screen_stream_linux.py:729: Linux under X11 with the screen stream helper built
+skip,SKIPPED [1] bridge/tests/test_screen_stream_linux.py:765: Linux under X11 with the screen stream helper built
+skip,SKIPPED [1] bridge/tests/test_screen_stream_linux.py:769: Linux under X11 with the screen stream helper built
+skip,SKIPPED [1] bridge/tests/test_screen_stream_linux.py:774: Linux under X11 with the screen stream helper built
+skip,SKIPPED [1] bridge/tests/test_screen_stream_linux.py:778: Linux under X11 with the screen stream helper built
+skip,SKIPPED [1] bridge/tests/test_screen_stream_linux.py:784: Linux under X11 with the screen stream helper built
+skip,SKIPPED [1] bridge/tests/test_screen_stream_linux.py:788: Linux under X11 with the screen stream helper built
+skip,SKIPPED [1] bridge/tests/test_screen_stream_linux.py:792: Linux under X11 with the screen stream helper built
+skip,SKIPPED [1] bridge/tests/test_screen_stream_linux.py:799: Linux under X11 with the screen stream helper built
+skip,SKIPPED [1] bridge/tests/test_screen_stream_linux.py:806: Linux under X11 with the screen stream helper built
+skip,SKIPPED [1] bridge/tests/test_screen_text.py:163: needs the local-ocr extra
+skip,SKIPPED [1] bridge/tests/test_stdin_reader.py:89: the hang is Windows only
+skip,SKIPPED [1] bridge/tests/test_stdin_reader.py:115: the pipe reader is the Windows path
+skip,SKIPPED [1] qa/live/night/test_evidence.py:30: local experiment
+skip,SKIPPED [1] qa/live/night/test_evidence.py:44: local experiment
+skip,SKIPPED [1] qa/live/night/test_report.py:39: local experiment
+skip,SKIPPED [1] qa/live/night/test_report.py:52: local experiment
+skip,SKIPPED [1] tests/unit_tests/test_isolated_desktop.py:284: Windows child sessions only
+skip,SKIPPED [1] tests/unit_tests/test_isolated_desktop.py:291: Windows child sessions only
+skip,SKIPPED [1] tests/unit_tests/test_windows_pointer_artwork.py:46: requires Windows GDI+
+skip,SKIPPED [1] tests/unit_tests/test_windows_preview_transport.py:14: Uses the .NET Framework Windows capture worker contract.
+skip,SKIPPED [1] tests/unit_tests/test_windows_preview_transport.py:27: Starts the Windows driver protocol process.

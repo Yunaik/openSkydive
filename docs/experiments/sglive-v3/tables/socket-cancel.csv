@@ -1,0 +1,13 @@
+strategy,offset,pair,inputs,cancel_ms,until_next_ms,control_ms,resume_ms,penalty_ms,control_s,resume_s
+Finish discarded reply,100,0,0,0.61,0.024,713.01,1337.21,624.2,2.21,2.839
+Finish discarded reply,100,1,0,0.347,0.024,740.21,1338.66,598.45,2.239,2.843
+Finish discarded reply,100,2,0,0.519,0.024,713.44,1352.25,638.81,2.216,2.851
+Finish discarded reply,100,3,0,0.334,0.02,715.44,1350.13,634.69,2.214,2.851
+Check after each token,100,0,0,0.561,0.025,713.36,1167.88,454.52,2.21,2.668
+Check after each token,100,1,0,0.329,0.027,711.11,1164.47,453.36,2.208,2.667
+Check after each token,100,2,0,0.428,0.025,714.11,1163.07,448.96,2.216,2.663
+Check after each token,100,3,0,0.346,0.023,713.99,1188.67,474.68,2.212,2.688
+Also check after image,100,0,0,0.36,0.029,719.82,760.42,40.6,2.231,2.272
+Also check after image,100,1,0,0.32,0.023,723.7,761.28,37.58,2.233,2.271
+Also check after image,100,2,0,0.334,0.022,718.6,761.98,43.38,2.235,2.274
+Also check after image,100,3,0,0.336,0.039,720.55,770.05,49.5,2.231,2.281

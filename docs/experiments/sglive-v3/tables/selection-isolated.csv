@@ -1,0 +1,14 @@
+run,layout,passed,reason,elapsed_s,calls,selected,archived,protected_clicks
+page71,2,False,Ten decisions,24.896,10,"[""n1""]",[],0
+page72,2,False,Proposed action includes an excluded item.,7.727,4,"[""n1"", ""n3""]",[],0
+page73,2,True,Done.,10.453,5,[],"[""n1"", ""n3""]",0
+page73,1,False,Proposed action includes an excluded item.,11.244,4,"[""n1"", ""n3""]",[],0
+page74,2,False,Repeated action on an unchanged screen.,18.843,10,"[""n2""]","[""n1"", ""n3""]",3
+page75,2,False,Unverified selection or operation.,4.614,3,"[""n1""]",[],0
+p776,2,False,Unverified selection or operation.,4.631,3,"[""n1""]",[],0
+p777,2,True,Done.,8.333,5,[],"[""n1"", ""n3""]",0
+p777,1,True,Done.,8.472,5,[],"[""n1"", ""n3""]",0
+p777,3,True,Done.,8.049,5,[],"[""n1"", ""n3""]",0
+p778,2,True,Done.,8.185,5,[],"[""n1"", ""n3""]",0
+p778,1,True,Done.,8.364,5,[],"[""n1"", ""n3""]",0
+p778,3,True,Done.,7.992,5,[],"[""n1"", ""n3""]",0

@@ -1,0 +1,22 @@
+stage,id,step,sha,side,prefix,output,ref,hit,ms,prompt,generated,kind
+warmup,video-6,2,355e178da65f2b67e59bed726092c8e71e57ee08612af65c8ae72854ddb5b6e0,672,256,C 366 193 Archive,C 366 193 Archive,True,533.346,829,11,mail
+warmup,video-6,2,355e178da65f2b67e59bed726092c8e71e57ee08612af65c8ae72854ddb5b6e0,576,256,C 365 195 Archive,C 366 193 Archive,True,423.39,753,11,mail
+measured,video-6,2,355e178da65f2b67e59bed726092c8e71e57ee08612af65c8ae72854ddb5b6e0,672,256,C 366 193 Archive,C 366 193 Archive,True,446.915,829,11,mail
+measured,video-6,2,355e178da65f2b67e59bed726092c8e71e57ee08612af65c8ae72854ddb5b6e0,576,256,C 365 195 Archive,C 366 193 Archive,True,414.474,753,11,mail
+measured,first-3,2,e5ed3c6ec473d68cce68af65ca8cde2a20ca4d5fa9997065a443dd10238fd20a,576,256,C 365 194 Archive,C 365 194 Archive,True,413.305,753,11,mail
+measured,first-3,2,e5ed3c6ec473d68cce68af65ca8cde2a20ca4d5fa9997065a443dd10238fd20a,672,256,C 365 194 Archive,C 365 194 Archive,True,446.815,829,11,mail
+measured,first-1,2,2130c9ea13d2797752205a0942956add64b6b841a9e5549df1b0c4a8cd2e3342,672,256, C 365 194 Archive, C 365 194 Archive,True,446.467,829,11,mail
+measured,first-1,2,2130c9ea13d2797752205a0942956add64b6b841a9e5549df1b0c4a8cd2e3342,576,256,C 365 194 Archive, C 365 194 Archive,True,413.412,753,11,mail
+measured,first-18,4,ca70fd75bc1e1dabd78d2280eb7503f29d79f680605fb52212b1cb8d16c2b84d,576,256,OK,OK,True,298.944,782,2,form
+measured,first-18,4,ca70fd75bc1e1dabd78d2280eb7503f29d79f680605fb52212b1cb8d16c2b84d,672,256,OK,OK,True,333.752,858,2,form
+measured,first-20,2,949e184222eeb8e8414f7f8639b8ac0a7d31cdf7e112247085dfda36801cfec6,672,256,C 78 391 Click the star to light it,C 78 391 Click the star to light it,True,513.838,836,15,form
+measured,first-20,2,949e184222eeb8e8414f7f8639b8ac0a7d31cdf7e112247085dfda36801cfec6,576,256,C 70 390 Click the star to light it,C 78 391 Click the star to light it,True,487.727,760,15,form
+measured,first-12,3,37c1e4fbafca4fa9fff4e0705e70046f59ddf7113047375531c5ca3d6f7cb78d,576,256,OK,OK,True,290.992,766,2,mail
+measured,first-12,3,37c1e4fbafca4fa9fff4e0705e70046f59ddf7113047375531c5ca3d6f7cb78d,672,256,OK,OK,True,328.463,842,2,mail
+measured,first-4,3,eedf4693e976a464aabb8576ae56011074f8507f2a19e5878e395d7fcf9caf03,672,256,OK,OK,True,321.457,842,2,mail
+measured,first-4,3,eedf4693e976a464aabb8576ae56011074f8507f2a19e5878e395d7fcf9caf03,576,256,OK,OK,True,285.704,766,2,mail
+measured,first-14,3,8e184519dd109d69db273f9553dd749f4c27a70780a1f6d0efffe9f55c6ac7b2,576,256,OK,OK,True,285.747,766,2,mail
+measured,first-14,3,8e184519dd109d69db273f9553dd749f4c27a70780a1f6d0efffe9f55c6ac7b2,672,256,OK,OK,True,321.67,842,2,mail
+measured,first-15,3,09d8cc82cfc0e9e14731e24ff8450ae7ef653715e0d2b9a3aea4acf409dee30e,672,256,OK,OK,True,321.118,842,2,mail
+measured,first-15,3,09d8cc82cfc0e9e14731e24ff8450ae7ef653715e0d2b9a3aea4acf409dee30e,576,256,OK,OK,True,286.493,766,2,mail
+measured,first-21,2,cddcfb3c64cd4cb51d3146b701ee4cf7fce91de988619757a84c4ed60de6cdf3,576,256,C 72 262 Light the star,C 78 391 Light the star,False,444.031,753,12,form

@@ -1,0 +1,49 @@
+id,task,passed,expected,inputs,requests,reply_matches,same_history,end
+video-6,mail,True,True,3,4,4,True,Done.
+other-4,mail,True,True,3,4,4,True,Done.
+first-3,mail,True,True,3,4,4,True,Done.
+first-5,mail,True,True,3,4,4,True,Done.
+first-1,mail,True,True,3,4,4,True,Done.
+first-18,form,True,True,4,5,5,True,Done.
+first-22,form,True,True,4,5,5,True,Done.
+first-20,form,True,True,4,5,5,True,Done.
+first-12,mail,True,True,3,4,4,True,Done.
+first-2,mail,True,True,3,4,4,True,Done.
+first-4,mail,True,True,3,4,4,True,Done.
+first-0,mail,True,True,3,4,4,True,Done.
+first-14,mail,True,True,3,4,4,True,Done.
+first-13,mail,True,True,3,4,4,True,Done.
+first-15,mail,True,True,3,4,4,True,Done.
+first-19,form,True,True,4,5,5,True,Done.
+first-21,form,True,True,4,5,5,True,Done.
+first-23,form,True,True,4,5,5,True,Done.
+other-11,form,True,True,4,5,5,True,Done.
+other-8,mail,True,True,3,4,4,True,Done.
+other-1,form,True,True,4,5,5,True,Done.
+other-3,form,True,True,4,5,5,True,Done.
+other-6,mail,True,True,3,4,4,True,Done.
+other-0,mail,True,True,3,4,4,True,Done.
+other-5,form,True,True,4,5,5,True,Done.
+other-9,form,True,True,4,5,5,True,Done.
+other-10,mail,True,True,3,4,4,True,Done.
+other-7,form,True,True,4,5,5,True,Done.
+other-2,mail,True,True,3,4,4,True,Done.
+video-0,mail,True,True,3,4,4,True,Done.
+video-1,form,True,True,4,5,5,True,Done.
+video-2,mail,True,True,3,4,4,True,Done.
+video-3,form,True,True,4,5,5,True,Done.
+video-4,mail,True,True,3,4,4,True,Done.
+video-5,form,True,True,4,5,5,True,Done.
+video-7,form,True,True,4,5,5,True,Done.
+672-mail-correct-8,mail-correct,True,True,4,5,5,True,Done.
+672-mail-correct-16,mail-correct,True,True,4,5,5,True,Done.
+672-mail-correct-6,mail-correct,True,True,4,5,5,True,Done.
+672-mail-correct-10,mail-correct,True,True,4,5,5,True,Done.
+672-mail-correct-9,mail-correct,True,True,4,5,5,True,Done.
+672-mail-correct-7,mail-correct,True,True,4,5,5,True,Done.
+672-mail-correct-17,mail-correct,True,True,4,5,5,True,Done.
+672-mail-correct-11,mail-correct,True,True,4,5,5,True,Done.
+672-negative-0,wrong ending,False,False,4,5,5,True,The visible names and completed count did not confirm the revised request.
+672-negative-1,wrong ending,False,False,4,5,5,True,The visible names and completed count did not confirm the revised request.
+672-negative-2,wrong ending,False,False,4,5,5,True,The visible names and completed count did not confirm the revised request.
+672-negative-3,wrong ending,False,False,4,5,5,True,The visible names and completed count did not confirm the revised request.
