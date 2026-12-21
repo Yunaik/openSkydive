@@ -40,8 +40,9 @@ Cloud and local models can qualify.
 5. Apply [03](../source/03-computer-use.patch) separately to openJiuwen-ai/computer-use at
    `8f79c0b750aa7549c15d9632d83467f9c7c5ea9a`. The patch records the driver experiment.
    Reproducing live trials requires additional local setup and permission to send desktop input.
-6. The next round is planned under
+6. The round of 21 December 2026 is planned under
    [Live models and picture streaming](#live-models-and-picture-streaming-planned-on-21-december-2026).
+   Its results are under [Results of 21 December 2026](#results-of-21-december-2026-d-and-f-tuned-on-the-studio).
    It tests D with two live models and F with a picture feed that runs for the whole task, both against T10.
 
 ## Overview
@@ -303,7 +304,9 @@ Skydive is an estimated reference. We have no direct measurements of it. Frame c
 * **In code.** `v3-d` uses Gemini 4 Live. The speech bench tests direct audio separately.
 * **Planned.** The round planned on 21 December 2026 adds non-blocking tool calls, direct audio and
   Gemini Live Duplex 1 to D. See
-  [the plan](#live-models-and-picture-streaming-planned-on-21-december-2026).
+  [the plan](#live-models-and-picture-streaming-planned-on-21-december-2026). On that day non-blocking
+  tool calls gave no gain on Gemini 4 Live, and a Duplex 1 probe reached its first tool call later than Gemini 4 Live. See
+  [the results](#results-of-21-december-2026-d-and-f-tuned-on-the-studio).
 
 ### E. Cloud streaming with a fast action model
 
@@ -2205,6 +2208,93 @@ The reviewer proposed these rules. The requester has not confirmed them.
 4. Change 5, then the smoke stage for R7.
 5. The pilot for all rows in one session.
 6. Change 6 and a dated result section in this document.
+
+#### Results of 21 December 2026: D and F tuned on the Studio
+
+The requester asked for D and F only, tuned for speed on the three spoken tasks, with other models
+where they exist. All runs used the recordings, layouts and seeds of the F pilot, one cold and one
+warm run per task and layout. Times are warm medians from the end of speech to the goal on the
+page. Mail uses `t7_s`. The code is on the local branch `claude/v3-live-models`, rebuilt from
+[02](../source/02-studio-experiments.patch).
+
+##### Models
+
+| Design | Model | Result |
+|---|---|---|
+| D | Gemini 4 Live | Tested on the desktop: rows D2a and D1a |
+| D | Gemini Live Duplex 1 | Probe without a window: first tool call 2.57 s and 2.80 s after the end of speech |
+| D | GPT-Live-1.2, Qwen3.8-Omni-Flash-Realtime | Not tested: fallbacks under rule 4 of the plan |
+| F | Qwen4 35B-A3B 4-bit | Tested on the desktop: rows F1 to F17a |
+| F | Fara-7B, Holo-3.1-4B | Not tested again: both failed the corrected task in earlier rounds |
+
+Duplex 1 transcribed the sentence, spoke a short reply and then called the tools. Its later calls
+came 30 to 40 ms after each answer. The probe used `say` audio and answered each click after 0.35 s.
+
+##### Rows
+
+| Row | Change | Mail | Form | Corrected mail | Passed |
+|---|---|---|---|---|---|
+| B | Codex's recorded runs | 11.90 s | 11.00 s | 13.40 s | |
+| v2, typed | Codex's recorded runs | 8.45 s | 9.36 s | | |
+| F, round 10 | Codex's recorded runs | 2.65 s | 4.55 s | 6.24 s | |
+| D2a | Gemini 4 Live, blocking tools | 3.00 s | 7.95 s | 5.41 s | 8 of 9 warm |
+| D1a | D2a with non-blocking tools and grouped inputs | 3.09 s | 9.38 s | 5.67 s | 7 of 9 warm |
+| F1 | Qwen worker, 768 opening, overlap | 1.75 s | 7.65 s | 5.80 s | 18 of 18 |
+| F5a, F10a | F1 with the worker's memory wired | 2.17 s | 3.82 s | 5.68 s | 34 of 36 |
+| F7a | 900 pixels for every request | 2.97 s | 6.05 s | 6.23 s | 18 of 18 |
+| F9a | 672 pixels for every request | 3.23 s | 5.34 s | 5.70 s | 13 of 16 |
+| F6a | A second action line per reply | 4.88 s | 7.11 s | 5.92 s | 15 of 16 |
+| F14a, F16a | F5a with the result check fix, the count check and the warm request | 5.40 s | 3.49 s | 5.88 s | 36 of 36 |
+| F17a | F9a with the result check fix, the count check and the warm request | 2.53 s | 5.85 s | 5.81 s | 16 of 17 |
+
+1. F14a and F16a pass 36 of 36. Their warm form is 3.49 s and their warm corrected mail 5.88 s.
+   Both are faster than B and v2 on every task.
+2. Their warm mail median is 5.40 s because three of six warm mail runs had a first model call of
+   3.7 to 7.8 s. The other three took 2.06 to 2.84 s.
+3. D on Gemini 4 Live is about one second slower than F on mail. Non-blocking tools gave no gain.
+4. No row meets T7 for mail (1.62 s). F1's 1.75 s is the closest, 0.13 s over the target.
+
+##### Findings
+
+1. **Stalls.** The worker logs each request's phases. Every stall above 3 s is in the picture
+   encoder, at 3 to 9 s against 0.08 to 0.6 s. Most fall on the first request of a cold run, which
+   starts a new Chrome and a new bridge.
+2. **Memory.** After 17 minutes idle, 18.3 of the worker's 26.7 GB of GPU memory was swapped out
+   (`vmmap`). The next request took 3.4 s and brought it all back. `mx.set_wired_limit` did not
+   prevent this. The warm request pages the memory in while the person speaks. One warm mail run
+   still stalled. Paging is not the only cause: that run's first call took 7.8 s after a 3.4 ms warm request.
+3. **Picture size.** A 768 request encodes in 0.3 to 0.6 s, a 900 request in 0.155 s and a 672
+   request in 0.08 s. Smaller pictures made more errors before the result check fix. With the fix,
+   F17a passed 16 of 17 at 672 pixels: mail was faster than at 768 and form slower.
+4. **Stale result picture.** With click pictures on, the check after an operation used the
+   picture taken with the click. In corrected mail the count read 0 for an archive the page showed
+   as done, and a verdict accepted an archive that had missed. The check now reads a new picture.
+5. **Stale step picture.** The same picture can make the model repeat a click before the page
+   responds. The repeat guard then asks again with a new picture, at 1.6 to 2.1 s. This is open.
+6. **Parakeet and priority.** Speech transcription during a request added 70 to 100 ms and no
+   stall. Running the worker at the user-interactive priority did not remove the stalls.
+
+##### Changes on the branch
+
+The branch is local. This archive does not contain it yet.
+
+| Commit | Change |
+|---|---|
+| `6a3784a` | D: non-blocking tools and grouped inputs, behind settings |
+| `93c3eae`, `735ab18` | Worker: phase times and a QA trace of each reply |
+| `8bda44c`, `f421bc0` | Worker: `--wire` and `--interactive` |
+| `44fb0d5` | F: an optional second action line, behind a setting |
+| `062f9b0` | F: a prepared opening at 672 pixels |
+| `bb945e1` | F: the check after an operation reads a new picture |
+| `c3bcdb1`, `06acabc` | Worker and F: the warm request during speech |
+
+##### Next
+
+1. Repeat F17a. At 672 pixels mail was faster (2.53 s) and form slower (5.85 s) than at 768.
+2. Find the cause of the remaining stalls: log memory allocation in the picture encoder.
+3. Give each step's picture a short wait for the page's response, measured against the repeat rate.
+4. Run desktop trials only while nobody uses the Studio. Two runs today stopped when another
+   Chrome window came to the front.
 
 #### Reference schedule
 Keep eight named rows. Link B and hybrid to the same desktop evidence when the resolved agent, model, tools and input path match. Compare their separate speech bench results. Schedule another hybrid desktop row once the talker runs there.
