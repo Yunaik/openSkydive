@@ -51,7 +51,7 @@ Cloud and local models can qualify.
    [early-start-spans.csv](../tables/early-start-spans.csv) lists when the brain, the agent and the person were active.
    Open [early-start.html](../early-start.html) locally for the interactive profile. The commits are local. Apply
    [05](../source/05-early-start-bridge.patch) to openSkydive at `5935685f671b338482f67b1bf96b560341366895` for the last
-   one, `32a59e8`. Apply [06](../source/06-early-start-harness.patch) after 02 for the test harness.
+   one, `2e2a9d2`. Apply [06](../source/06-early-start-harness.patch) after 02 for the test harness.
 
 ## Overview
 
@@ -2496,6 +2496,19 @@ runs, with these fixes in between:
 7. A click goes into the window that the picture shows. Before, clicks could go into another window of the same app.
 
 In the last three rounds the three sentences with sums were correct in 17 of 27 runs, and the other five in 44 of 45.
+
+Spoken replies came after these rounds. Patch 05 has them:
+
+1. Gemini says a task's result and the question before a step that needs an OK. The person can speak over it.
+2. A long number that only the local recognizer heard is read back, and the task waits for a clear yes.
+3. A speaker button in the panel mutes all of this at once. Muted, the number is shown and the task goes on. A step that
+   needs an OK still asks on screen.
+
+In four runs of the Calculate sentence with the sound on, three asked "I heard 129312, 1231. Is that right?". Each got a
+recorded "Yes." and ended with the right sum, 22 to 23 s after the sentence. In the fourth, Gemini's transcript was not
+the sentence, and nothing was sent. The requester stopped the round there. Muted runs, v2 with sound and the echo of a
+real speaker were not tried. Patch 05 also has the change that shortens a conversation the model refuses as too long,
+which was not tried with a real model.
 
 Limits of these results:
 

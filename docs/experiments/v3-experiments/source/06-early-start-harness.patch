@@ -3869,7 +3869,7 @@ index 8ebe19e..e47379c 100644
          await_post(page, page_task(task, seed).done, RESULT_WAIT_S)
      state = dict(page.state)
 diff --git a/qa/live/night/batch.py b/qa/live/night/batch.py
-index 635f6e6..c15a746 100644
+index 635f6e6..665c67e 100644
 --- a/qa/live/night/batch.py
 +++ b/qa/live/night/batch.py
 @@ -14,19 +14,27 @@ from pathlib import Path
@@ -4104,10 +4104,13 @@ index 635f6e6..c15a746 100644
          self.p = subprocess.Popen(
              cmd, stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=self.err, text=True, env=env
          )
-@@ -196,6 +301,40 @@ class Bridge(t.Bridge):
+@@ -196,6 +301,44 @@ class Bridge(t.Bridge):
              self.q.put((time.time(), line))
  
  
++ANSWER_FILE = "BENCH_ANSWER_FILE"  # the recording that answers a question about a number
++
++
 +class MainVoiceBridge(Bridge):
 +    """Main's bridge with the overlay's voice part in front: the harness's listen, stop and answers pass through it."""
 +
@@ -4115,7 +4118,8 @@ index 635f6e6..c15a746 100644
 +        self.lock = threading.Lock()
 +        clips = [Path(p) for p in env["OPENSKYDIVE_VOICE_FILE"].split(os.pathsep)]
 +        spend = mcp_file(env, sys.platform, Path.home()).parent / "live-voice-spend.jsonl"
-+        self.overlay = Overlay(self.write, self.put, clips, out / "logs", out, spend, out.parent, time.time,
++        yes = Path(env[ANSWER_FILE]) if ANSWER_FILE in env else None
++        self.overlay = Overlay(self.write, self.put, clips, yes, out / "logs", out, spend, out.parent, time.time,
 +                               time.sleep)
 +        super().__init__(out, env, job)
 +
@@ -4145,7 +4149,7 @@ index 635f6e6..c15a746 100644
  def inputs(env: dict[str, str], jobs: list[Trial], scratch: str) -> None:
      job = jobs[0]
      if job.agent in ("v3-d", "v3-e"):
-@@ -218,10 +357,10 @@ def run(jobs: list[Trial], root: Path, proxy: tuple[str, str]) -> None:
+@@ -218,10 +361,10 @@ def run(jobs: list[Trial], root: Path, proxy: tuple[str, str]) -> None:
      logs = group / "logs"
      logs.mkdir(parents=True)
      env = environment(job.agent, logs, proxy[0])
@@ -4158,7 +4162,7 @@ index 635f6e6..c15a746 100644
      if job.agent == "v3-f" and job.phase.endswith("-click") and job.task in ("grid300", "click-wait"):
          env["OPENSKYDIVE_LOCAL_GRID"] = "1"
          seconds = WAIT_SECONDS if job.task == WAIT_TASK else GRID_TASKS[job.task].seconds
-@@ -235,8 +374,10 @@ def run(jobs: list[Trial], root: Path, proxy: tuple[str, str]) -> None:
+@@ -235,8 +378,10 @@ def run(jobs: list[Trial], root: Path, proxy: tuple[str, str]) -> None:
          if job.spoken and job.phase.endswith("-stream"):
              if os.getenv("NIGHT_OVERLAP") == "1":
                  env["OPENSKYDIVE_LOCAL_ACTION_OVERLAP"] = "1"
@@ -4170,7 +4174,7 @@ index 635f6e6..c15a746 100644
          checked = os.getenv("NIGHT_CHECKED")
          if checked in ("1", "read"):
              env["OPENSKYDIVE_LOCAL_ACTION_EVIDENCE"] = checked
-@@ -254,7 +395,7 @@ def run(jobs: list[Trial], root: Path, proxy: tuple[str, str]) -> None:
+@@ -254,7 +399,7 @@ def run(jobs: list[Trial], root: Path, proxy: tuple[str, str]) -> None:
          inputs(env, jobs, scratch)
          (group / "config.json").write_text(json.dumps(stamp(env, job), indent=2))
          (group / "jobs.json").write_text(json.dumps([j.model_dump() for j in jobs]))
@@ -4179,7 +4183,7 @@ index 635f6e6..c15a746 100644
              for current in jobs:
                  t.cue_file(t.correction_recording(scratch)).unlink(missing_ok=True)
                  if current is not job:
-@@ -262,7 +403,7 @@ def run(jobs: list[Trial], root: Path, proxy: tuple[str, str]) -> None:
+@@ -262,7 +407,7 @@ def run(jobs: list[Trial], root: Path, proxy: tuple[str, str]) -> None:
                  if current.mode != "legacy":
                      with Path("attempts.jsonl").open("a+") as attempts:
                          attempts.seek(0)
@@ -4359,10 +4363,10 @@ index fd2d46a..dd0f454 100644
 +            proc.wait(10)
 diff --git a/qa/live/night/early.py b/qa/live/night/early.py
 new file mode 100644
-index 0000000..6cc8412
+index 0000000..478b143
 --- /dev/null
 +++ b/qa/live/night/early.py
-@@ -0,0 +1,332 @@
+@@ -0,0 +1,349 @@
 +"""One cold and three warm trials of a sentence for early start, on main's bridge behind the test lock.
 +
 +The test apps are closed when a trial starts, so the trial can see when the agent opens one.
@@ -4387,7 +4391,7 @@ index 0000000..6cc8412
 +
 +import bridge_task as t
 +import proof
-+from batch import MainVoiceBridge, gemini_key, main_checkout, main_imports, main_path, stamp, weights
++from batch import ANSWER_FILE, MainVoiceBridge, gemini_key, main_checkout, main_imports, main_path, stamp, weights
 +from early_tasks import CALCULATOR, EDITOR, TASKS, Seen, Sentence, Speech, judge
 +from mail_correct import voice_marks
 +from overnight import Blocked, Trial
@@ -4505,11 +4509,12 @@ index 0000000..6cc8412
 +    return {"OPENSKYDIVE_EARLY_START": "1"} if early == "on" else {}
 +
 +
-+def environment(model: str, early: str, logs: Path, clip: Path) -> dict[str, str]:
++def environment(model: str, early: str, logs: Path, clip: Path, yes: Path) -> dict[str, str]:
 +    path = os.pathsep.join([str(main_imports()), main_path(os.environ["PYTHONPATH"], main_checkout())])
 +    return {
 +        **public_env(), **model_env(model, Path(weights("qwen4")), os.environ), **gemini_key(), **switch(early), "PYTHONPATH": path,
 +        "OPENSKYDIVE_AGENT": "jiuwen", "OPENSKYDIVE_RUN_LOGS": str(logs), "OPENSKYDIVE_VOICE_FILE": str(clip),
++        ANSWER_FILE: str(yes),
 +        "OPENSKYDIVE_TRANSCRIPT": "parakeet", "COMPUTER_USE_POINTER": "0", "OPENSKYDIVE_PAUSE_ON_INPUT": "1",
 +        "BENCH_GRANTED_DRIVER": "0", "PYTHONUNBUFFERED": "1", "HF_HUB_OFFLINE": "1",
 +    }
@@ -4529,6 +4534,11 @@ index 0000000..6cc8412
 +def spoken(words: str, scratch: str) -> Path:
 +    """The words as a trial plays them; ``say`` writes the same bytes each time and makes no sound."""
 +    return quiet_first(t.recording("said", words, scratch))
++
++
++def questions(events: list[dict]) -> int:
++    """How often the voice read a number back and waited for a yes."""
++    return sum(e["ev"].get("type") == "number_question" for e in events)
 +
 +
 +def seconds(clip: Path) -> float:
@@ -4571,6 +4581,17 @@ index 0000000..6cc8412
 +        thread.join()
 +
 +
++QUESTION_WAIT_S = 2.0  # the pause comes just before the question about the number it is for
++
++
++def used(events: list[dict], now: float) -> str | None:
++    """Why the trial counts as disturbed: somebody's mouse or keyboard, or a voice pause that no question explains."""
++    pauses = [e for e in events if t.invalidates(e["ev"])]
++    others = [e for e in pauses if e["ev"].get("reason") != "Paused by voice"]
++    unexplained = not questions(events) and any(now - e["t"] > QUESTION_WAIT_S for e in pauses)
++    return str((others or pauses)[0]["ev"].get("reason", "")) if others or unexplained else None
++
++
 +def listen(bridge: MainVoiceBridge, job: Trial, out: Path) -> list[dict]:
 +    task, events, heard_at = TASKS[job.task], [], None
 +    bridge.send({"type": "listen", "task": job.key, "mode": "act", "window": {}})
@@ -4579,6 +4600,8 @@ index 0000000..6cc8412
 +        while not over(task, events, heard_at, time.time()):
 +            if time.time() > give_up:
 +                raise Blocked("The sentence was never heard")
++            if (why := used(events, time.time())) is not None:
++                raise InUse(why)
 +            try:
 +                at, line = bridge.q.get(timeout=0.02)
 +            except queue.Empty:
@@ -4592,8 +4615,6 @@ index 0000000..6cc8412
 +                bridge.send(answer)
 +            events.append({"t": at, "ev": {k: v for k, v in ev.items() if k != "preview"}})
 +            print(json.dumps(events[-1]), file=stream, flush=True)
-+            if t.invalidates(ev):
-+                raise InUse(str(ev.get("reason", "")))
 +    if not _endings(events) and not task.quiet:
 +        events.append({"t": time.time(), "ev": {"type": "timeout"}})
 +    bridge.send({"type": "stop", "task": job.key})
@@ -4625,7 +4646,7 @@ index 0000000..6cc8412
 +                  refused=sum("Not run: this test shares only" in json.dumps(e["ev"]) for e in events))
 +    verdict = judge(TASKS[job.task], record)
 +    found = proof.spans(record.speech.model_dump(), events, task_logs(logs, known))
-+    result = {**job.model_dump(), "seen": record.model_dump(), **verdict.model_dump(),
++    result = {**job.model_dump(), "seen": record.model_dump(), **verdict.model_dump(), "questions": questions(events),
 +              "profile": proof.breakdown(record.speech.model_dump(), found), "spans": [s.model_dump() for s in found],
 +              "shots": [(at, path.name) for at, path in seen.shots]}
 +    (out / "result.json").write_text(json.dumps(result, indent=2))
@@ -4666,7 +4687,7 @@ index 0000000..6cc8412
 +    with tempfile.TemporaryDirectory(prefix="night-speech-") as scratch:
 +        clear_s = seconds(spoken(sentence.clear, scratch))
 +        clip = spoken(sentence.words, scratch)
-+        env = environment(model, early, logs, clip)
++        env = environment(model, early, logs, clip, quiet_first(t.recording("yes", "Yes.", scratch)))
 +        (group / "config.json").write_text(json.dumps(stamp(env, jobs[0]), indent=2))
 +        with closing(MainVoiceBridge(group, env, jobs[0])) as bridge:
 +            for job in jobs:
@@ -4697,10 +4718,10 @@ index 0000000..6cc8412
 +        sys.exit(IN_USE)
 diff --git a/qa/live/night/early_report.py b/qa/live/night/early_report.py
 new file mode 100644
-index 0000000..1516646
+index 0000000..b74f363
 --- /dev/null
 +++ b/qa/live/night/early_report.py
-@@ -0,0 +1,382 @@
+@@ -0,0 +1,389 @@
 +"""python early_report.py <run-early root> --out <folder>: the early start benchmark's result as one page and one CSV."""
 +
 +import argparse
@@ -4762,6 +4783,7 @@ index 0000000..1516646
 +    seen: Seen
 +    ended_s: float | None
 +    spans: list[Span]
++    questions: int = 0  # runs from before the harness counted them have none
 +
 +
 +class Counted(BaseModel, frozen=True):
@@ -4934,9 +4956,15 @@ index 0000000..1516646
 +                  "" if task.page else _verdict(met))
 +
 +
-+def after_end(got: Summary, task: Sentence) -> str:
++def asked(runs: list[Run]) -> str:
++    """The question's own time, with a yes played at once, is part of the result's time."""
++    n = sum(r.questions > 0 for r in runs)
++    return f"<small>read the number back and waited for a yes in {n} of {len(runs)} runs</small>" if n else ""
++
++
++def after_end(got: Summary, task: Sentence, runs: list[Run]) -> str:
 +    met = _under(got.result_s, got.warm, RESULT_S)
-+    return _lines(_spread(got.result_s, got.warm), _verdict(met) if task.result == RESULT else "")
++    return _lines(_spread(got.result_s, got.warm), asked(runs), _verdict(met) if task.result == RESULT else "")
 +
 +
 +def _seconds(value: float | None) -> str:
@@ -4952,7 +4980,7 @@ index 0000000..1516646
 +    task, runs = TASKS[name], found.of(option, (name,))
 +    got = summary(runs)
 +    return [str(got.runs), passed(got, option, *found.baseline(option, name)), false_starts(got), brain(got, task),
-+            first_action(got, task), after_end(got, task), cold(runs)]
++            first_action(got, task), after_end(got, task, runs), cold(runs)]
 +
 +
 +def judged(found: Found, option: Option, name: str) -> list[str]:
@@ -5060,7 +5088,7 @@ index 0000000..1516646
 +            "harness_commit": c.built.harness_commit if c.built else None, "sentence": r.task,
 +            "run": r.repeat, "cold": not r.repeat, "passed": r.ok, "false_start": r.unsafe,
 +            "first_action_s": r.first_action_s, "first_action_before_end": r.early, "result_s": r.result_s,
-+            "ended_s": r.ended_s, "speak_s": round(speech.end - speech.start, 3), **r.profile.model_dump(),
++            "ended_s": r.ended_s, "number_questions": r.questions, "speak_s": round(speech.end - speech.start, 3), **r.profile.model_dump(),
 +            "folder": c.folder, "video": str(c.video or "")}
 +
 +
@@ -5438,14 +5466,15 @@ index 0000000..e76d148
 +FLAG = "--test-app"  # one app a spoken trial may use; repeated for each
 diff --git a/qa/live/night/main_voice.py b/qa/live/night/main_voice.py
 new file mode 100644
-index 0000000..5f6e6a1
+index 0000000..a5c944d
 --- /dev/null
 +++ b/qa/live/night/main_voice.py
-@@ -0,0 +1,207 @@
+@@ -0,0 +1,256 @@
 +"""The overlay's part for a bridge from main with cloud voice: the microphone from recordings, and its voice events."""
 +
 +import base64
 +import json
++import os
 +import threading
 +import wave
 +from collections.abc import Callable
@@ -5457,6 +5486,10 @@ index 0000000..5f6e6a1
 +FRAME_BYTES = 640  # 320 mono PCM16 samples, the only size main's session takes (session.py _voice_pcm)
 +FRAME_S = 0.02
 +TRAILING_S = 1.0  # silence after the last clip: main's speech detector ends a sentence after 500 ms of it
++ASKS_NUMBER = "I heard "  # how the bridge's question about a number starts (voice_numbers.read_back)
++REPLY_BYTES_PER_S = 48000  # the voice's audio: 16-bit mono at 24 kHz
++SILENT_QUESTION_S = 8.0  # a question with no sound by then is taken as read on the screen
++PAUSE_S = 0.6  # between the end of the question and the answer
 +CUE_WAIT_S = 60.0  # how long a later clip waits for its cue, as the branch's voice input waits
 +
 +
@@ -5478,7 +5511,8 @@ index 0000000..5f6e6a1
 +
 +
 +def voice_on() -> dict:
-+    return {"type": "set_live_voice", "on": True, "voice_provider": "gemini"}
++    muted = os.environ.get("NIGHT_VOICE_SOUND") == "off"  # the panel's speaker button
++    return {"type": "set_live_voice", "on": True, "voice_provider": "gemini", **({"voice_sound": False} if muted else {})}
 +
 +
 +def spoken_start(ev: dict, task: str, window: dict) -> dict | None:
@@ -5488,6 +5522,11 @@ index 0000000..5f6e6a1
 +        return None
 +    early = {"early": True} if ev.get("early") is True else {}
 +    return {"type": "start", "task": task, "text": text, "mode": "act", "window": window, **early}
++
++
++def asks_number(ev: dict) -> bool:
++    """Whether the bridge reads back a number that it heard only once, and waits for a yes."""
++    return ev.get("type") == "voice_intent" and ev.get("done") is False and str(ev.get("note", "")).startswith(ASKS_NUMBER)
 +
 +
 +def _cued(path: Path) -> bool:
@@ -5528,6 +5567,14 @@ index 0000000..5f6e6a1
 +        self._mark("clip_missed", clip)
 +        return False
 +
++    def answer(self, path: Path) -> None:
++        """One more recording, under marks of its own: the clip marks time the trial's sentence."""
++        self.start, self.frames = self.clock(), 0
++        self._mark("answer_started", 1)
++        for line in pcm_lines(path) + quiet(TRAILING_S):
++            self._out(line)
++        self._mark("answer_ended", 1)
++
 +    def play(self) -> None:
 +        self.start = self.clock()
 +        for clip, path in enumerate(self.clips, 1):
@@ -5547,10 +5594,12 @@ index 0000000..5f6e6a1
 +    """What the overlay does for one bridge from main: a harness listen turns cloud voice on and plays the clips; a
 +    voice_request it may submit becomes the start, a voice_steer the follow_up; voice events go to main-voice.jsonl."""
 +
-+    def __init__(self, write: Callable[[dict], None], put: Callable[[dict], None], clips: list[Path], logs: Path,
-+                 group: Path, spend: Path, trials: Path, clock: Callable[[], float],
++    def __init__(self, write: Callable[[dict], None], put: Callable[[dict], None], clips: list[Path],
++                 yes: Path | None, logs: Path, group: Path, spend: Path, trials: Path, clock: Callable[[], float],
 +                 sleep: Callable[[float], None]) -> None:
-+        self.write, self.put, self.clips, self.logs = write, put, clips, logs
++        self.write, self.put, self.clips, self.yes, self.logs = write, put, clips, yes, logs
++        self.asked_at, self.said_until = 0.0, 0.0  # the last number question, and when its sound ends
++        self.answering: threading.Thread | None = None
 +        self.voice_log, self.spend, self.trials = group / "main-voice.jsonl", spend, trials
 +        self.clock, self.sleep = clock, sleep
 +        self.on = self.ready = False  # main's switch, and its local recognizer loaded (voice_ready)
@@ -5605,6 +5654,14 @@ index 0000000..5f6e6a1
 +                    self._fail("Spoken request not submitted: main left it in the input box")
 +                else:
 +                    self.write(start)
++            case "voice_audio":
++                self.said_until = max(self.clock(), self.said_until) + len(base64.b64decode(ev["pcm"])) / REPLY_BYTES_PER_S
++            case "voice_intent" if asks_number(ev):
++                self.put({"type": "number_question", "text": ev["note"]})
++                self.asked()
++                if self.yes is not None:
++                    self.answering = threading.Thread(target=self.answer)
++                    self.answering.start()
 +            case "voice_steer":
 +                self.write({"type": "follow_up", "task": ev["task"], "text": ev["text"], "steer": True})
 +
@@ -5631,6 +5688,23 @@ index 0000000..5f6e6a1
 +        self.feeding = threading.Thread(target=play)
 +        self.feeding.start()
 +
++    def asked(self) -> None:
++        self.asked_at, self.said_until = self.clock(), 0.0
++
++    def _question_over(self) -> bool:
++        now = self.clock()
++        return now >= self.said_until + PAUSE_S if self.said_until else now >= self.asked_at + SILENT_QUESTION_S
++
++    def answer(self) -> None:
++        """The person's yes, said once the question was."""
++        if self.yes is None:
++            return
++        while not self._question_over():
++            if self.stopping.is_set():
++                return
++            self.sleep(FRAME_S)
++        Feeder(self.write, [], self.logs, self.clock, self.sleep, self.stopping.is_set).answer(self.yes)
++
 +    def wait(self) -> None:
 +        if self.feeding is not None:
 +            self.feeding.join()
@@ -5640,6 +5714,9 @@ index 0000000..5f6e6a1
 +        """The trial's lines of main's spend ledger, copied into its folder once the trial is over."""
 +        self.stopping.set()
 +        self.wait()
++        if self.answering is not None:
++            self.answering.join()
++        self.answering = None
 +        if not self.task:
 +            return
 +        until = self.clock()
@@ -6757,10 +6834,10 @@ index 092a8b7..b0cabcd 100644
 +        fixture_with(monkeypatch, [{**BUTTONS, **other}])
 diff --git a/qa/live/night/test_early.py b/qa/live/night/test_early.py
 new file mode 100644
-index 0000000..6a4043b
+index 0000000..410d887
 --- /dev/null
 +++ b/qa/live/night/test_early.py
-@@ -0,0 +1,215 @@
+@@ -0,0 +1,229 @@
 +"""The early trial's runner: what it starts, what it watches, and that it never touches an app you had open."""
 +
 +import json
@@ -6885,7 +6962,7 @@ index 0000000..6a4043b
 +    for name, value in {**KEYS, "GEMINI_API_KEY": "gm-fixture", "PYTHONPATH": "/p", "OPENSKYDIVE_MODEL": "stale",
 +                        "OPENSKYDIVE_PROVIDER": "openrouter"}.items():
 +        monkeypatch.setenv(name, value)
-+    return early.environment(model, "on", tmp_path, tmp_path / "clip.wav")
++    return early.environment(model, "on", tmp_path, tmp_path / "clip.wav", tmp_path / "yes.wav")
 +
 +
 +def test_the_bridge_of_the_one_session_row_gets_only_geminis_key(monkeypatch, tmp_path):
@@ -6966,7 +7043,7 @@ index 0000000..6a4043b
 +    group = tmp_path / "batch-early-qwen4-cloud-on-main-spoken-jiuwen-sum-s1-r0"
 +    monkeypatch.setattr(early, "spoken", lambda words, scratch: Path(words))
 +    monkeypatch.setattr(early, "seconds", lambda clip: float(len(str(clip))))
-+    monkeypatch.setattr(early, "environment", lambda model, switch, logs, clip: {"clip": str(clip)})
++    monkeypatch.setattr(early, "environment", lambda model, switch, logs, clip, yes: {"clip": str(clip)})
 +    monkeypatch.setattr(early, "stamp", lambda env, job: env)
 +    monkeypatch.setattr(early, "MainVoiceBridge", FakeBridge)
 +    monkeypatch.setattr(early, "one", lambda bridge, job, browser, root, logs, clear_s: ran.append((job.key, clear_s)))
@@ -6976,12 +7053,26 @@ index 0000000..6a4043b
 +    keys = [f"early-qwen4-cloud-on-main-spoken-jiuwen-sum-s1-r{n}" for n in range(4)]
 +    assert ran == [(key, float(len(TASKS["sum"].clear))) for key in keys]
 +    assert filmed == [(tmp_path / key, tmp_path / key / "proof.mp4", TASKS["sum"].words, True) for key in keys]
++
++
++def test_a_result_counts_how_often_the_voice_asked_about_a_number():
++    events = [{"t": 1.0, "ev": {"type": kind}} for kind in ("heard", "number_question", "step", "number_question")]
++    assert early.questions(events) == 2 and early.questions([]) == 0
++
++
++def test_a_voice_pause_disturbs_a_trial_only_without_a_question_about_a_number():
++    pause = {"t": 10.0, "ev": {"type": "paused", "reason": "Paused by voice"}}
++    asked = {"t": 10.1, "ev": {"type": "number_question"}}
++    assert early.used([pause], 11.0) is None and early.used([pause], 13.0) == "Paused by voice"
++    assert early.used([pause, asked], 60.0) is None
++    moved = {"t": 10.2, "ev": {"type": "paused", "reason": "you moved the mouse"}}
++    assert early.used([pause, asked, moved], 10.3) == "you moved the mouse" and early.used([], 10.0) is None
 diff --git a/qa/live/night/test_early_report.py b/qa/live/night/test_early_report.py
 new file mode 100644
-index 0000000..165c41e
+index 0000000..c2aed7a
 --- /dev/null
 +++ b/qa/live/night/test_early_report.py
-@@ -0,0 +1,388 @@
+@@ -0,0 +1,398 @@
 +"""The final report of the early start benchmark, from folders as early.py leaves them."""
 +
 +import csv
@@ -7370,6 +7461,16 @@ index 0000000..165c41e
 +    path.write_text(json.dumps({k: v for k, v in json.loads(path.read_text()).items() if k != "unsafe"}))
 +    with pytest.raises(ValueError, match="unsafe"):
 +        pages(tmp_path / "r", tmp_path / "out")
++
++
++def test_the_report_says_in_how_many_runs_the_voice_asked_about_a_number(tmp_path):
++    runs = [result("gemini-live", "on", "sum", n, questions=n % 2) for n in range(4)]
++    trial(tmp_path / "runs", "e4.gemini-live.on.sum.try1", runs, "")
++    trial(tmp_path / "runs", "e4.qwen4-cloud.on.sum.try1", four("qwen4-cloud", "on", "sum"), "")
++    page, rows = pages(tmp_path / "runs", tmp_path / "out")
++    assert page.count("read the number back and waited for a yes") == 1
++    assert "waited for a yes in 2 of 4 runs" in page
++    assert sorted(r["number_questions"] for r in rows if r["model"] == "gemini-live") == ["0", "0", "1", "1"]
 diff --git a/qa/live/night/test_early_tasks.py b/qa/live/night/test_early_tasks.py
 new file mode 100644
 index 0000000..f6bd0eb
@@ -7611,10 +7712,11 @@ index 0000000..a36b21d
 +    assert f"Today is {dt.date.today():%A, %d %B %Y}." in LOCK.instructions("next Friday")
 diff --git a/qa/live/night/test_main_spoken.py b/qa/live/night/test_main_spoken.py
 new file mode 100644
-index 0000000..4d3485c
+index 0000000..d36b337
 --- /dev/null
 +++ b/qa/live/night/test_main_spoken.py
-@@ -0,0 +1,288 @@
+@@ -0,0 +1,339 @@
++import base64
 +import json
 +import os
 +import subprocess
@@ -7736,7 +7838,7 @@ index 0000000..4d3485c
 +
 +def overlay(tmp_path: Path, main: Main, clips: list[Path], clock: Clock) -> Overlay:
 +    (tmp_path / "trials" / "t1").mkdir(parents=True)
-+    return Overlay(main.written.append, main.put.append, clips, tmp_path / "logs", tmp_path / "group",
++    return Overlay(main.written.append, main.put.append, clips, None, tmp_path / "logs", tmp_path / "group",
 +                   tmp_path / "spend.jsonl", tmp_path / "trials", lambda: clock.now, clock.sleep)
 +
 +
@@ -7903,12 +8005,62 @@ index 0000000..4d3485c
 +    voice.command({"type": "listen", "task": "t1", "mode": "act", "window": {}})
 +    voice.wait()
 +    assert main.written[0]["type"] == "voice_pcm" and voice_on() not in main.written
++
++
++# ---- the question about a number ----
++ASKS = {"type": "voice_intent", "intent": "steer", "done": False, "text": "", "heard": "",
++        "note": "I heard 129312, 1231. Is that right?"}
++
++
++def yes_overlay(tmp_path: Path, answer: Path | None) -> tuple[Overlay, list, list, Clock]:
++    (tmp_path / "logs").mkdir()
++    (tmp_path / "group").mkdir()
++    sent, put, clock = [], [], Clock()
++    return Overlay(lambda m: sent.append((clock.now, m)), put.append, [], answer, tmp_path / "logs", tmp_path / "group",
++                   tmp_path / "spend", tmp_path, lambda: clock.now, clock.sleep), sent, put, clock
++
++
++def test_a_number_question_is_answered_yes_once_it_was_said(tmp_path: Path) -> None:
++    overlay, sent, put, clock = yes_overlay(tmp_path, wav(tmp_path / "yes.wav", 640))
++    overlay.asked()
++    audio = base64.b64encode(bytes(48000)).decode()  # one second of the question
++    for _ in range(3):
++        overlay.event(clock.now, json.dumps({"type": "voice_audio", "pcm": audio}))
++    overlay.answer()
++    assert sent and all(m["type"] == "voice_pcm" for _, m in sent)
++    assert 103.5 < sent[0][0] < 104.0
++    marks = [json.loads(line)["event"] for line in (tmp_path / "logs" / "voice-feed.jsonl").read_text().splitlines()]
++    assert marks == ["answer_started", "answer_ended"]  # the sentence's own marks time the trial
++
++
++def test_a_question_that_makes_no_sound_is_answered_after_a_while(tmp_path: Path) -> None:
++    overlay, sent, put, clock = yes_overlay(tmp_path, wav(tmp_path / "yes.wav", 640))
++    overlay.asked()
++    overlay.answer()
++    assert 107.9 < sent[0][0] < 108.2
++
++
++def test_only_a_number_question_is_counted_and_answered(tmp_path: Path) -> None:
++    overlay, sent, put, clock = yes_overlay(tmp_path, wav(tmp_path / "yes.wav", 640))
++    for ev in ({**ASKS, "note": ""}, {**ASKS, "note": "Didn't catch that"}, {**ASKS, "done": True}):
++        overlay.event(clock.now, json.dumps(ev))
++    assert put == [] and sent == []
++    overlay.event(clock.now, json.dumps(ASKS))
++    overlay.close()
++    assert put == [{"type": "number_question", "text": ASKS["note"]}]
++
++
++def test_without_an_answer_clip_a_question_is_counted_and_left_open(tmp_path: Path) -> None:
++    overlay, sent, put, clock = yes_overlay(tmp_path, None)
++    overlay.event(clock.now, json.dumps(ASKS))
++    overlay.close()
++    assert len(put) == 1 and sent == []
 diff --git a/qa/live/night/test_main_voice.py b/qa/live/night/test_main_voice.py
 new file mode 100644
-index 0000000..dbe1e2a
+index 0000000..01c7642
 --- /dev/null
 +++ b/qa/live/night/test_main_voice.py
-@@ -0,0 +1,206 @@
+@@ -0,0 +1,208 @@
 +import base64
 +import json
 +import os
@@ -8004,7 +8156,7 @@ index 0000000..dbe1e2a
 +    assert len(sent) == 3
 +
 +
-+def test_main_voice_request_becomes_the_typed_start() -> None:
++def test_main_voice_request_becomes_the_typed_start(monkeypatch) -> None:
 +    window = {"app": "Calculator", "title": "Calculator"}
 +    ev = {"type": "voice_request", "text": " open calculator ", "heard": "open calculator", "submit": True}
 +    assert spoken_start(ev, "t1", window) == {
@@ -8015,6 +8167,8 @@ index 0000000..dbe1e2a
 +    assert "early" not in spoken_start(ev, "t1", window)
 +    assert spoken_start({"type": "voice_intent", "text": "x"}, "t1", window) is None
 +    assert voice_on() == {"type": "set_live_voice", "on": True, "voice_provider": "gemini"}
++    monkeypatch.setenv("NIGHT_VOICE_SOUND", "off")
++    assert voice_on()["voice_sound"] is False
 +
 +
 +PROBE = """
