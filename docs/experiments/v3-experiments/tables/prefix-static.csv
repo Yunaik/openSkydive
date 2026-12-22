@@ -1,0 +1,31 @@
+index,mode,frame,sha,target,output,valid,prepare_ms,after_ms,total_ms,tokens,cached,generated
+0,prior,correct-3.jpg,00516283d846dd584611cb3b068b3af12ce864c4d9cb1138d6e9ef734623280f,open the inbox,C 622 270 Inbox,True,0.24,1850.54,1850.79,726,0,11
+0,whole,correct-3.jpg,00516283d846dd584611cb3b068b3af12ce864c4d9cb1138d6e9ef734623280f,open the inbox,C 620 270 Inbox,True,0.09,584.68,584.77,726,0,11
+0,split,correct-3.jpg,00516283d846dd584611cb3b068b3af12ce864c4d9cb1138d6e9ef734623280f,open the inbox,C 620 270 Inbox,True,451.0,310.4,761.4,726,708,11
+1,split,mail-1.jpg,c49445fb2ec05605390e423f36011c021238b731d8265102b06fd434af507ffa,open the newsletters label,C 73 257 Newsletters,True,417.39,283.58,700.97,727,708,11
+1,whole,mail-1.jpg,c49445fb2ec05605390e423f36011c021238b731d8265102b06fd434af507ffa,open the newsletters label,C 73 258 Newsletters,True,0.09,617.01,617.1,727,0,11
+1,prior,mail-1.jpg,c49445fb2ec05605390e423f36011c021238b731d8265102b06fd434af507ffa,open the newsletters label,C 70 259 Newsletters,True,0.09,584.42,584.51,727,0,11
+2,prior,form-1.jpg,fd93ba31d6fab9102f54d74717ebb15e94b6fc985b8a4e58ac9b34b0919d81e5,type the name Ada,T 160 104 Name | Ada,True,0.28,629.4,629.68,727,0,13
+2,whole,form-1.jpg,fd93ba31d6fab9102f54d74717ebb15e94b6fc985b8a4e58ac9b34b0919d81e5,type the name Ada,T 160 105 Name | Ada,True,0.07,610.14,610.21,727,0,13
+2,split,form-1.jpg,fd93ba31d6fab9102f54d74717ebb15e94b6fc985b8a4e58ac9b34b0919d81e5,type the name Ada,T 161 105 Name | Ada,True,414.9,262.66,677.56,727,708,13
+3,split,correct-1.jpg,00516283d846dd584611cb3b068b3af12ce864c4d9cb1138d6e9ef734623280f,open the inbox,C 620 270 Inbox,True,416.42,227.11,643.53,726,708,11
+3,whole,correct-1.jpg,00516283d846dd584611cb3b068b3af12ce864c4d9cb1138d6e9ef734623280f,open the inbox,C 620 270 Inbox,True,0.08,576.0,576.08,726,0,11
+3,prior,correct-1.jpg,00516283d846dd584611cb3b068b3af12ce864c4d9cb1138d6e9ef734623280f,open the inbox,C 622 270 Inbox,True,0.07,576.09,576.17,726,0,11
+4,prior,mail-2.jpg,4b62f4b376460745521719e1c1ff6891be69981fd740e96cb6d88a94d81b2d80,open the newsletters label,C 70 259 Newsletters,True,2.27,576.24,578.51,727,0,11
+4,whole,mail-2.jpg,4b62f4b376460745521719e1c1ff6891be69981fd740e96cb6d88a94d81b2d80,open the newsletters label,C 73 261 Newsletters,True,0.08,584.54,584.62,727,0,11
+4,split,mail-2.jpg,4b62f4b376460745521719e1c1ff6891be69981fd740e96cb6d88a94d81b2d80,open the newsletters label,C 73 261 Newsletters,True,415.53,228.46,643.99,727,708,11
+5,split,form-2.jpg,fd93ba31d6fab9102f54d74717ebb15e94b6fc985b8a4e58ac9b34b0919d81e5,type the name Grace,T 160 105 Name | Grace,True,418.72,271.5,690.22,727,708,13
+5,whole,form-2.jpg,fd93ba31d6fab9102f54d74717ebb15e94b6fc985b8a4e58ac9b34b0919d81e5,type the name Grace,T 160 105 Name | Grace,True,0.08,604.14,604.22,727,0,13
+5,prior,form-2.jpg,fd93ba31d6fab9102f54d74717ebb15e94b6fc985b8a4e58ac9b34b0919d81e5,type the name Grace,T 160 105 Your name | Grace,True,0.08,625.43,625.51,727,0,14
+6,prior,correct-2.jpg,00516283d846dd584611cb3b068b3af12ce864c4d9cb1138d6e9ef734623280f,open the inbox,C 622 270 Inbox,True,0.28,575.2,575.48,726,0,11
+6,whole,correct-2.jpg,00516283d846dd584611cb3b068b3af12ce864c4d9cb1138d6e9ef734623280f,open the inbox,C 620 270 Inbox,True,0.08,575.54,575.62,726,0,11
+6,split,correct-2.jpg,00516283d846dd584611cb3b068b3af12ce864c4d9cb1138d6e9ef734623280f,open the inbox,C 620 270 Inbox,True,414.36,227.88,642.24,726,708,11
+7,split,mail-3.jpg,86ebedee98d461fc22d2d327207c912df9f405de8fb403f41e9f55ad1e048324,open the newsletters label,C 73 261 Newsletters,True,417.4,228.06,645.46,727,708,11
+7,whole,mail-3.jpg,86ebedee98d461fc22d2d327207c912df9f405de8fb403f41e9f55ad1e048324,open the newsletters label,C 73 261 Newsletters,True,0.08,576.9,576.99,727,0,11
+7,prior,mail-3.jpg,86ebedee98d461fc22d2d327207c912df9f405de8fb403f41e9f55ad1e048324,open the newsletters label,C 70 259 Newsletters,True,0.08,575.74,575.82,727,0,11
+8,prior,form-3.jpg,fd93ba31d6fab9102f54d74717ebb15e94b6fc985b8a4e58ac9b34b0919d81e5,type the name Linus,T 160 104 Name | Linus,True,0.22,666.11,666.32,728,0,14
+8,whole,form-3.jpg,fd93ba31d6fab9102f54d74717ebb15e94b6fc985b8a4e58ac9b34b0919d81e5,type the name Linus,T 160 105 Name | Linus,True,0.08,619.13,619.21,728,0,14
+8,split,form-3.jpg,fd93ba31d6fab9102f54d74717ebb15e94b6fc985b8a4e58ac9b34b0919d81e5,type the name Linus,T 161 104 Name | Linus,True,415.46,325.35,740.81,728,708,14
+9,split,correct-3.jpg,00516283d846dd584611cb3b068b3af12ce864c4d9cb1138d6e9ef734623280f,open the inbox,C 620 270 Inbox,True,415.51,227.43,642.95,726,708,11
+9,whole,correct-3.jpg,00516283d846dd584611cb3b068b3af12ce864c4d9cb1138d6e9ef734623280f,open the inbox,C 620 270 Inbox,True,0.08,576.21,576.28,726,0,11
+9,prior,correct-3.jpg,00516283d846dd584611cb3b068b3af12ce864c4d9cb1138d6e9ef734623280f,open the inbox,C 622 270 Inbox,True,0.08,576.34,576.41,726,0,11

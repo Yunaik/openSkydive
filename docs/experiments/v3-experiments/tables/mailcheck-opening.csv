@@ -1,0 +1,34 @@
+image,side,style,passed,reply,ms,tokens,generated,sha
+../r15/flow-1-0-1.png,544,bounds,True,T 160 197 Name | Ada,817.82,694,13,9af1a75cb422751face2956a0fb16ae7d287d6b6ca49ab961385b40afcda95a1
+held-mail-2-0-0.png,544,bounds,True,C 73 362 Newsletters label,633.33,692,12,20d21eb7013b3c6004955ab60c6792bb2b4c0d9b28a371cb4d3d12b617b40bb0
+held-mail-1-0-0.png,544,bounds,False,C 70 240 Newsletters label,596.58,692,12,b0b38d359da4c896078136aaea83e6c12909b989afa650fc68207fa5f7ff0e6e
+../r15/flow-1-0-1.png,544,plain,True,T 162 196 Name | Ada,579.31,616,13,9af1a75cb422751face2956a0fb16ae7d287d6b6ca49ab961385b40afcda95a1
+held-mail-2-0-0.png,544,plain,True,C 73 359 Open Newsletters label,574.49,616,13,20d21eb7013b3c6004955ab60c6792bb2b4c0d9b28a371cb4d3d12b617b40bb0
+held-mail-1-0-0.png,544,plain,True,C 73 359 Newsletters,546.33,616,11,b0b38d359da4c896078136aaea83e6c12909b989afa650fc68207fa5f7ff0e6e
+held-mail-1-0-0.png,544,plain,True,C 73 359 Newsletters,560.85,616,11,b0b38d359da4c896078136aaea83e6c12909b989afa650fc68207fa5f7ff0e6e
+mail-correct-2-0-0.png,544,plain,False,C 49 171 Inbox,535.48,615,10,3c80b71620dad0b7104e954a9a77c6b59e4ea8e66ad53fd61ab6c881df9c37ab
+held-mail-1-0-0.png,544,name,False,C 64 251 Newsletters label,702.61,679,12,b0b38d359da4c896078136aaea83e6c12909b989afa650fc68207fa5f7ff0e6e
+held-mail-1-0-0.png,900,baseline,True,C 66 359 Newsletters,866.26,1158,11,b0b38d359da4c896078136aaea83e6c12909b989afa650fc68207fa5f7ff0e6e
+mail-correct-2-0-0.png,900,baseline,True,C 625 370 Inbox,869.16,1157,11,3c80b71620dad0b7104e954a9a77c6b59e4ea8e66ad53fd61ab6c881df9c37ab
+mail-1-0-0.png,900,baseline,True,C 65 359 Open Newsletters label,900.32,1158,13,bf2c84176edfbf92024d7aa475af55a8473fdd12b8bc102109e5df5cc6fe7b5a
+../r15/flow-1-0-1.png,900,baseline,True,T 160 200 Name field | Ada,915.76,1160,14,9af1a75cb422751face2956a0fb16ae7d287d6b6ca49ab961385b40afcda95a1
+held-mail-correct-2-0-0.png,900,baseline,True,C 621 370 Inbox,874.08,1157,11,1397e4ef28d4d89ade4ac9284c7d8e7f7e0cb712fea61b97a22b5c50b6e4dcf2
+mail-correct-1-0-0.png,900,baseline,True,C 620 367 Inbox,869.45,1157,11,92bb11591c4ec9d82d0fe021740dcb962af260ef9e41a92c45cb19ffeae5ef3b
+mail-2-0-0.png,900,baseline,True,C 68 359 Newsletters,871.78,1158,11,1850494388e433be7004f21603b84f9d5dcf55668faa8934dcd5dd47cb3fdf49
+../r15/flow-2-0-1.png,900,baseline,True,T 160 200 Name | Grace,896.06,1160,13,849f6b6ef674cb4d424e7beaa0f802bdd7b6537b5338bf17a9cd776c0d298623
+mail-correct-3-0-0.png,900,baseline,True,C 620 367 Inbox button,883.02,1157,12,278ced033397da4c203cfa86bc29c1829ae245c8f61355aafd31fffbc9ca172a
+mail-3-0-0.png,900,baseline,True,C 68 359 Newsletters,872.37,1158,11,a7336f762de8e0599a748df4e790025462fe5f9c73bff400c33bd021ad64e31f
+../r15/flow-3-0-1.png,900,baseline,True,T 160 201 Name | Linus,949.09,1161,14,a6d7a355cdd7a5763119871df8d2c2db8ca2db7e770b2019c66d1be979c77953
+held-mail-2-0-0.png,900,baseline,True,C 67 359 Open Newsletters label,900.64,1158,13,20d21eb7013b3c6004955ab60c6792bb2b4c0d9b28a371cb4d3d12b617b40bb0
+mail-correct-2-1-0.png,900,baseline,True,C 47 273 Inbox,874.92,1157,10,1c414e057a9e3cff6bb303406b6223fc14e1f801e9dc5cc68a241931e8a54af0
+held-mail-1-1-0.png,900,baseline,True,C 65 359 Open Newsletters label,900.14,1158,13,92ecbea25b1b3df183d5940742111f5bd5fa947cead0a874c1c0549c1cd29b84
+mail-1-1-0.png,900,baseline,True,C 67 359 Open Newsletters label,898.72,1158,13,8c25ab822164943258626d7f884e9ebc631ad8d45ce44986c1a32076175205e8
+mail-correct-1-1-0.png,900,baseline,True,C 625 367 Inbox,864.53,1157,11,16b4827d3ffed1e1fab1fb89aa9394e386587b37afc995190a6324a83198d9f4
+held-mail-correct-2-1-0.png,900,baseline,True,C 620 368 Inbox,868.88,1157,11,992fa53ec52f4568d5babba8705a2e0fe21d9bfa5925181f1ccffad59963f7dd
+mail-2-1-0.png,900,baseline,True,C 68 359 Newsletters,872.05,1158,11,f56064c821b616de0068384991e6b6e05f9671d2ff2e14ab36f12e0e6de87562
+mail-3-1-0.png,900,baseline,True,C 68 359 Newsletters,870.17,1158,11,4f842a84c9e49005fbac01a9184bf4ab9c7fd87424cd934cc57ad32940f8a08c
+mail-correct-3-1-0.png,900,baseline,True,C 620 367 Inbox button,884.93,1157,12,ac094086101f4557bbc608df2cab95067b67735e4f2ca2969d53111046b4da78
+held-mail-2-1-0.png,900,baseline,True,C 68 359 Newsletters,872.28,1158,11,ae3b6d517f4da854ca9629b254ded644a6106531884268358853dd34a0f443ef
+../r15/flow-1-1-1.png,900,baseline,True,T 160 200 Name | Ada,899.27,1160,13,fd92800432d8fc22970c89cb2fd210f852c05747c1a5f59c63758f6281944d09
+../r15/flow-2-1-1.png,900,baseline,True,T 160 200 Name | Grace,899.15,1160,13,5468964c673aecf91d3d6fd94e9d57d710adea77badc36015e07bc474d4013ca
+../r15/flow-3-1-1.png,900,baseline,True,T 160 200 Name | Linus,912.53,1161,14,459e1623dd8d38cc2d1d77c739cd1cffc5edbdc68cbc8efa427a38fe51ca86bf

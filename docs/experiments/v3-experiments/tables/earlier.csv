@@ -1,0 +1,112 @@
+source,batch,key,agent,model,engine,task,mode,seed,repeat,ending,valid,goal,ok,wall_s,achieved_s,after_speech_s,model_s,first_s,first_op_s,click_grade,clicks_correct,clicks_missed
+measurements,screen2,screen-jiuwen-receipts-s1-r0,jiuwen,,,receipts,,1,0,done,True,True,True,48.548,,,27.086,,7.091,,,
+measurements,screen2,screen-jiuwen-receipts-s1-r1,jiuwen,,,receipts,,1,1,done,True,True,True,45.732,,,24.524,,3.218,,,
+measurements,mail2,screen-v3-o1-mail-correct-s1-r0,v3-o1,claude-haiku-5-5,Anthropic,mail-correct,,1,0,done,True,False,False,18.766,,,14.169,,9.228,,,
+measurements,mail2,screen-v3-o1-mail-correct-s1-r1,v3-o1,claude-haiku-5-5,Anthropic,mail-correct,,1,1,done,True,False,False,13.599,,,11.856,,7.83,,,
+measurements,mail2,screen-v3-o1-mail-s1-r0,v3-o1,claude-haiku-5-5,Anthropic,mail,,1,0,done,True,True,True,18.337,,,9.713,,11.919,,,
+measurements,mail2,screen-v3-o1-mail-s1-r1,v3-o1,claude-haiku-5-5,Anthropic,mail,,1,1,done,True,True,True,16.741,,,10.85,,10.913,,,
+measurements,screen3,screen-v3-f-receipts-s1-r0,v3-f,Fara-7B-8bit,mlx-vlm,receipts,,1,0,failed,True,False,False,17.755,,,12.837,,,,,
+measurements,screen3,screen-v3-f-receipts-s1-r1,v3-f,Fara-7B-8bit,mlx-vlm,receipts,,1,1,failed,True,False,False,12.952,,,9.573,,,,,
+measurements,screen5,screen-v3-f-mail-s1-r0,v3-f,Fara-7B-8bit,mlx-vlm,mail,,1,0,failed,True,False,False,14.925,,,8.508,,10.543,,,
+measurements,screen5,screen-v3-f-mail-s1-r1,v3-f,Fara-7B-8bit,mlx-vlm,mail,,1,1,failed,True,False,False,19.652,,,15.278,,11.462,,,
+measurements,screen6,screen-v3-o1-grid-s1-r0,v3-o1,claude-haiku-5-5,Anthropic,grid,,1,0,done,True,True,True,79.001,,,62.464,,13.234,,,150
+measurements,screen6,screen-v3-o1-grid-s1-r1,v3-o1,claude-haiku-5-5,Anthropic,grid,,1,1,done,True,True,True,62.586,,,52.634,,7.972,,,150
+measurements,screen6,screen-v3-o1-receipts-s1-r0,v3-o1,claude-haiku-5-5,Anthropic,receipts,,1,0,done,True,True,True,85.727,,,33.629,,8.743,,,
+measurements,screen6,screen-v3-o1-receipts-s1-r1,v3-o1,claude-haiku-5-5,Anthropic,receipts,,1,1,done,True,True,True,53.679,,,27.319,,4.225,,,
+measurements,screen7,screen-v3-d-mail-correct-s1-r0,v3-d,gemini-4-live,Gemini Live,mail-correct,,1,0,done,True,False,False,26.996,,,16.815,,11.137,,,
+measurements,screen7,screen-v3-d-mail-correct-s1-r1,v3-d,gemini-4-live,Gemini Live,mail-correct,,1,1,failed,True,False,False,22.674,,,13.529,,3.701,,,
+measurements,screen7,screen-v3-d-mail-s1-r0,v3-d,gemini-4-live,Gemini Live,mail,,1,0,done,True,True,True,13.607,,,5.505,,9.505,,,
+measurements,screen7,screen-v3-d-mail-s1-r1,v3-d,gemini-4-live,Gemini Live,mail,,1,1,done,True,True,True,11.953,,,5.592,,5.687,,,
+measurements,screen7,screen-v3-e-mail-correct-s1-r0,v3-e,gemini-4-live,Gemini Live,mail-correct,,1,0,done,True,False,False,17.2,,,9.412,,8.127,,,
+measurements,screen7,screen-v3-e-mail-correct-s1-r1,v3-e,gemini-4-live,Gemini Live,mail-correct,,1,1,done,True,False,False,17.103,,,12.092,,3.673,,,
+measurements,screen7,screen-v3-e-mail-s1-r0,v3-e,gemini-4-live,Gemini Live,mail,,1,0,done,True,True,True,13.221,,,4.975,,9.702,,,
+measurements,screen7,screen-v3-e-mail-s1-r1,v3-e,gemini-4-live,Gemini Live,mail,,1,1,done,True,False,False,6.508,,,2.062,,5.466,,,
+measurements,screen7,screen-v3-f-mail-correct-s1-r0,v3-f,Fara-7B-8bit,mlx-vlm,mail-correct,,1,0,failed,True,False,False,28.188,,,23.612,,8.373,,,
+measurements,screen7,screen-v3-f-mail-correct-s1-r1,v3-f,Fara-7B-8bit,mlx-vlm,mail-correct,,1,1,failed,True,False,False,26.986,,,24.076,,6.536,,,
+measurements,screen8,screen-jiuwen-grid-s1-r0,jiuwen,claude-haiku-5-5,Anthropic,grid,,1,0,done,True,True,True,52.342,,,43.641,,13.035,,,150
+measurements,screen8,screen-jiuwen-grid-s1-r1,jiuwen,claude-haiku-5-5,Anthropic,grid,,1,1,done,True,True,True,26.403,,,24.4,,6.761,,,150
+measurements,screen8,screen-v3-d-grid-s1-r0,v3-d,gemini-4-live,Gemini Live,grid,,1,0,done,True,False,False,5.727,,,2.799,,,,,
+measurements,screen8,screen-v3-d-grid-s1-r1,v3-d,gemini-4-live,Gemini Live,grid,,1,1,done,True,False,False,6.557,,,4.531,,,,,
+measurements,screen8,screen-v3-e-receipts-s1-r0,v3-e,gemini-4-live,Gemini Live,receipts,,1,0,done,True,True,True,35.614,,,11.626,,9.371,,,
+measurements,screen8,screen-v3-e-receipts-s1-r1,v3-e,gemini-4-live,Gemini Live,receipts,,1,1,done,True,True,True,26.619,,,6.892,,2.255,,,
+measurements,screen8,screen-v3-f-grid-s1-r0,v3-f,Fara-7B-8bit,mlx-vlm,grid,,1,0,failed,True,True,True,11.225,,,8.026,,4.458,,,150
+measurements,screen8,screen-v3-f-grid-s1-r1,v3-f,Fara-7B-8bit,mlx-vlm,grid,,1,1,failed,True,True,True,4.604,,,4.011,,2.069,,,150
+measurements,screen9,screen-v3-d-receipts-s1-r0,v3-d,gemini-4-live,Gemini Live,receipts,,1,0,done,True,False,False,9.901,,,5.209,,7.321,,,
+measurements,screen9,screen-v3-d-receipts-s1-r1,v3-d,gemini-4-live,Gemini Live,receipts,,1,1,done,True,True,True,26.968,,,6.254,,2.585,,,
+measurements,screen9,screen-v3-e-grid-s1-r0,v3-e,gemini-4-live,Gemini Live,grid,,1,0,done,True,True,True,70.433,,,39.66,,7.1,,,149
+measurements,screen9,screen-v3-e-grid-s1-r1,v3-e,gemini-4-live,Gemini Live,grid,,1,1,failed,True,True,True,8.878,,,6.091,,5.827,,,150
+measurements,tune1,pair2-v3-o1-grid-s4-r0,v3-o1,claude-haiku-5-5,Anthropic,grid,,4,0,done,True,True,True,35.196,,,30.222,,9.317,,,150
+measurements,resumeReceipts,pair0-v3-o1-receipts-s4-r1,v3-o1,claude-haiku-5-5,Anthropic,receipts,,4,1,done,True,True,True,78.345,,,30.93,,7.45,,,
+measurements,resumeReceipts,pair0-v3-o1-receipts-s5-r0,v3-o1,claude-haiku-5-5,Anthropic,receipts,,5,0,done,True,True,True,54.978,,,31.392,,7.601,,,
+measurements,resumeReceipts,pair0-v3-o1-receipts-s5-r1,v3-o1,claude-haiku-5-5,Anthropic,receipts,,5,1,done,True,True,True,51.355,,,27.44,,6.779,,,
+measurements,resumeReceipts,pair0-v3-o1-receipts-s6-r0,v3-o1,claude-haiku-5-5,Anthropic,receipts,,6,0,failed,True,False,False,28.285,,,21.394,,9.575,,,
+measurements,resumeReceipts,pair0-v3-o1-receipts-s6-r1,v3-o1,claude-haiku-5-5,Anthropic,receipts,,6,1,done,True,True,True,46.303,,,24.311,,7.425,,,
+measurements,resumeSpeech,pair0-v3-o1-receipts-s4-r0,v3-o1,claude-haiku-5-5,Anthropic,receipts,,4,0,done,True,True,True,50.223,,,26.664,,8.802,,,
+measurements,resumeSpeech,pair1-v3-o1-mail-s4-r0,v3-o1,claude-haiku-5-5,Anthropic,mail,,4,0,done,True,True,True,22.089,,,11.626,,15.993,,,
+measurements,resumeSpeech,pair1-v3-o1-mail-s4-r1,v3-o1,claude-haiku-5-5,Anthropic,mail,,4,1,done,True,True,True,23.347,,,10.337,,12.162,,,
+measurements,resumeSpeech,pair1-v3-o1-mail-s5-r0,v3-o1,claude-haiku-5-5,Anthropic,mail,,5,0,done,True,True,True,18.048,,,9.789,,11.249,,,
+measurements,resumeSpeech,pair1-v3-o1-mail-s6-r0,v3-o1,claude-haiku-5-5,Anthropic,mail,,6,0,done,True,True,True,31.722,,,19.821,,13.687,,,
+measurements,resumeSpeech,pair1-v3-o1-mail-s6-r1,v3-o1,claude-haiku-5-5,Anthropic,mail,,6,1,done,True,True,True,20.942,,,11.146,,12.596,,,
+measurements,resumeSpeech,pair3-v3-o1-mail-correct-s4-r0,v3-o1,claude-haiku-5-5,Anthropic,mail-correct,,4,0,done,True,False,False,15.021,,,11.307,,8.986,,,
+measurements,resumeSpeech,pair3-v3-o1-mail-correct-s4-r1,v3-o1,claude-haiku-5-5,Anthropic,mail-correct,,4,1,done,True,True,True,28.942,,,19.626,,9.032,,,
+measurements,resumeSpeech,pair3-v3-o1-mail-correct-s5-r0,v3-o1,claude-haiku-5-5,Anthropic,mail-correct,,5,0,done,True,False,False,14.065,,,9.713,,7.481,,,
+measurements,resumeSpeech,pair3-v3-o1-mail-correct-s5-r1,v3-o1,claude-haiku-5-5,Anthropic,mail-correct,,5,1,done,True,True,True,28.863,,,20.33,,11.222,,,
+measurements,resumeSpeech,pair3-v3-o1-mail-correct-s6-r0,v3-o1,claude-haiku-5-5,Anthropic,mail-correct,,6,0,done,True,False,False,17.935,,,13.453,,9.252,,,
+measurements,resumeSpeech,pair3-v3-o1-mail-correct-s6-r1,v3-o1,claude-haiku-5-5,Anthropic,mail-correct,,6,1,done,True,True,True,32.263,,,22.839,,10.565,,,
+measurements,resumeGrid,pair1-v3-o1-mail-s5-r1,v3-o1,claude-haiku-5-5,Anthropic,mail,,5,1,done,True,True,True,20.759,,,10.819,,13.275,,,
+measurements,resumeGrid,pair2-v3-o1-grid-s4-r1,v3-o1,claude-haiku-5-5,Anthropic,grid,,4,1,stopped,True,True,False,21.12,,,12.532,,15.864,,,150
+measurements,resumeGrid,pair2-v3-o1-grid-s5-r0,v3-o1,claude-haiku-5-5,Anthropic,grid,,5,0,failed,True,True,True,101.586,,,78.684,,12.618,,,150
+measurements,resumeGrid,pair2-v3-o1-grid-s5-r1,v3-o1,claude-haiku-5-5,Anthropic,grid,,5,1,stopped,True,True,False,17.372,,,11.032,,13.043,,,150
+measurements,resumeGrid,pair2-v3-o1-grid-s6-r0,v3-o1,claude-haiku-5-5,Anthropic,grid,,6,0,done,True,True,True,47.946,,,38.577,,9.671,,,150
+measurements,resumeGrid,pair2-v3-o1-grid-s6-r1,v3-o1,claude-haiku-5-5,Anthropic,grid,,6,1,stopped,True,True,False,17.074,,,11.55,,13.185,,,150
+measurements,resumeFinal,calibrate-v3-o1-click-wait-s1-r0,v3-o1,claude-haiku-5-5,Anthropic,click-wait,,1,0,done,True,True,True,76.938,,,56.851,,12.738,,27,0
+measurements,resumeFinal,calibrate-v3-o1-click-wait-s1-r1,v3-o1,claude-haiku-5-5,Anthropic,click-wait,,1,1,done,True,True,True,71.714,,,56.365,,7.86,,26,0
+measurements,resumeFinal,calibrate-v3-o1-click-wait-s2-r0,v3-o1,claude-haiku-5-5,Anthropic,click-wait,,2,0,done,True,True,True,76.796,,,56.784,,12.64,,26,0
+measurements,resumeFinal,calibrate-v3-o1-click-wait-s2-r1,v3-o1,claude-haiku-5-5,Anthropic,click-wait,,2,1,done,True,True,True,72.632,,,57.356,,9.202,,25,0
+measurements,resumeFinal,calibrate-v3-o1-click-wait-s3-r0,v3-o1,claude-haiku-5-5,Anthropic,click-wait,,3,0,done,True,True,True,74.855,,,58.231,,10.012,,24,0
+measurements,resumeFinal,calibrate-v3-o1-click-wait-s3-r1,v3-o1,claude-haiku-5-5,Anthropic,click-wait,,3,1,done,True,True,True,78.196,,,61.845,,13.228,,25,0
+measurements,resumeFinal,verify-v3-o1-grid-s1-r0,v3-o1,claude-haiku-5-5,Anthropic,grid,,1,0,done,True,True,True,41.276,,,35.294,,8.811,,,150
+measurements,resumeFinal,verify-v3-o1-grid-s1-r1,v3-o1,claude-haiku-5-5,Anthropic,grid,,1,1,failed,True,True,True,97.623,,,76.919,,7.266,,,150
+measurements,resumeFinal,verify-v3-o1-grid-s1-r2,v3-o1,claude-haiku-5-5,Anthropic,grid,,1,2,done,True,True,True,29.81,,,24.958,,7.403,,,150
+measurements,resumeFinal,verify-v3-o1-grid-s1-r3,v3-o1,claude-haiku-5-5,Anthropic,grid,,1,3,done,True,True,True,72.496,,,59.314,,7.273,,,150
+measurements,resumeFinal,verify-v3-o1-mail-correct-s1-r0,v3-o1,claude-haiku-5-5,Anthropic,mail-correct,,1,0,done,True,False,False,13.8,,,6.569,,8.755,,,
+measurements,resumeFinal,verify-v3-o1-mail-correct-s1-r1,v3-o1,claude-haiku-5-5,Anthropic,mail-correct,,1,1,done,True,False,False,13.54,,,6.206,,6.817,,,
+measurements,resumeFinal,verify-v3-o1-mail-correct-s1-r2,v3-o1,claude-haiku-5-5,Anthropic,mail-correct,,1,2,done,True,False,False,12.133,,,4.734,,6.441,,,
+measurements,resumeFinal,verify-v3-o1-mail-correct-s1-r3,v3-o1,claude-haiku-5-5,Anthropic,mail-correct,,1,3,done,True,False,False,10.944,,,5.464,,5.979,,,
+measurements,resumeFinal,verify-v3-o1-mail-correct-s2-r0,v3-o1,claude-haiku-5-5,Anthropic,mail-correct,,2,0,done,True,True,True,29.663,,,19.237,,9.599,,,
+measurements,resumeFinal,verify-v3-o1-mail-correct-s2-r1,v3-o1,claude-haiku-5-5,Anthropic,mail-correct,,2,1,done,True,False,False,12.197,,,5.268,,6.309,,,
+measurements,resumeFinal,verify-v3-o1-mail-correct-s2-r2,v3-o1,claude-haiku-5-5,Anthropic,mail-correct,,2,2,done,True,False,False,12.657,,,5.279,,6.764,,,
+measurements,resumeFinal,verify-v3-o1-mail-correct-s2-r3,v3-o1,claude-haiku-5-5,Anthropic,mail-correct,,2,3,done,True,False,False,13.135,,,5.829,,6.612,,,
+measurements,resumeFinal,verify-v3-o1-mail-correct-s3-r0,v3-o1,claude-haiku-5-5,Anthropic,mail-correct,,3,0,done,True,True,True,32.274,,,21.509,,10.583,,,
+measurements,resumeFinal,verify-v3-o1-mail-correct-s3-r1,v3-o1,claude-haiku-5-5,Anthropic,mail-correct,,3,1,done,True,False,False,13.405,,,6.35,,7.852,,,
+measurements,resumeFinal,verify-v3-o1-mail-correct-s3-r2,v3-o1,claude-haiku-5-5,Anthropic,mail-correct,,3,2,done,True,False,False,12.508,,,5.099,,6.76,,,
+measurements,resumeFinal,verify-v3-o1-mail-correct-s3-r3,v3-o1,claude-haiku-5-5,Anthropic,mail-correct,,3,3,done,True,True,True,24.894,,,15.773,,5.739,,,
+measurements,resumeFinal,verify-v3-o1-mail-s1-r0,v3-o1,claude-haiku-5-5,Anthropic,mail,,1,0,done,True,True,True,19.054,,,7.795,,12.783,,,
+measurements,resumeFinal,verify-v3-o1-mail-s1-r1,v3-o1,claude-haiku-5-5,Anthropic,mail,,1,1,done,True,True,True,21.261,,,8.24,,10.249,,,
+measurements,resumeFinal,verify-v3-o1-mail-s1-r2,v3-o1,claude-haiku-5-5,Anthropic,mail,,1,2,done,True,True,True,22.364,,,9.205,,10.873,,,
+measurements,resumeFinal,verify-v3-o1-mail-s1-r3,v3-o1,claude-haiku-5-5,Anthropic,mail,,1,3,done,True,True,True,24.162,,,8.401,,10.527,,,
+measurements,resumeFinal,verify-v3-o1-mail-s2-r0,v3-o1,claude-haiku-5-5,Anthropic,mail,,2,0,done,True,True,True,25.489,,,10.225,,13.929,,,
+measurements,resumeFinal,verify-v3-o1-mail-s2-r1,v3-o1,claude-haiku-5-5,Anthropic,mail,,2,1,done,True,True,True,17.366,,,7.395,,9.855,,,
+measurements,resumeFinal,verify-v3-o1-mail-s2-r2,v3-o1,claude-haiku-5-5,Anthropic,mail,,2,2,done,True,True,True,21.826,,,8.729,,10.318,,,
+measurements,resumeFinal,verify-v3-o1-mail-s2-r3,v3-o1,claude-haiku-5-5,Anthropic,mail,,2,3,done,True,True,True,22.116,,,9.015,,11.135,,,
+measurements,resumeFinal,verify-v3-o1-mail-s3-r0,v3-o1,claude-haiku-5-5,Anthropic,mail,,3,0,done,True,True,True,20.587,,,9.94,,14.626,,,
+measurements,resumeFinal,verify-v3-o1-mail-s3-r1,v3-o1,claude-haiku-5-5,Anthropic,mail,,3,1,done,True,True,True,18.925,,,8.926,,10.8,,,
+measurements,resumeFinal,verify-v3-o1-mail-s3-r2,v3-o1,claude-haiku-5-5,Anthropic,mail,,3,2,done,True,True,True,18.896,,,8.889,,10.336,,,
+measurements,resumeFinal,verify-v3-o1-mail-s3-r3,v3-o1,claude-haiku-5-5,Anthropic,mail,,3,3,done,True,True,True,15.911,,,6.405,,9.657,,,
+measurements,resumeFinal,verify-v3-o1-receipts-s1-r0,v3-o1,claude-haiku-5-5,Anthropic,receipts,,1,0,done,True,True,True,47.315,,,25.388,,7.301,,,
+measurements,resumeFinal,verify-v3-o1-receipts-s1-r1,v3-o1,claude-haiku-5-5,Anthropic,receipts,,1,1,done,True,True,True,52.427,,,25.83,,3.762,,,
+measurements,resumeFinal,verify-v3-o1-receipts-s1-r2,v3-o1,claude-haiku-5-5,Anthropic,receipts,,1,2,done,True,True,True,63.471,,,34.888,,4.669,,,
+measurements,resumeFinal,verify-v3-o1-receipts-s1-r3,v3-o1,claude-haiku-5-5,Anthropic,receipts,,1,3,done,True,True,True,76.937,,,35.829,,4.882,,,
+measurements,resumeFinal,verify-v3-o1-receipts-s2-r0,v3-o1,claude-haiku-5-5,Anthropic,receipts,,2,0,done,True,True,True,55.712,,,32.607,,6.239,,,
+measurements,resumeFinal,verify-v3-o1-receipts-s2-r1,v3-o1,claude-haiku-5-5,Anthropic,receipts,,2,1,done,True,True,True,45.344,,,23.254,,3.55,,,
+measurements,resumeFinal,verify-v3-o1-receipts-s2-r2,v3-o1,claude-haiku-5-5,Anthropic,receipts,,2,2,done,True,True,True,48.972,,,27.505,,5.419,,,
+measurements,resumeFinal,verify-v3-o1-receipts-s2-r3,v3-o1,claude-haiku-5-5,Anthropic,receipts,,2,3,done,True,True,True,51.293,,,31.351,,4.125,,,
+measurements,resumeFinal,verify-v3-o1-receipts-s3-r0,v3-o1,claude-haiku-5-5,Anthropic,receipts,,3,0,done,True,True,True,51.428,,,28.368,,7.684,,,
+measurements,resumeFinal,verify-v3-o1-receipts-s3-r1,v3-o1,claude-haiku-5-5,Anthropic,receipts,,3,1,done,True,True,True,62.326,,,41.381,,4.376,,,
+measurements,resumeFinal,verify-v3-o1-receipts-s3-r2,v3-o1,claude-haiku-5-5,Anthropic,receipts,,3,2,done,True,True,True,55.414,,,33.531,,4.788,,,
+measurements,resumeFinal,verify-v3-o1-receipts-s3-r3,v3-o1,claude-haiku-5-5,Anthropic,receipts,,3,3,done,True,False,False,10.778,,,9.414,,2.938,,,
+measurements,resumeNext,verify-v3-o1-grid-s2-r0,v3-o1,claude-haiku-5-5,Anthropic,grid,,2,0,done,True,True,True,52.357,,,40.565,,14.107,,,150
+measurements,resumeNext,verify-v3-o1-grid-s2-r1,v3-o1,claude-haiku-5-5,Anthropic,grid,,2,1,done,True,True,True,43.236,,,37.909,,7.106,,,150
+measurements,resumeNext,verify-v3-o1-grid-s2-r2,v3-o1,claude-haiku-5-5,Anthropic,grid,,2,2,done,True,True,True,57.276,,,50.287,,8.893,,,150
+measurements,resumeNext,verify-v3-o1-grid-s2-r3,v3-o1,claude-haiku-5-5,Anthropic,grid,,2,3,done,True,True,True,35.81,,,31.657,,6.606,,,150
+measurements,resumeNext,verify-v3-o1-grid-s3-r0,v3-o1,claude-haiku-5-5,Anthropic,grid,,3,0,done,True,True,True,48.64,,,40.72,,12.322,,,150

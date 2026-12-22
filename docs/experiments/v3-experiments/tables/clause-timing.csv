@@ -1,0 +1,6 @@
+setting,valid,during_speech,mail_clause_ms,mail_reply_ms,form_reply_ms,inbox_reply_ms,mean_command_ms,median_command_ms,p95_command_ms
+Stream 900,7,6,581.56,1674.48,5731.59,2438.34,1239.81,1160.97,1807.2
+Continued checks 900,7,7,414.95,1661.53,5194.93,2456.39,1252.68,1234.97,1426.24
+Stop checks 900,7,7,417.86,1569.34,5137.28,2436.31,1203.05,1153.66,1506.06
+Stream 544,7,7,577.29,1404.79,5387.05,2140.96,893.54,830.86,1288.5
+Stop checks 544,7,7,415.78,1234.67,4796.01,2169.12,819.91,836.12,854.25

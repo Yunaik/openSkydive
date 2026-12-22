@@ -1,0 +1,91 @@
+diff --git a/README.md b/README.md
+index cc657fe13a11ff60289432c476f7b3069aec5c33..c2282c629e8f34644fc7acee3d72dd4696b798ff 100644
+--- a/README.md
++++ b/README.md
+@@ -450,6 +450,11 @@ in Settings → Updates → *Check for updates*.
+
+ ## What leaves your computer
+
++- The Studio benchmark uses cached Fara-7B and Holo-3.1-4B weights. The initial download from
++  Hugging Face contacts the model host. With the local MLX server and Parakeet, the vision
++  requests and recorded speech stay on the Mac. The optional Scribe route sends recordings
++  through OpenRouter to ElevenLabs. Cloud agents receive the task and test-window content.
++  The recorder saves synthetic window video and task events locally.
+ - **To the model provider you pick:** your task, and the screenshots and accessibility text of the apps the
+   agent works in. In [Private mode](#private-mode), only steps that pass the check run. Those steps read
+   screenshots and accessibility text from the one app you share. Code written to get past the check is not covered; see
+diff --git a/docs/local-model.md b/docs/local-model.md
+index fa065b1369d4a84b29f48e611cf4825cf9831359..105bedc1b4d1c2324d8911027b8882db55288479 100644
+--- a/docs/local-model.md
++++ b/docs/local-model.md
+@@ -571,3 +571,70 @@ reason is not tried again until the bridge restarts. The load time is written to
+ - **Window titles**: a title that contains `onScreen=false` or `Coordinate mapping: stale` makes the picture
+   wrongly unusable (cautious: never wrongly usable).
+ - **`watch_and_click`**: its own limits are in [its section](#known-limits-of-watch_and_click).
++
++## Studio experiment with local vision on 20 December 2026
++
++Design F uses one local model to choose each input from the current window. Test Fara-7B first.
++If the model fails the desktop checks, evaluate a different local model or serving engine.
++The first fallback on this Mac is Holo-3.1-4B. Both cached models use 8-bit weights.
++
++Run each command in its own terminal with MLX VLM 0.8.5 and the model weights already installed.
++
++```sh
++HF_HUB_OFFLINE=1 python -m mlx_vlm.server --host 127.0.0.1 --port 18091 --model mlx-community/Fara-7B-8bit
++HF_HUB_OFFLINE=1 python -m mlx_vlm.server --host 127.0.0.1 --port 18092 --model mlx-community/Holo-3.1-4B-8bit
++```
++
++Set `OPENSKYDIVE_LOCAL_VISION_MODEL` to the exact model name above and
++`OPENSKYDIVE_LOCAL_VISION_URL` to the matching loopback URL with the `/v1` suffix.
++Set `OPENSKYDIVE_LOCAL_VISION_APP` to the test app. Use `OPENSKYDIVE_AGENT=v3-f`.
++The Studio runner checks the private test window before each task and during the run.
++`OPENSKYDIVE_LOCAL_LATEST=1` keeps the instruction and previous actions and sends only
++the latest image. Holo completed the cold and warm form checks with this option.
++Fara used `OPENSKYDIVE_FARA_JSON=1` for structured actions. This option also selects
++the latest image and stops a third identical action on an unchanged screen.
++
++The fixed-image probe in `qa/live/engine_sweep.py` asks for a point and checks it against
++the target rectangle. The desktop trials require the model to select the next operation
++and verify the result. Use the page judge for task completion and an observed input for delivery time.
++
++The second probe used 20 distinct 900 by 900 test images. Each model saw one warm-up
++and three passes at temperature zero. The first probe reused images across targets.
++The timings below include misses. The hosted pilots ran during the second probe.
++
++| Model on MLX | Correct points | Median response | 95th percentile |
++|---|---:|---:|---:|
++| Fara-7B | 60/60 | 1.324 s | 1.391 s |
++| Holo-3.1-4B | 51/60 | 1.133 s | 1.229 s |
++
++Only Fara hit every target. Fara missed the star on the actual form. Holo submitted the
++correct form twice and failed all four recorded corrections. Keep the local model choice
++open. Ollama, llama.cpp, vllm-omni and sglang-omni were unavailable in this environment.
++A comparison of serving engines still requires identical model weights on another engine.
++
++### Local protocol for the focused comparison
++
++The Studio runner sets `OPENSKYDIVE_LOCAL_BRIEF=1` for the focused F trials.
++One local model reads the current window and chooses the next action. The bridge
++uses the shared app name, sends one screenshot per request and keeps short descriptions
++of earlier inputs. Fara uses a 672 × 672 view of the 900 × 900 window. Holo points in
++thousandths of the window dimensions. Each model returns a structured action with a
++short title. The bridge validates the action and asks the existing authorization gate.
++
++The experiment permits one text entry per trial. The value must occur in the request.
++Use this setting only for the focused tasks. Tasks that require several text entries
++need a separate protocol. A correction can arrive during window capture. The bridge
++discards the superseded capture and asks for a fresh one before the next decision.
++
++Compare elapsed time with `model_call_ended` and `vision_frame` in the run log. MLX
++reports prompt evaluation and output generation. The request also includes server
++and transport time. The capture-to-dispatch timer ends before the driver acts.
++Measure the page event separately when evaluating the age of a click.
++
++Fara passed both cold and warm runs of typed and spoken form and ordinary mail.
++It missed both recorded corrections. Holo missed all ten form and mail trials.
++The warm Fara mail run took 8.02 seconds with typed input and 14.88 seconds with
++recorded speech. Four model calls took 6.22 seconds on the recorded trial.
++Prompt evaluation took 1.91 seconds and output generation took 3.99 seconds.
++The first speed experiment should shorten the generated action while preserving
++the evidence that the final operation happened.

@@ -1,0 +1,4 @@
+layout,word_to_clause_ms,speech_end_to_final_text_ms,end_detection_ms,end_detection_to_final_text_ms,speech_end_to_draft_ready_ms,draft_recheck_plus_delivery_ms,select_to_archive_ms,archive_inference_ms,measured_wait_ms,estimated_wait_if_draft_ready_at_final_ms,estimated_wait_if_draft_ready_at_final_and_archive_model_instant_ms,estimated_extra_cut_to_close_ms
+1,625.6,754.0,287.5,466.5,1085.0,348.0,1555.0,1027.9,2988.0,2657.0,1629.1,9.1
+2,680.1,727.0,286.7,440.3,1130.0,361.0,1501.0,956.0,2992.0,2589.0,1633.0,13.0
+3,674.9,701.0,288.2,412.8,1147.0,351.0,1525.0,962.5,3023.0,2577.0,1614.5,-5.5

@@ -1,0 +1,221 @@
+phase,rule,speed_pct,task,expected,accepted,grade,audio_ms,source,last_decode_ms,full_clip_check
+Initial,Stream,100,mail,open the newsletters label,open the newsletters label,exact,4160,stream,49.4,
+Initial,First agreement +80,100,mail,open the newsletters label,open the newsletters label,exact,4160,stream,49.4,
+Initial,First agreement +160,100,mail,open the newsletters label,open the newsletters label,exact,4000,parallel,47.27,
+Initial,Checked,100,mail,open the newsletters label,open the newsletters label,exact,4000,parallel,47.27,
+Initial,Stream,100,correct,open the inbox,open the inbox,exact,1280,stream,35.17,
+Initial,First agreement +80,100,correct,open the inbox,open the inbox,exact,1280,stream,35.17,
+Initial,First agreement +160,100,correct,open the inbox,open the inbox,exact,1120,parallel,33.0,
+Initial,Checked,100,correct,open the inbox,open the inbox,exact,1280,stream,35.17,
+Initial,Stream,100,Ada,type the name ada,type the name ada,exact,4480,stream,53.16,
+Initial,First agreement +80,100,Ada,type the name ada,type the name ada,exact,3920,parallel,45.02,
+Initial,First agreement +160,100,Ada,type the name ada,type the name ada,exact,4480,stream,53.16,
+Initial,Checked,100,Ada,type the name ada,type the name ada,exact,3920,parallel,45.02,
+Initial,Stream,100,Grace,type the name grace,type the name grace,exact,4480,stream,51.13,
+Initial,First agreement +80,100,Grace,type the name grace,type the name grace,exact,3920,parallel,44.07,
+Initial,First agreement +160,100,Grace,type the name grace,type the name grace,exact,4000,parallel,44.64,
+Initial,Checked,100,Grace,type the name grace,type the name grace,exact,3920,parallel,44.07,
+Initial,Stream,100,Linus,type the name linus,type the name linus,exact,4480,stream,49.77,
+Initial,First agreement +80,100,Linus,type the name linus,type the name linus,exact,3920,parallel,44.64,
+Initial,First agreement +160,100,Linus,type the name linus,type the name linus,exact,4000,parallel,45.65,
+Initial,Checked,100,Linus,type the name linus,type the name linus,exact,3920,parallel,44.64,
+Initial,Stream,96,mail,open the newsletters label,open the newsletters label,exact,4800,stream,53.92,
+Initial,First agreement +80,96,mail,open the newsletters label,open the newsletter,wrong,3600,parallel,43.09,
+Initial,First agreement +160,96,mail,open the newsletters label,open the newsletter,wrong,3680,parallel,42.93,
+Initial,Checked,96,mail,open the newsletters label,open the newsletters label,exact,4640,parallel,49.56,
+Initial,Stream,96,correct,open the inbox,open the inbox,exact,1920,stream,35.38,
+Initial,First agreement +80,96,correct,open the inbox,open the inbox,exact,1680,parallel,34.71,
+Initial,First agreement +160,96,correct,open the inbox,open the inbox,exact,1120,parallel,32.92,
+Initial,Checked,96,correct,open the inbox,open the inbox,exact,1920,stream,35.38,
+Initial,Stream,96,Ada,type the name ada,type the name ada,exact,4480,stream,48.32,
+Initial,First agreement +80,96,Ada,type the name ada,type the name ada,exact,3920,parallel,44.24,
+Initial,First agreement +160,96,Ada,type the name ada,type the name ada,exact,4000,parallel,44.35,
+Initial,Checked,96,Ada,type the name ada,type the name ada,exact,3920,parallel,44.24,
+Initial,Stream,96,Grace,type the name grace,type the name grave,wrong,4800,stream,51.83,
+Initial,First agreement +80,96,Grace,type the name grace,type the name grave,wrong,4800,stream,51.83,
+Initial,First agreement +160,96,Grace,type the name grace,type the name grave,wrong,4800,stream,51.83,
+Initial,Checked,96,Grace,type the name grace,,absent,,none,,
+Initial,Stream,96,Linus,type the name linus,type the name liners,wrong,4800,stream,50.22,
+Initial,First agreement +80,96,Linus,type the name linus,type the name liners,wrong,4800,stream,50.22,
+Initial,First agreement +160,96,Linus,type the name linus,type the name liners,wrong,4800,stream,50.22,
+Initial,Checked,96,Linus,type the name linus,,absent,,none,,
+Initial,Stream,104,mail,open the newsletters label,open the newsletters label,exact,4480,stream,51.17,
+Initial,First agreement +80,104,mail,open the newsletters label,open the newsletter,wrong,3280,parallel,42.38,
+Initial,First agreement +160,104,mail,open the newsletters label,open the newsletter,wrong,3360,parallel,41.02,
+Initial,Checked,104,mail,open the newsletters label,open the newsletters label,exact,4320,parallel,50.27,
+Initial,Stream,104,correct,open the inbox,open the inbox,exact,1920,stream,38.89,
+Initial,First agreement +80,104,correct,open the inbox,open the inbox,exact,1680,parallel,34.18,
+Initial,First agreement +160,104,correct,open the inbox,open the inbox,exact,1760,parallel,37.46,
+Initial,Checked,104,correct,open the inbox,open the inbox,exact,1920,stream,38.89,
+Initial,Stream,104,Ada,type the name ada,type the name ada,exact,4160,stream,50.17,
+Initial,First agreement +80,104,Ada,type the name ada,type the name ada,exact,3600,parallel,44.25,
+Initial,First agreement +160,104,Ada,type the name ada,type the name ada,exact,3680,parallel,45.07,
+Initial,Checked,104,Ada,type the name ada,type the name ada,exact,3600,parallel,44.25,
+Initial,Stream,104,Grace,type the name grace,type the name grace,exact,4160,stream,49.71,
+Initial,First agreement +80,104,Grace,type the name grace,type the name grace,exact,3920,parallel,43.84,
+Initial,First agreement +160,104,Grace,type the name grace,type the name grace,exact,4000,parallel,48.45,
+Initial,Checked,104,Grace,type the name grace,type the name grace,exact,3920,parallel,43.84,
+Initial,Stream,104,Linus,type the name linus,type the name liners,wrong,4480,stream,50.79,
+Initial,First agreement +80,104,Linus,type the name linus,type the name liners,wrong,4480,stream,50.79,
+Initial,First agreement +160,104,Linus,type the name linus,type the name liners,wrong,4480,stream,50.79,
+Initial,Checked,104,Linus,type the name linus,,absent,,none,,
+Initial,Stream,92,mail,open the newsletters label,open the newsletters label,exact,5120,stream,52.48,
+Initial,First agreement +80,92,mail,open the newsletters label,open the newsletters label,exact,4560,parallel,46.03,
+Initial,First agreement +160,92,mail,open the newsletters label,open the newsletters label,exact,4640,parallel,45.05,
+Initial,Checked,92,mail,open the newsletters label,open the newsletters label,exact,4640,parallel,45.05,
+Initial,Stream,92,correct,open the inbox,open the inbox,exact,1920,stream,34.58,
+Initial,First agreement +80,92,correct,open the inbox,open the inbox,exact,1680,parallel,36.26,
+Initial,First agreement +160,92,correct,open the inbox,open the inbox,exact,1760,parallel,34.84,
+Initial,Checked,92,correct,open the inbox,open the inbox,exact,1920,stream,34.58,
+Initial,Stream,92,Ada,type the name ada,type the name ada,exact,4800,stream,53.74,
+Initial,First agreement +80,92,Ada,type the name ada,type the name ada,exact,4240,parallel,44.33,
+Initial,First agreement +160,92,Ada,type the name ada,type the name ada,exact,4320,parallel,45.85,
+Initial,Checked,92,Ada,type the name ada,type the name ada,exact,4240,parallel,44.33,
+Initial,Stream,92,Grace,type the name grace,type the name grace,exact,4800,stream,47.73,
+Initial,First agreement +80,92,Grace,type the name grace,type the name grace,exact,4240,parallel,43.85,
+Initial,First agreement +160,92,Grace,type the name grace,type the name grace,exact,4320,parallel,43.62,
+Initial,Checked,92,Grace,type the name grace,type the name grace,exact,4240,parallel,43.85,
+Initial,Stream,92,Linus,type the name linus,type the name linus,exact,4800,stream,48.6,
+Initial,First agreement +80,92,Linus,type the name linus,type the name linus,exact,4560,parallel,44.93,
+Initial,First agreement +160,92,Linus,type the name linus,type the name linus,exact,4640,parallel,45.36,
+Initial,Checked,92,Linus,type the name linus,type the name linus,exact,4560,parallel,44.93,
+Initial,Stream,108,mail,open the newsletters label,open the newsletters label,exact,3840,stream,48.7,
+Initial,First agreement +80,108,mail,open the newsletters label,open the newsletters label,exact,3840,stream,48.7,
+Initial,First agreement +160,108,mail,open the newsletters label,open the newsletters label,exact,3680,parallel,45.92,
+Initial,Checked,108,mail,open the newsletters label,open the newsletters label,exact,3680,parallel,45.92,
+Initial,Stream,108,correct,open the inbox,open the inbox,exact,1600,stream,34.08,
+Initial,First agreement +80,108,correct,open the inbox,open the inbox,exact,720,parallel,27.45,
+Initial,First agreement +160,108,correct,open the inbox,open the inbox,exact,800,parallel,28.19,
+Initial,Checked,108,correct,open the inbox,open the inbox,exact,1600,stream,34.08,
+Initial,Stream,108,Ada,type the name ada,type the name ada,exact,4160,stream,52.34,
+Initial,First agreement +80,108,Ada,type the name ada,type the name ada,exact,3600,parallel,44.18,
+Initial,First agreement +160,108,Ada,type the name ada,type the name ada,exact,4160,stream,52.34,
+Initial,Checked,108,Ada,type the name ada,type the name ada,exact,3600,parallel,44.18,
+Initial,Stream,108,Grace,type the name grace,type the name grace,exact,4160,stream,50.6,
+Initial,First agreement +80,108,Grace,type the name grace,type the name grace,exact,3600,parallel,44.13,
+Initial,First agreement +160,108,Grace,type the name grace,type the name grace,exact,3680,parallel,44.22,
+Initial,Checked,108,Grace,type the name grace,type the name grace,exact,3600,parallel,44.13,
+Initial,Stream,108,Linus,type the name linus,type the name linus,exact,4160,stream,49.22,
+Initial,First agreement +80,108,Linus,type the name linus,type the name linus,exact,3920,parallel,45.02,
+Initial,First agreement +160,108,Linus,type the name linus,type the name linus,exact,4000,parallel,46.92,
+Initial,Checked,108,Linus,type the name linus,type the name linus,exact,3920,parallel,45.02,
+Validation,Stream,98,mail,open the newsletters label,open the newsletters label,exact,4160,stream,49.62,"In the mail window in Google Chrome for testing, open the newsletters label, then archive all the newsletters."
+Validation,First agreement +80,98,mail,open the newsletters label,open the newsletters label,exact,4160,stream,49.62,"In the mail window in Google Chrome for testing, open the newsletters label, then archive all the newsletters."
+Validation,First agreement +160,98,mail,open the newsletters label,open the newsletters label,exact,4160,stream,49.62,"In the mail window in Google Chrome for testing, open the newsletters label, then archive all the newsletters."
+Validation,Checked,98,mail,open the newsletters label,open the newsletters label,exact,4160,stream,49.62,"In the mail window in Google Chrome for testing, open the newsletters label, then archive all the newsletters."
+Validation,Stream,98,correct,open the inbox,open the inbox,exact,1920,stream,34.64,Open the inbox and archive all the newsletters.
+Validation,First agreement +80,98,correct,open the inbox,open the inbox,exact,1680,parallel,36.0,Open the inbox and archive all the newsletters.
+Validation,First agreement +160,98,correct,open the inbox,open the inbox,exact,1120,parallel,39.92,Open the inbox and archive all the newsletters.
+Validation,Checked,98,correct,open the inbox,open the inbox,exact,1920,stream,34.64,Open the inbox and archive all the newsletters.
+Validation,Stream,98,Ada,type the name ada,type the name ada,exact,4480,stream,50.94,"In the form in the Google Chrome for testing window, type the name Ada, pick banana, light the star, then submit the form."
+Validation,First agreement +80,98,Ada,type the name ada,type the name ada,exact,3920,parallel,44.99,"In the form in the Google Chrome for testing window, type the name Ada, pick banana, light the star, then submit the form."
+Validation,First agreement +160,98,Ada,type the name ada,type the name ada,exact,4000,parallel,45.62,"In the form in the Google Chrome for testing window, type the name Ada, pick banana, light the star, then submit the form."
+Validation,Checked,98,Ada,type the name ada,type the name ada,exact,3920,parallel,44.99,"In the form in the Google Chrome for testing window, type the name Ada, pick banana, light the star, then submit the form."
+Validation,Stream,98,Grace,type the name grace,type the name grace,exact,4800,stream,51.72,"In the form in the Google Chrome for testing window, type the name Grace, pick cherry, light the star, then submit the form."
+Validation,First agreement +80,98,Grace,type the name grace,type the name grace,exact,3920,parallel,43.64,"In the form in the Google Chrome for testing window, type the name Grace, pick cherry, light the star, then submit the form."
+Validation,First agreement +160,98,Grace,type the name grace,type the name grace,exact,4000,parallel,45.1,"In the form in the Google Chrome for testing window, type the name Grace, pick cherry, light the star, then submit the form."
+Validation,Checked,98,Grace,type the name grace,type the name grace,exact,3920,parallel,43.64,"In the form in the Google Chrome for testing window, type the name Grace, pick cherry, light the star, then submit the form."
+Validation,Stream,98,Linus,type the name linus,type the name linus,exact,4800,stream,50.2,"In the form in the Google Chrome for testing window, type the name Linus, pick Apple, light the star, then submit the form."
+Validation,First agreement +80,98,Linus,type the name linus,type the name linus,exact,4240,parallel,45.16,"In the form in the Google Chrome for testing window, type the name Linus, pick Apple, light the star, then submit the form."
+Validation,First agreement +160,98,Linus,type the name linus,type the name linus,exact,4320,parallel,45.97,"In the form in the Google Chrome for testing window, type the name Linus, pick Apple, light the star, then submit the form."
+Validation,Checked,98,Linus,type the name linus,type the name linus,exact,4240,parallel,45.16,"In the form in the Google Chrome for testing window, type the name Linus, pick Apple, light the star, then submit the form."
+Validation,Stream,102,mail,open the newsletters label,open the newsletters label,exact,4480,stream,52.03,"In the mail window in Google Chrome for testing, open the newsletters label, then archive all the newsletters."
+Validation,First agreement +80,102,mail,open the newsletters label,open the newsletters label,exact,4240,parallel,47.64,"In the mail window in Google Chrome for testing, open the newsletters label, then archive all the newsletters."
+Validation,First agreement +160,102,mail,open the newsletters label,open the newsletters label,exact,4320,parallel,49.38,"In the mail window in Google Chrome for testing, open the newsletters label, then archive all the newsletters."
+Validation,Checked,102,mail,open the newsletters label,open the newsletters label,exact,4320,parallel,49.38,"In the mail window in Google Chrome for testing, open the newsletters label, then archive all the newsletters."
+Validation,Stream,102,correct,open the inbox,open the inbox,exact,1600,stream,33.02,Open the inbox and archive all the newsletters.
+Validation,First agreement +80,102,correct,open the inbox,open the inbox,exact,1360,parallel,33.34,Open the inbox and archive all the newsletters.
+Validation,First agreement +160,102,correct,open the inbox,open the inbox,exact,1440,parallel,34.12,Open the inbox and archive all the newsletters.
+Validation,Checked,102,correct,open the inbox,open the inbox,exact,1600,stream,33.02,Open the inbox and archive all the newsletters.
+Validation,Stream,102,Ada,type the name ada,type the name ada,exact,4160,stream,48.8,"In the form in the Google Chrome for testing window, type the name Ada, pick banana, light the star, then submit the form."
+Validation,First agreement +80,102,Ada,type the name ada,type the name ada,exact,4160,stream,48.8,"In the form in the Google Chrome for testing window, type the name Ada, pick banana, light the star, then submit the form."
+Validation,First agreement +160,102,Ada,type the name ada,type the name ada,exact,4160,stream,48.8,"In the form in the Google Chrome for testing window, type the name Ada, pick banana, light the star, then submit the form."
+Validation,Checked,102,Ada,type the name ada,type the name ada,exact,4560,parallel,50.48,"In the form in the Google Chrome for testing window, type the name Ada, pick banana, light the star, then submit the form."
+Validation,Stream,102,Grace,type the name grace,type the name grace,exact,4480,stream,50.12,"In the form in the Google Chrome for testing window, type the name Grace, pick cherry, light the star, then submit the form."
+Validation,First agreement +80,102,Grace,type the name grace,type the name grace,exact,3920,parallel,45.29,"In the form in the Google Chrome for testing window, type the name Grace, pick cherry, light the star, then submit the form."
+Validation,First agreement +160,102,Grace,type the name grace,type the name grace,exact,4000,parallel,46.16,"In the form in the Google Chrome for testing window, type the name Grace, pick cherry, light the star, then submit the form."
+Validation,Checked,102,Grace,type the name grace,type the name grace,exact,3920,parallel,45.29,"In the form in the Google Chrome for testing window, type the name Grace, pick cherry, light the star, then submit the form."
+Validation,Stream,102,Linus,type the name linus,type the name linus,exact,4480,stream,51.13,"In the form in the Google Chrome for testing window, type the name Linus, pick Apple, light the star, then submit the form."
+Validation,First agreement +80,102,Linus,type the name linus,type the name linus,exact,3920,parallel,44.5,"In the form in the Google Chrome for testing window, type the name Linus, pick Apple, light the star, then submit the form."
+Validation,First agreement +160,102,Linus,type the name linus,type the name linus,exact,4000,parallel,42.66,"In the form in the Google Chrome for testing window, type the name Linus, pick Apple, light the star, then submit the form."
+Validation,Checked,102,Linus,type the name linus,type the name linus,exact,3920,parallel,44.5,"In the form in the Google Chrome for testing window, type the name Linus, pick Apple, light the star, then submit the form."
+Validation,Stream,90,mail,open the newsletters label,open the newsletters label,exact,4480,stream,47.37,"In the mail window in Google Chrome for testing, open the newsletters label, then archive all the newsletters."
+Validation,First agreement +80,90,mail,open the newsletters label,open the newsletter,wrong,3920,parallel,42.84,"In the mail window in Google Chrome for testing, open the newsletters label, then archive all the newsletters."
+Validation,First agreement +160,90,mail,open the newsletters label,open the newsletters label,exact,4480,stream,47.37,"In the mail window in Google Chrome for testing, open the newsletters label, then archive all the newsletters."
+Validation,Checked,90,mail,open the newsletters label,open the newsletters label,exact,4480,stream,47.37,"In the mail window in Google Chrome for testing, open the newsletters label, then archive all the newsletters."
+Validation,Stream,90,correct,open the inbox,open the inbox,exact,2240,stream,35.64,Open the inbox and archive all the newsletters.
+Validation,First agreement +80,90,correct,open the inbox,open the inbox,exact,2000,parallel,37.57,Open the inbox and archive all the newsletters.
+Validation,First agreement +160,90,correct,open the inbox,open the inbox,exact,2080,parallel,38.15,Open the inbox and archive all the newsletters.
+Validation,Checked,90,correct,open the inbox,open the inbox,exact,2240,stream,35.64,Open the inbox and archive all the newsletters.
+Validation,Stream,90,Ada,type the name ada,type the name ada,exact,4800,stream,52.47,"In the form in the Google Chrome for testing window, type the name Ada, pick banana, light the star, then submit the form."
+Validation,First agreement +80,90,Ada,type the name ada,type the name ada,exact,4240,parallel,44.13,"In the form in the Google Chrome for testing window, type the name Ada, pick banana, light the star, then submit the form."
+Validation,First agreement +160,90,Ada,type the name ada,type the name ada,exact,4320,parallel,44.01,"In the form in the Google Chrome for testing window, type the name Ada, pick banana, light the star, then submit the form."
+Validation,Checked,90,Ada,type the name ada,type the name ada,exact,4240,parallel,44.13,"In the form in the Google Chrome for testing window, type the name Ada, pick banana, light the star, then submit the form."
+Validation,Stream,90,Grace,type the name grace,type the name grace,exact,5120,stream,51.97,"In the form in the Google Chrome for testing window, type the name Grace, pick cherry, light the star, then submit the form."
+Validation,First agreement +80,90,Grace,type the name grace,type the name grace,exact,4560,parallel,46.23,"In the form in the Google Chrome for testing window, type the name Grace, pick cherry, light the star, then submit the form."
+Validation,First agreement +160,90,Grace,type the name grace,type the name grace,exact,4640,parallel,50.55,"In the form in the Google Chrome for testing window, type the name Grace, pick cherry, light the star, then submit the form."
+Validation,Checked,90,Grace,type the name grace,type the name grace,exact,4560,parallel,46.23,"In the form in the Google Chrome for testing window, type the name Grace, pick cherry, light the star, then submit the form."
+Validation,Stream,90,Linus,type the name linus,type the name linus,exact,5760,stream,58.19,"In the form in the Google Chrome for testing window, type the name Linus, pick Apple, light the star, then submit the form."
+Validation,First agreement +80,90,Linus,type the name linus,type the name linus,exact,4880,parallel,50.12,"In the form in the Google Chrome for testing window, type the name Linus, pick Apple, light the star, then submit the form."
+Validation,First agreement +160,90,Linus,type the name linus,type the name linus,exact,4960,parallel,49.36,"In the form in the Google Chrome for testing window, type the name Linus, pick Apple, light the star, then submit the form."
+Validation,Checked,90,Linus,type the name linus,type the name linus,exact,4880,parallel,50.12,"In the form in the Google Chrome for testing window, type the name Linus, pick Apple, light the star, then submit the form."
+Validation,Stream,110,mail,open the newsletters label,open the newsletters label,exact,4800,stream,53.49,"In the mail window in Google Chrome for testing, open the newsletters label, then archive all the newsletters."
+Validation,First agreement +80,110,mail,open the newsletters label,open the newsletters label,exact,3920,parallel,44.76,"In the mail window in Google Chrome for testing, open the newsletters label, then archive all the newsletters."
+Validation,First agreement +160,110,mail,open the newsletters label,open the newsletters label,exact,4800,stream,53.49,"In the mail window in Google Chrome for testing, open the newsletters label, then archive all the newsletters."
+Validation,Checked,110,mail,open the newsletters label,open the newsletters label,exact,4800,stream,53.49,"In the mail window in Google Chrome for testing, open the newsletters label, then archive all the newsletters."
+Validation,Stream,110,correct,open the inbox,open the inbox,exact,1600,stream,35.63,Open the inbox and archive all the newsletters.
+Validation,First agreement +80,110,correct,open the inbox,open the inbox,exact,720,parallel,27.71,Open the inbox and archive all the newsletters.
+Validation,First agreement +160,110,correct,open the inbox,open the inbox,exact,800,parallel,29.58,Open the inbox and archive all the newsletters.
+Validation,Checked,110,correct,open the inbox,open the inbox,exact,1600,stream,35.63,Open the inbox and archive all the newsletters.
+Validation,Stream,110,Ada,type the name ada,type the name ada,exact,4160,stream,52.2,"In the form in the Google Chrome for testing window, type the name Ada, pick banana, light the star, then submit the form."
+Validation,First agreement +80,110,Ada,type the name ada,type the name ada,exact,3600,parallel,43.72,"In the form in the Google Chrome for testing window, type the name Ada, pick banana, light the star, then submit the form."
+Validation,First agreement +160,110,Ada,type the name ada,type the name ada,exact,4160,stream,52.2,"In the form in the Google Chrome for testing window, type the name Ada, pick banana, light the star, then submit the form."
+Validation,Checked,110,Ada,type the name ada,type the name ada,exact,3600,parallel,43.72,"In the form in the Google Chrome for testing window, type the name Ada, pick banana, light the star, then submit the form."
+Validation,Stream,110,Grace,type the name grace,type the name grace,exact,4160,stream,51.26,"In the form in the Google Chrome for testing window, type the name Grace, pick cherry, light the star, then submit the form."
+Validation,First agreement +80,110,Grace,type the name grace,type the name grace,exact,3600,parallel,43.83,"In the form in the Google Chrome for testing window, type the name Grace, pick cherry, light the star, then submit the form."
+Validation,First agreement +160,110,Grace,type the name grace,type the name grace,exact,3680,parallel,43.66,"In the form in the Google Chrome for testing window, type the name Grace, pick cherry, light the star, then submit the form."
+Validation,Checked,110,Grace,type the name grace,type the name grace,exact,3600,parallel,43.83,"In the form in the Google Chrome for testing window, type the name Grace, pick cherry, light the star, then submit the form."
+Validation,Stream,110,Linus,type the name linus,type the name linus,exact,4160,stream,52.32,"In the form in the Google Chrome for testing window, type the name Linus, pick Apple, light the star, then submit the form."
+Validation,First agreement +80,110,Linus,type the name linus,type the name linus,exact,3600,parallel,44.88,"In the form in the Google Chrome for testing window, type the name Linus, pick Apple, light the star, then submit the form."
+Validation,First agreement +160,110,Linus,type the name linus,type the name linus,exact,3680,parallel,44.43,"In the form in the Google Chrome for testing window, type the name Linus, pick Apple, light the star, then submit the form."
+Validation,Checked,110,Linus,type the name linus,type the name linus,exact,3600,parallel,44.88,"In the form in the Google Chrome for testing window, type the name Linus, pick Apple, light the star, then submit the form."
+Validation,Stream,94,mail,open the newsletters label,open the newsletters label,exact,4800,stream,52.58,"In the mail window in Google Chrome for testing, open the newsletters label, then archive all the newsletters."
+Validation,First agreement +80,94,mail,open the newsletters label,open the newsletter,wrong,3600,parallel,43.16,"In the mail window in Google Chrome for testing, open the newsletters label, then archive all the newsletters."
+Validation,First agreement +160,94,mail,open the newsletters label,open the newsletter,wrong,3680,parallel,42.56,"In the mail window in Google Chrome for testing, open the newsletters label, then archive all the newsletters."
+Validation,Checked,94,mail,open the newsletters label,open the newsletters label,exact,4640,parallel,47.71,"In the mail window in Google Chrome for testing, open the newsletters label, then archive all the newsletters."
+Validation,Stream,94,correct,open the inbox,open the inbox,exact,1600,stream,32.19,Open the inbox and archive all the newsletters.
+Validation,First agreement +80,94,correct,open the inbox,open the inbox,exact,1360,parallel,32.29,Open the inbox and archive all the newsletters.
+Validation,First agreement +160,94,correct,open the inbox,open the inbox,exact,1440,parallel,33.23,Open the inbox and archive all the newsletters.
+Validation,Checked,94,correct,open the inbox,open the inbox,exact,1600,stream,32.19,Open the inbox and archive all the newsletters.
+Validation,Stream,94,Ada,type the name ada,type the name ada,exact,4800,stream,50.06,"In the form in the Google Chrome for testing window, type the name Ada, pick banana, light the star, then submit the form."
+Validation,First agreement +80,94,Ada,type the name ada,type the name ada,exact,4240,parallel,46.22,"In the form in the Google Chrome for testing window, type the name Ada, pick banana, light the star, then submit the form."
+Validation,First agreement +160,94,Ada,type the name ada,type the name ada,exact,4800,stream,50.06,"In the form in the Google Chrome for testing window, type the name Ada, pick banana, light the star, then submit the form."
+Validation,Checked,94,Ada,type the name ada,type the name ada,exact,4240,parallel,46.22,"In the form in the Google Chrome for testing window, type the name Ada, pick banana, light the star, then submit the form."
+Validation,Stream,94,Grace,type the name grace,type the name grace,exact,4800,stream,47.79,"In the form in the Google Chrome for testing window, type the name Grace, pick cherry, light the star, then submit the form."
+Validation,First agreement +80,94,Grace,type the name grace,type the name grace,exact,4240,parallel,44.18,"In the form in the Google Chrome for testing window, type the name Grace, pick cherry, light the star, then submit the form."
+Validation,First agreement +160,94,Grace,type the name grace,type the name grace,exact,4320,parallel,44.27,"In the form in the Google Chrome for testing window, type the name Grace, pick cherry, light the star, then submit the form."
+Validation,Checked,94,Grace,type the name grace,type the name grace,exact,4240,parallel,44.18,"In the form in the Google Chrome for testing window, type the name Grace, pick cherry, light the star, then submit the form."
+Validation,Stream,94,Linus,type the name linus,type the name liners,wrong,4800,stream,50.87,"In the form in the Google Chrome for testing window, type the name Linus, pick Apple, light the star, then submit the form."
+Validation,First agreement +80,94,Linus,type the name linus,type the name linus,exact,4240,parallel,44.1,"In the form in the Google Chrome for testing window, type the name Linus, pick Apple, light the star, then submit the form."
+Validation,First agreement +160,94,Linus,type the name linus,type the name linus,exact,4320,parallel,44.91,"In the form in the Google Chrome for testing window, type the name Linus, pick Apple, light the star, then submit the form."
+Validation,Checked,94,Linus,type the name linus,type the name linus,exact,4240,parallel,44.1,"In the form in the Google Chrome for testing window, type the name Linus, pick Apple, light the star, then submit the form."
+Validation,Stream,106,mail,open the newsletters label,open the newsletters label,exact,3840,stream,48.36,"In the mail window in Google Chrome for testing, open the newsletters label, then archive all the newsletters."
+Validation,First agreement +80,106,mail,open the newsletters label,open the newsletter,wrong,3280,parallel,42.47,"In the mail window in Google Chrome for testing, open the newsletters label, then archive all the newsletters."
+Validation,First agreement +160,106,mail,open the newsletters label,open the newsletters label,exact,3840,stream,48.36,"In the mail window in Google Chrome for testing, open the newsletters label, then archive all the newsletters."
+Validation,Checked,106,mail,open the newsletters label,open the newsletters label,exact,3840,stream,48.36,"In the mail window in Google Chrome for testing, open the newsletters label, then archive all the newsletters."
+Validation,Stream,106,correct,open the inbox,open the inbox,exact,1600,stream,35.3,Open the inbox and archive all the newsletters.
+Validation,First agreement +80,106,correct,open the inbox,open the inbox,exact,720,parallel,28.52,Open the inbox and archive all the newsletters.
+Validation,First agreement +160,106,correct,open the inbox,open the inbox,exact,800,parallel,28.77,Open the inbox and archive all the newsletters.
+Validation,Checked,106,correct,open the inbox,open the inbox,exact,1600,stream,35.3,Open the inbox and archive all the newsletters.
+Validation,Stream,106,Ada,type the name ada,type the name ada,exact,4160,stream,53.76,"In the form in the Google Chrome for testing window, type the name Ada, pick banana, light the star, then submit the form."
+Validation,First agreement +80,106,Ada,type the name ada,type the name ada,exact,3600,parallel,43.96,"In the form in the Google Chrome for testing window, type the name Ada, pick banana, light the star, then submit the form."
+Validation,First agreement +160,106,Ada,type the name ada,type the name ada,exact,3680,parallel,44.05,"In the form in the Google Chrome for testing window, type the name Ada, pick banana, light the star, then submit the form."
+Validation,Checked,106,Ada,type the name ada,type the name ada,exact,3600,parallel,43.96,"In the form in the Google Chrome for testing window, type the name Ada, pick banana, light the star, then submit the form."
+Validation,Stream,106,Grace,type the name grace,type the name grace,exact,4480,stream,51.8,"In the form in the Google Chrome for testing window, type the name Grace, pick cherry, light the star, then submit the form."
+Validation,First agreement +80,106,Grace,type the name grace,type the name grace,exact,3920,parallel,50.98,"In the form in the Google Chrome for testing window, type the name Grace, pick cherry, light the star, then submit the form."
+Validation,First agreement +160,106,Grace,type the name grace,type the name grace,exact,4000,parallel,47.23,"In the form in the Google Chrome for testing window, type the name Grace, pick cherry, light the star, then submit the form."
+Validation,Checked,106,Grace,type the name grace,type the name grace,exact,3920,parallel,50.98,"In the form in the Google Chrome for testing window, type the name Grace, pick cherry, light the star, then submit the form."
+Validation,Stream,106,Linus,type the name linus,type the name linus,exact,4160,stream,49.16,"In the form in the Google Chrome for testing window, type the name Linus, pick Apple, light the star, then submit the form."
+Validation,First agreement +80,106,Linus,type the name linus,type the name linus,exact,3920,parallel,44.95,"In the form in the Google Chrome for testing window, type the name Linus, pick Apple, light the star, then submit the form."
+Validation,First agreement +160,106,Linus,type the name linus,type the name linus,exact,4000,parallel,46.64,"In the form in the Google Chrome for testing window, type the name Linus, pick Apple, light the star, then submit the form."
+Validation,Checked,106,Linus,type the name linus,type the name linus,exact,3920,parallel,44.95,"In the form in the Google Chrome for testing window, type the name Linus, pick Apple, light the star, then submit the form."

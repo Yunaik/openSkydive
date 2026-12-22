@@ -1,0 +1,15 @@
+id,layout,warm,mode,side,seconds,passed,inputs,end,requests,reads,model_s
+case-0-900,1,0,fresh,900,5.723,True,4,Done.,5,5,4.371
+case-0-672,1,0,fresh,672,3.391,True,4,Done.,5,5,3.365
+case-1-672,1,1,fresh,672,3.296,True,4,Done.,5,5,3.266
+case-1-900,1,1,fresh,900,4.255,True,4,Done.,5,5,4.23
+case-2-900,2,0,fresh,900,4.299,True,4,Done.,5,5,4.27
+case-2-672,2,0,fresh,672,3.238,True,4,Done.,5,5,3.213
+case-3-672,2,1,fresh,672,3.286,True,4,Done.,5,5,3.256
+case-3-900,2,1,fresh,900,4.259,True,4,Done.,5,5,4.233
+case-4-900,3,0,fresh,900,4.28,True,4,Done.,5,5,4.25
+case-4-672,3,0,fresh,672,3.271,True,4,Done.,5,5,3.246
+case-5-672,3,1,fresh,672,3.275,True,4,Done.,5,5,3.243
+case-5-900,3,1,fresh,900,4.271,True,4,Done.,5,5,4.246
+early-control,1,0,1,900,6.945,True,4,Done.,6,4,6.914
+case-0-448,1,0,fresh,448,25.295,False,0,"Rejected first point, follow-up timeout",1,1,0.773

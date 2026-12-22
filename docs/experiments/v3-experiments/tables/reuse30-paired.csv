@@ -1,0 +1,98 @@
+group,case,index,frame,control,prepared,control_ms,prepared_ms,control_tokens,prepared_tokens,stored,final
+original,mail-3,0,f56064c821b616de0068384991e6b6e05f9671d2ff2e14ab36f12e0e6de87562,C 68 359 Newsletters,C 68 359 Newsletters,713.88,719.13,1158,1158,0,False
+original,mail-3,1,efde24473b9f226d539ed0a7d37a18284222fc0ce6ebdbbed3ac5ec204d255bb,C 299 195 Select all newsletters,C 299 194 Select all newsletters,552.53,482.18,814,814,256,False
+original,mail-3,2,e5ed3c6ec473d68cce68af65ca8cde2a20ca4d5fa9997065a443dd10238fd20a,C 366 191 Archive,C 366 194 Archive,528.82,452.81,829,829,256,False
+original,mail-3,3,2ab70b7e71ab7ce757c3971c1d1e89639e3e2f9f598fc88b136d16f3494b1f3b,OK,OK,403.19,326.46,842,842,256,True
+original,mail-5,0,4f842a84c9e49005fbac01a9184bf4ab9c7fd87424cd934cc57ad32940f8a08c,C 68 359 Newsletters,C 68 359 Newsletters,719.68,719.65,1158,1158,0,False
+original,mail-5,1,98c58173cfbcb414efa3afe1ffde1e0e1fd1e5101a8e31b0c52bd878d0a58ffe,C 299 194 Select all newsletters,C 299 196 Select all newsletters,555.26,482.13,814,814,256,False
+original,mail-5,2,09df84acaf9730d05009c7ee7a3fb90299c2b7bb312213cfe791cd0c57295cbb,C 366 194 Archive,C 366 193 Archive all selected newsletters,529.25,495.09,829,829,256,False
+original,mail-5,3,333c6ed1f11548181e0dfc123564920e142fecc4317dd95f2ca90bb2f79fee21,OK,OK,402.16,326.47,842,844,256,True
+original,mail-1,0,8c25ab822164943258626d7f884e9ebc631ad8d45ce44986c1a32076175205e8,C 68 359 Newsletters,C 68 359 Newsletters,717.46,719.46,1158,1158,0,False
+original,mail-1,1,7215a86eaf3879723265c58dff0d9b5af98ac800f04c7552041b105ee9941889,C 299 195 Select all newsletters,C 299 194 Select all newsletters,554.7,480.41,814,814,256,False
+original,mail-1,2,2130c9ea13d2797752205a0942956add64b6b841a9e5549df1b0c4a8cd2e3342,C 365 191 Archive all selected newsletters, C 365 194 Archive,571.45,456.89,829,829,256,False
+original,mail-1,3,b4257b1d6418d19335562880ca3935f9ca0c171b08ff5ecf9539dcd707fbbe8b,OK,OK,403.62,327.08,844,842,256,True
+original,form-18,0,9af1a75cb422751face2956a0fb16ae7d287d6b6ca49ab961385b40afcda95a1,T 160 200 Name | Ada,T 160 200 Name | Ada,747.96,749.03,1160,1160,0,False
+original,form-18,1,965e5e840aa4b437f327f75db829dc77e8d7b855dbb5f1dcb4f6c6fff22a23fb,C 152 305 Click Banana button,C 152 305 Click the Banana button,553.76,495.85,814,814,256,False
+original,form-18,2,695acb47e779e08e6528a950fa8cedd795c77846cbf4f9304d121fabdc183760,C 76 391 Light the star,C 76 391 Light the star,543.89,469.25,828,829,256,False
+original,form-18,3,a8e30c72b39fd8c0674e9dc87ec9d200e765a839c18d495f3c147de9b999f4ff,C 59 481 Click Submit button,C 59 481 Submit the form,547.26,473.96,842,843,256,False
+original,form-18,4,ca70fd75bc1e1dabd78d2280eb7503f29d79f680605fb52212b1cb8d16c2b84d,OK,OK,408.5,331.49,855,856,256,True
+original,form-22,0,a6d7a355cdd7a5763119871df8d2c2db8ca2db7e770b2019c66d1be979c77953,T 160 201 Name | Linus,T 160 201 Name | Linus,764.3,764.94,1161,1161,0,False
+original,form-22,1,1678331b67b4ec7b1fb841c877c5ba797a39f5683258ecc68156b193f400631f,C 60 305 Click Apple button,C 60 305 Click Apple,540.23,455.46,817,817,256,False
+original,form-22,2,a6927329c6f5f7a655537c380ded2e4d4c2125c01e84099c99a4e36f3dd32ce4,C 76 390 Click the star to light it,C 78 390 Click the star to light it,586.71,512.88,830,829,256,False
+original,form-22,3,2b87ba111788d694c19a0e73990df92b4405c24be0c2393968cd2a3a36b3a1ee,C 59 482 Submit the form,C 59 483 Submit,550.07,445.53,846,845,256,False
+original,form-22,4,a1a890ac5e325599ba77573bb9b0ae3912d9569492a29ee369bebd9f381c6eed,OK,OK,409.58,331.68,859,857,256,True
+original,form-20,0,849f6b6ef674cb4d424e7beaa0f802bdd7b6537b5338bf17a9cd776c0d298623,T 160 201 Name | Grace,T 160 201 Name | Grace,749.82,749.83,1160,1160,0,False
+original,form-20,1,94f74716efbbac212002c3ccf7933a03ad45c155963e7a674c4373b831961eec,C 243 305 Click the Cherry button,"C 245 305 Click the ""Cherry"" button",569.87,540.44,814,814,256,False
+original,form-20,2,949e184222eeb8e8414f7f8639b8ac0a7d31cdf7e112247085dfda36801cfec6,C 78 391 Click the star to light it,C 78 391 Light the star,586.08,466.55,829,832,256,False
+original,form-20,3,536eb51b540c7fcf50e5a56e054d89625ef5004b57802f34039fb2782acf9260,C 59 481 Submit the form,C 59 481 Submit the form,549.94,473.17,845,846,256,False
+original,form-20,4,88544525dd780bd37566aa2826449abe487c3017f55e45f03de49c543c9e613f,OK,OK,408.66,331.58,858,859,256,True
+original,mail-12,0,b0b38d359da4c896078136aaea83e6c12909b989afa650fc68207fa5f7ff0e6e,C 66 359 Newsletters,C 66 359 Newsletters,722.69,723.29,1158,1158,0,False
+original,mail-12,1,65c77c8214fc64e7f6dbc1f8761e07ac836b2c8739002abeb44cf0b3a4623c9a,C 299 194 Select all newsletters,C 299 194 Select all newsletters,555.17,483.17,814,814,256,False
+original,mail-12,2,6353156a5fcc7de2edd290c3059ca8f42a816e6936bb8458dec8fae5eb93cf83,C 365 194 Archive,C 366 194 Archive,528.6,451.56,829,829,256,False
+original,mail-12,3,37c1e4fbafca4fa9fff4e0705e70046f59ddf7113047375531c5ca3d6f7cb78d,OK,OK,402.82,327.77,842,842,256,True
+original,mail-2,0,1850494388e433be7004f21603b84f9d5dcf55668faa8934dcd5dd47cb3fdf49,C 68 359 Newsletters,C 68 359 Newsletters,713.75,721.2,1158,1158,0,False
+original,mail-2,1,7575612aa3539ad628ac49dfa94bf830e2bfca897424886cdef2e69f630902d6,C 299 193 Select all newsletters,C 299 194 Select all newsletters,553.85,482.37,814,814,256,False
+original,mail-2,2,b5a935398ad6f22c09ea14c6665e7d2ef26b381b8f6567dcb4b8b711fb04007e,C 365 193 Archive all selected newsletters,C 365 194 Archive,571.38,451.97,829,829,256,False
+original,mail-2,3,49f3f3cc3490b9593f567ee73145dd0f59bea94879b359dba9fabd92ac2ceea1,OK,OK,403.65,329.69,844,842,256,True
+original,mail-4,0,a7336f762de8e0599a748df4e790025462fe5f9c73bff400c33bd021ad64e31f,C 68 359 Newsletters,C 68 359 Newsletters,714.16,720.53,1158,1158,0,False
+original,mail-4,1,9a4c6c95a2517bfdb3a2c425b15c61baaa6eed7f196db05cbdc7cff76be8bf1e,C 299 193 Select all newsletters,C 299 194 Select all newsletters,553.27,482.87,814,814,256,False
+original,mail-4,2,048f1f01e6b6a54a48799c121397b409a829bb9c0c11c4f42b1d4a436a2aec07,C 365 193 Archive,C 366 194 Archive,529.4,451.77,829,829,256,False
+original,mail-4,3,eedf4693e976a464aabb8576ae56011074f8507f2a19e5878e395d7fcf9caf03,OK,OK,402.5,327.03,842,842,256,True
+original,mail-0,0,bf2c84176edfbf92024d7aa475af55a8473fdd12b8bc102109e5df5cc6fe7b5a,C 68 359 Newsletters,C 68 359 Newsletters,713.86,719.67,1158,1158,0,False
+original,mail-0,1,3ef6f2264c728ac2dbcf144d0b11563991d2fee59044e1fd7622e7de37bac6fd,C 299 195 Select all newsletters,C 299 200 Select all newsletters,554.84,482.96,814,814,256,False
+original,mail-0,2,c68f1c22e9654e1cfe846d5120074ad18ca8a78472164ebda1cb73c41185672c,C 365 195 Archive,C 366 191 Archive all selected newsletters,529.97,495.31,829,829,256,False
+original,mail-0,3,06a89de7bd9160649682d4dbe29b9054310d22ccc69e5fdb80872083ea4e2ab0,OK,OK,402.08,326.38,842,844,256,True
+original,mail-14,0,20d21eb7013b3c6004955ab60c6792bb2b4c0d9b28a371cb4d3d12b617b40bb0,C 68 359 Newsletters,C 68 359 Newsletters,717.56,721.18,1158,1158,0,False
+original,mail-14,1,cfcd9d79f8d7d7d392da34fab58c1b7ce8b5ead5646b3841fbb1005594f52995,C 299 193 Select all newsletters,C 299 194 Select all newsletters,555.74,483.08,814,814,256,False
+original,mail-14,2,e8b31fb22ec34ff840f7a7813589765ac21e8a6ae9323e3d3c69cab1f352cade,C 327 193 Archive,C 366 194 Archive,530.82,452.2,829,829,256,False
+original,mail-14,3,8e184519dd109d69db273f9553dd749f4c27a70780a1f6d0efffe9f55c6ac7b2,OK,OK,402.62,326.43,842,842,256,True
+original,mail-13,0,92ecbea25b1b3df183d5940742111f5bd5fa947cead0a874c1c0549c1cd29b84,C 68 359 Newsletters,C 68 359 Newsletters,715.18,720.3,1158,1158,0,False
+original,mail-13,1,a22dea9450d6baace1386cb693da4ad10c12ab2c5ee1312124715354a6e4ee89,C 299 194 Select all newsletters,C 299 194 Select all newsletters,552.45,482.2,814,814,256,False
+original,mail-13,2,65f9151901bec18c04660ea756c78379d93e32eb9b8992f5e44d91b4f9d107b2,C 327 194 Archive,C 365 194 Archive,528.77,451.25,829,829,256,False
+original,mail-13,3,a2a473bf89f537aafc5f408c6d9ec1da0d0936a3e2b172b4e48391732337cea5,OK,OK,402.9,327.57,842,842,256,True
+original,mail-15,0,ae3b6d517f4da854ca9629b254ded644a6106531884268358853dd34a0f443ef,C 68 359 Newsletters,C 68 359 Newsletters,714.29,721.66,1158,1158,0,False
+original,mail-15,1,f12dc4bb7964a4469c1b6501b5ed26eca63e38b936f9fa1be146325b4b6eb086,C 299 194 Select all newsletters,C 299 194 Select all newsletters,552.57,482.34,814,814,256,False
+original,mail-15,2,08f2bca31b27157740acafaae316e57e429fd2dd080a44a5f33f36e15f1c28ab,C 365 194 Archive,C 365 194 Archive,531.99,452.2,829,829,256,False
+original,mail-15,3,09d8cc82cfc0e9e14731e24ff8450ae7ef653715e0d2b9a3aea4acf409dee30e,OK,OK,402.66,326.14,842,842,256,True
+original,form-19,0,fd92800432d8fc22970c89cb2fd210f852c05747c1a5f59c63758f6281944d09,T 160 200 Name | Ada,T 160 200 Name | Ada,747.76,748.71,1160,1160,0,False
+original,form-19,1,ebb921c8e62c9c569bc6630d44b453918a0c3f660efa6bfb7f8a8bc187a6a13a,C 151 305 Click the Banana button,C 151 305 Click the Banana button,568.39,496.58,814,814,256,False
+original,form-19,2,14421f64b04c669b289f09148aa334067db2dee215de80ab4f71ae2b8ef78a47,C 78 390 Light the star,C 78 389 Light the star,542.93,466.43,829,829,256,False
+original,form-19,3,980109d1bd6b13df452128172c6cb6a9fe78b90f902766fc82b351bd8239e0a4,C 59 483 Submit the form,C 59 483 Submit the form,548.53,471.88,843,843,256,False
+original,form-19,4,34bc83cd7df75467079543ecca1758341c76347a31b6fdef52b09b2fffe9bafd,OK,OK,408.7,329.52,856,856,256,True
+original,form-21,0,5468964c673aecf91d3d6fd94e9d57d710adea77badc36015e07bc474d4013ca,T 160 201 Name | Grace,T 160 201 Name | Grace,749.24,751.74,1160,1160,0,False
+original,form-21,1,71ac76bac5636df9b134dd05824c2c425facbb17408415c47c0dca9c408ad3f9,C 245 305 Click the Cherry button,"C 245 305 Click the ""Cherry"" button",570.04,539.85,814,814,256,False
+original,form-21,2,cddcfb3c64cd4cb51d3146b701ee4cf7fce91de988619757a84c4ed60de6cdf3,C 78 389 Light the star,C 78 391 Light the star,542.9,466.39,829,832,256,False
+original,form-21,3,c6a496a5c5a46ada8c8b236123823e36cb48a014bc9bba4838c3628c38173f71,C 59 481 Submit the form,C 59 483 Submit the form,549.62,473.59,843,846,256,False
+original,form-21,4,1279cef62a685c7e623539ccf5eadcb9b3dbe7f37a9367ca3bcda6b6d0547897,OK,OK,409.75,332.07,856,859,256,True
+original,form-23,0,459e1623dd8d38cc2d1d77c739cd1cffc5edbdc68cbc8efa427a38fe51ca86bf,T 160 201 Name | Linus,T 160 201 Name | Linus,761.6,767.98,1161,1161,0,False
+original,form-23,1,80b1d931ab68f0058ec71e33248e5456f79db4e259ebb031874f495e48011b99,C 60 305 Click Apple button,C 60 305 Click Apple,542.22,455.36,817,817,256,False
+original,form-23,2,60cb9ef94b2ab54e2d1802c1a028f6d4de788d6c0f6633120467848855163b47,C 76 391 Click the star to light it,C 78 390 Click the star to light it,586.16,513.93,830,829,256,False
+original,form-23,3,322458187255fdee7cc5a6ddf74fa72fd42ba9dcce807b14b79cea953c7c3fbc,C 59 483 Submit the form,C 59 483 Submit the form,549.55,473.93,846,845,256,False
+original,form-23,4,67fdff20e6e1e356be406c8f7320517102dd50ade282cf452ce80d5e2b90c370,OK,OK,409.58,331.74,859,858,256,True
+additional,mail-0,0,a1d71585cb25551318c72ef0346161dbc815d0bd185b9a67d1c73e4f76670327,C 67 359 Newsletters,C 67 359 Newsletters,719.19,729.04,1158,1158,0,False
+additional,mail-0,1,c82f249de167497159952d89e9616d9621bf36855572cca4ae2ff22bc87fd37a,C 299 194 Select all newsletters,C 299 194 Select all newsletters,556.34,493.07,814,814,256,False
+additional,mail-0,2,19bfffd03d7f8a2c8c2e24e367ae319bd082b0a373703fba7933bc24b773485d,C 365 194 Archive all selected newsletters,C 366 194 Archive,572.27,452.87,829,829,256,False
+additional,mail-0,3,ee8c078a32993e8476239fc6ae80e4d6d80255fa9993fe506e74c43a73df0880,OK,OK,404.55,326.81,844,842,256,True
+additional,form-5,0,33822a0d19d5a1dc1923a0fcda9bff1223281d43f6ff15b9850c1b72e68e07eb,T 160 200 Name | Grace,T 160 200 Name | Grace,749.57,749.59,1160,1160,0,False
+additional,form-5,1,52e3f3fe977c4add19f27b9e47e7d66f8bc20b0a36fbc24399dd7ea9cc89717e,"C 243 305 Click the ""Cherry"" button to select cherry fruit","C 245 305 Click the ""Cherry"" button",683.69,543.19,814,814,256,False
+additional,form-5,2,700fa15bd19f4d554ebddfe8bf4622e7bc3bf603542a6f4f8ac6735ec7c3801d,C 78 391 Click the star to light it,C 78 391 Light the star,597.29,466.87,836,832,256,False
+additional,form-5,3,1467c959782902be41d5af36de0c10f93fe2dd0a4f1b0286bfca64c82d0425dc,C 59 483 Submit the form,C 59 481 Submit the form,551.74,472.95,852,846,256,False
+additional,form-5,4,4524c24d78ed9c5e565257357074fac31e7bd83d25a80439ccce80a72a3ff753,OK,OK,413.34,331.58,865,859,256,True
+additional,form-9,0,8221054d33e512efed3b67f15da0350b4169aee918a802b66ca0f36e1d807055,T 160 200 Name | Linus,T 160 200 Name | Linus,764.36,764.99,1161,1161,0,False
+additional,form-9,1,f46856b0685d01464926e4269f506b41a814a009ef6c30ad4c8e236dafe43123,C 60 305 Click Apple button,C 60 305 Click Apple,543.67,454.79,817,817,256,False
+additional,form-9,2,950052adeaa94c0194e06929d0f3ac2d262c111f47f79627550af54784e98966,C 78 390 Click the star to light it,C 78 391 Click the star to light it,587.06,512.04,830,829,256,False
+additional,form-9,3,a86e96dbfe7305528c8b1e8dd6bc208be65235ac87ea523d7602dcb5bd80f1f1,C 59 482 Submit the form,C 59 482 Submit the form,550.65,472.42,846,845,256,False
+additional,form-9,4,d8fe71e24a3cd2c26bdd3b851970ca78bb62cddb3826cb4d70f73ae2d26239b8,OK,OK,409.92,331.03,859,858,256,True
+additional,mail-10,0,f9c7f815dab7589923dd9002a791bee833596b5a580532596de282a5d8ec19ab,C 68 359 Newsletters,C 68 359 Newsletters,720.48,721.52,1158,1158,0,False
+additional,mail-10,1,cbbd6cbdd94c22af23f06344ba482a65e5aeb32a6910806f3f15c5d6288a517d,C 299 195 Select all newsletters,C 299 194 Select all newsletters,558.49,482.67,814,814,256,False
+additional,mail-10,2,93118d024660ddbfb02e789987b97a1148f2dd093d6aca0d144c30a4efd16ca1,C 365 195 Archive all selected newsletters,C 365 194 Archive,578.38,454.81,829,829,256,False
+additional,mail-10,3,f851bf78344967ec798193680c8ad81b3ced49c9b01105a568533e99fc12d7a6,OK,OK,404.64,326.24,844,842,256,True
+additional,form-7,0,d9c89f4438a12564976718bcd5d3559837aa9e412042da2950002a1ab8abb8fc,T 160 200 Name | Grace,T 160 200 Name | Grace,751.09,748.75,1160,1160,0,False
+additional,form-7,1,4656f09d4ac2dd506bdb65e4d8d63669e5ca2f200c4fd9499406ff9f0a4f6885,C 245 305 Click the Cherry button,"C 245 305 Click the ""Cherry"" button",573.54,538.97,814,814,256,False
+additional,form-7,2,9d3f79090d10c2eb2dc1559053bbf4eb0d1d12d1d70249bf989a1f0ff9de7eb5,C 78 390 Click the star to light it,C 78 391 Light the star,586.97,469.12,829,832,256,False
+additional,form-7,3,e4b6f776947cc734ed9056f958a86871639059b7508063b612019ccbf78ae919,C 59 481 Submit the form,C 59 481 Submit the form,550.79,472.76,845,846,256,False
+additional,form-7,4,3e90f4462afcd9c80d31010f8577752ca5f27485c87f69066b4da754825e10b4,OK,OK,409.7,331.83,858,859,256,True
+additional,mail-2,0,7841793dd95bdaacdd6e58304d84ccf6e441a3bb3701fe207e0ef92d6b9aa527,C 66 359 Newsletters,C 66 359 Newsletters,720.66,720.76,1158,1158,0,False
+additional,mail-2,1,cad36189db4ab50a2dd14d13102a85ccc76b4b7da4028d432a8850a3cbc86eea,C 299 195 Select all newsletters,C 299 194 Select all newsletters,558.89,483.05,814,814,256,False
+additional,mail-2,2,e19cac134eedf407588c4d3431a4061e3b096a32e677f33effe2761474cc9c58,C 330 193 Archive all selected newsletters,C 365 194 Archive all selected newsletters,580.98,497.45,829,829,256,False
+additional,mail-2,3,d6186e162f110cf4cb52fc1d1c070e99d4f8200724838565d1cfef6a932d1a7c,OK,OK,409.52,327.09,844,844,256,True

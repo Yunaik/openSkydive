@@ -1,0 +1,20 @@
+batch,route,group,frame,sha,output,x,y,outcome,ms,prompt,generated,cached,prefill,decode,prepare,history,quick_ms,details
+check21,sync,3,seed3-10.jpg,4ab2e1bb238b8fd7afa9e45698b15fa12f2423aecd5a3ee7c4bbc9fa317e6a2d,C 207 227 Click the blue cell on the grid,186,204,hit,2941.07,1065,17,0,2558.884,344.359,11.536,,,
+check21,sync,1,proof-213.jpg,547d24331ba13ca56ed8b39f4b8366d136f572ef2a5160f686612e597ffad19d,CHECK,-1,-1,inspect,646.76,1065,2,0,623.361,14.913,7.697,,,
+check21,sync,4,control-219.jpg,bb9fc0be62cde3b1c1589a19eec109448e58d1930448ba6a7871c08aaef0d51b,CHECK,-1,-1,inspect,540.43,1065,2,0,518.019,14.866,6.782,,,
+check21,base,3,seed3-10.jpg,4ab2e1bb238b8fd7afa9e45698b15fa12f2423aecd5a3ee7c4bbc9fa317e6a2d,C 207 227 Click the blue cell on the grid,186,204,hit,797.84,1065,17,0,,,,,,
+check21,base,1,proof-213.jpg,547d24331ba13ca56ed8b39f4b8366d136f572ef2a5160f686612e597ffad19d,CHECK,-1,-1,inspect,562.44,1065,2,0,,,,,,
+verify21,sync,3,seed3-10.jpg,4ab2e1bb238b8fd7afa9e45698b15fa12f2423aecd5a3ee7c4bbc9fa317e6a2d,C 207 227 Click the blue cell on the grid,186,204,hit,2489.98,1065,17,0,2138.59,313.611,11.743,sync,,
+verify21,sync,1,proof-213.jpg,547d24331ba13ca56ed8b39f4b8366d136f572ef2a5160f686612e597ffad19d,CHECK,-1,-1,inspect,702.28,1065,2,0,678.626,14.885,7.833,sync,,
+verify21,sync,4,control-219.jpg,bb9fc0be62cde3b1c1589a19eec109448e58d1930448ba6a7871c08aaef0d51b,CHECK,-1,-1,inspect,535.12,1065,2,0,513.295,14.645,6.364,sync,,
+verify21,sync,3,seed3-10.jpg,4ab2e1bb238b8fd7afa9e45698b15fa12f2423aecd5a3ee7c4bbc9fa317e6a2d,C 207 225 Click the blue cell on the grid,186,202,hit,751.78,1065,17,0,512.443,232.32,5.745,base,,
+verify21,sync,1,proof-213.jpg,547d24331ba13ca56ed8b39f4b8366d136f572ef2a5160f686612e597ffad19d,CHECK,-1,-1,inspect,534.87,1065,2,0,513.171,14.727,6.18,base,,
+verify21,sync,4,control-219.jpg,bb9fc0be62cde3b1c1589a19eec109448e58d1930448ba6a7871c08aaef0d51b,CHECK,-1,-1,inspect,533.72,1065,2,0,512.563,14.665,5.739,base,,
+verify21,base,3,seed3-10.jpg,4ab2e1bb238b8fd7afa9e45698b15fa12f2423aecd5a3ee7c4bbc9fa317e6a2d,C 207 227 Click the blue cell on the grid,186,204,hit,786.49,1065,17,0,,,,sync,,
+verify21,base,1,proof-213.jpg,547d24331ba13ca56ed8b39f4b8366d136f572ef2a5160f686612e597ffad19d,CHECK,-1,-1,inspect,559.34,1065,2,0,,,,sync,,
+verify21,base,4,control-219.jpg,bb9fc0be62cde3b1c1589a19eec109448e58d1930448ba6a7871c08aaef0d51b,CHECK,-1,-1,inspect,556.51,1065,2,0,,,,sync,,
+verify21,base,3,seed3-10.jpg,4ab2e1bb238b8fd7afa9e45698b15fa12f2423aecd5a3ee7c4bbc9fa317e6a2d,C 207 227 Click the blue cell on the grid,186,204,hit,768.66,1065,17,0,,,,base,,
+verify21,base,1,proof-213.jpg,547d24331ba13ca56ed8b39f4b8366d136f572ef2a5160f686612e597ffad19d,CHECK,-1,-1,inspect,557.98,1065,2,0,,,,base,,
+verify21,base,4,control-219.jpg,bb9fc0be62cde3b1c1589a19eec109448e58d1930448ba6a7871c08aaef0d51b,"CHECK The grid is completely dark with no blue cell visible, indicating the game has ended.",-1,-1,invalid,798.06,1065,19,0,,,,base,,
+confirm21,server,3,seed3-10.jpg,4ab2e1bb238b8fd7afa9e45698b15fa12f2423aecd5a3ee7c4bbc9fa317e6a2d,C 210 225 Click the blue cell on the grid,189,202,hit,1091.74,,,,,,,base,1091.64,"{'action': 'left_click', 'coordinate': [210, 225], 'next_target': 'Click the blue cell on the grid'}"
+confirm21,server,1,proof-213.jpg,547d24331ba13ca56ed8b39f4b8366d136f572ef2a5160f686612e597ffad19d,CHECK,-1,-1,inspect,620.67,,,,,,,base,620.62,{'action': 'inspect'}

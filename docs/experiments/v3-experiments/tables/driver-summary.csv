@@ -1,0 +1,5 @@
+batch,hits,wrong,page_receipts,blocked,mean_gap_ms,median_gap_ms,p95_gap_ms,reaction_ms,mean_model_ms,median_model_ms,p95_model_ms,prompt_tokens,generated_tokens,median_main_end_ms,median_main_start_ms,mean_nonmodel_ms,wall_s,mean_read_ms,mean_driver_ms,mean_to_page_ms,mean_after_page_ms,mean_execute_return_after_page_ms,mean_post_tree_ms,mean_post_surfaces_ms,mean_post_wait_ms,mean_other_post_ms,mean_extra_capture_ms
+R6c,59,0,60,0,1000.8,991.5,1050.6,993.4,438.6,437.7,446.0,420,8,718.68,768.81,562.19,63.09,166.94,388.65,181.59,207.11,61.56,63.15,44.12,0.0,38.27,47.3
+R8a,42,0,43,1,1395.24,1383.1,1432.1,1387.9,832.11,830.8,842.3,1065.0,17.0,1111.83,1157.32,563.13,63.83,170.36,383.4,175.98,207.49,62.3,62.05,43.98,0.0,39.17,48.55
+R8b,34,0,35,0,1008.99,991.4,1073.3,1002.1,441.34,438.3,476.8,425.0,8.0,720.52,772.97,567.65,38.15,170.91,386.01,179.21,206.88,61.41,62.57,44.19,0.0,38.7,48.65
+R8c,53,0,54,1,1110.06,1002.7,1920.9,1103.1,521.2,437.8,1174.7,425,8,725.62,777.52,588.85,62.77,175.41,389.23,180.84,208.46,61.85,63.76,44.26,0.0,38.59,50.81

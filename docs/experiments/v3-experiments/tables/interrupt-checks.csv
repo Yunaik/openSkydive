@@ -1,0 +1,41 @@
+check,result
+Bridge and QA,"3542 passed, 100 skipped, 2772 warnings in 169.80s (0:02:49)"
+Focused suite,"503 passed, 5 warnings in 44.54s"
+Duplication,No duplicate candidates found.
+Ruff,"18 existing E402 findings in authorizer.py, no new findings for E4 E7 E9 F"
+Working tree,git diff --check passed
+Bridge patch,Applied in check mode forward and reverse
+Desktop interruption,Open
+"Overlay, core, packaging and CI",Outside this Python check
+CRAP score,__call__ openskydive_bridge.authorizer.Authorizer 58 69.0% 158.1
+CRAP score,_named_steps openskydive_bridge.local_vision_agent.LocalVisionAgent 81 97.8% 81.1
+CRAP score,_steps openskydive_bridge.local_vision_agent.LocalVisionAgent 26 71.7% 41.4
+CRAP score,_detailed openskydive_bridge.local_vision_agent.LocalVisionAgent 27 90.9% 27.5
+CRAP score,limited openskydive_bridge.code_loop 16 100.0% 16.0
+CRAP score,_answer_calls openskydive_bridge.gemini_live_agent.GeminiLiveAgent 12 100.0% 12.0
+CRAP score,_converse openskydive_bridge.live_agent.LiveAgent 9 95.2% 9.0
+CRAP score,_holo_step openskydive_bridge.local_vision_agent.LocalVisionAgent 8 93.3% 8.0
+CRAP score,_converse openskydive_bridge.gemini_live_agent.GeminiLiveAgent 8 94.7% 8.0
+CRAP score,_run openskydive_bridge.live_agent.DriverAgent 8 100.0% 8.0
+CRAP score,_logged openskydive_bridge.live_agent.DriverAgent 4 100.0% 4.0
+CRAP score,_call openskydive_bridge.live_agent.DriverAgent 2 100.0% 2.0
+CRAP score,_outdated openskydive_bridge.local_vision_agent.LocalVisionAgent 2 100.0% 2.0
+CRAP score,admit openskydive_bridge.authorizer.Authorizer 1 100.0% 1.0
+CRAP score,_holds openskydive_bridge.live_agent.DriverAgent 1 100.0% 1.0
+Mutation,KILLED    openskydive_bridge/live_agent.py:91 != -> ==
+Mutation,KILLED    openskydive_bridge/live_agent.py:92 True -> False
+Mutation,KILLED    openskydive_bridge/live_agent.py:100 delete not
+Mutation,KILLED    openskydive_bridge/live_agent.py:224 == -> !=
+Mutation,KILLED    openskydive_bridge/gemini_live_agent.py:270 == -> !=
+Mutation,KILLED    openskydive_bridge/gemini_live_agent.py:270 or -> and
+Mutation,KILLED    openskydive_bridge/gemini_live_agent.py:272 != -> ==
+Mutation,KILLED    openskydive_bridge/gemini_live_agent.py:278 == -> !=
+Mutation,KILLED    openskydive_bridge/gemini_live_agent.py:278 and -> or
+Mutation,KILLED    openskydive_bridge/gemini_live_agent.py:278 delete not
+Mutation,KILLED    openskydive_bridge/local_vision_agent.py:224 or -> and
+Mutation,KILLED    openskydive_bridge/local_vision_agent.py:224 != -> ==
+Mutation,KILLED    openskydive_bridge/local_vision_agent.py:534 and -> or
+Mutation,KILLED    openskydive_bridge/local_vision_agent.py:544 != -> ==
+Mutation,KILLED    openskydive_bridge/local_vision_agent.py:680 != -> ==
+Mutation,KILLED    openskydive_bridge/code_loop.py:314 False -> True
+Mutation,KILLED    openskydive_bridge/code_loop.py:318 False -> True

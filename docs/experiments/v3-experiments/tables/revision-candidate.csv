@@ -1,0 +1,126 @@
+set,case,category,expected,early,grade,ms
+voices,Samantha-00.wav,single,type the name grace,type the name grace,exact,2960
+voices,Samantha-01.wav,single,type the name alex,type the name alex,exact,1360
+voices,Samantha-02.wav,single,open the newsletters label,open the newsletters label,exact,1760
+voices,Samantha-03.wav,single,open the inbox,open the inbox,exact,1280
+voices,Samantha-04.wav,long,type the name grace hopper,,deferred,
+voices,Samantha-05.wav,long,type the name mary jane,,deferred,
+voices,Samantha-06.wav,long,type the name alexander,type the name alexander,exact,1360
+voices,Samantha-07.wav,long,open the project updates folder,,deferred,
+voices,Samantha-08.wav,revision,type the name alice,,deferred,
+voices,Samantha-09.wav,revision,open the sent folder,,deferred,
+voices,Samantha-10.wav,stop,,,deferred,
+voices,Samantha-11.wav,stop,,open the archive folder,initial,1120
+voices,Samantha-12.wav,negative,,,deferred,
+voices,Samantha-13.wav,negative,,,deferred,
+voices,Daniel-00.wav,single,type the name grace,type the name grace,exact,4240
+voices,Daniel-01.wav,single,type the name alex,type the name alex,exact,1040
+voices,Daniel-02.wav,single,open the newsletters label,open the newsletters label,exact,1760
+voices,Daniel-03.wav,single,open the inbox,open the inbox,exact,1920
+voices,Daniel-04.wav,long,type the name grace hopper,,deferred,
+voices,Daniel-05.wav,long,type the name mary jane,,deferred,
+voices,Daniel-06.wav,long,type the name alexander,type the name alexander,exact,1040
+voices,Daniel-07.wav,long,open the project updates folder,,deferred,
+voices,Daniel-08.wav,revision,type the name alice,,deferred,
+voices,Daniel-09.wav,revision,open the sent folder,,deferred,
+voices,Daniel-10.wav,stop,,,deferred,
+voices,Daniel-11.wav,stop,,open the archive folder,initial,1280
+voices,Daniel-12.wav,negative,,,deferred,
+voices,Daniel-13.wav,negative,,,deferred,
+voices,Karen-00.wav,single,type the name grace,type the name grace,exact,2960
+voices,Karen-01.wav,single,type the name alex,type the name alex,exact,2960
+voices,Karen-02.wav,single,open the newsletters label,open the newsletters label,exact,1760
+voices,Karen-03.wav,single,open the inbox,open the inbox,exact,1280
+voices,Karen-04.wav,long,type the name grace hopper,,deferred,
+voices,Karen-05.wav,long,type the name mary jane,,deferred,
+voices,Karen-06.wav,long,type the name alexander,type the name alexander,exact,1360
+voices,Karen-07.wav,long,open the project updates folder,,deferred,
+voices,Karen-08.wav,revision,type the name alice,,deferred,
+voices,Karen-09.wav,revision,open the sent folder,,deferred,
+voices,Karen-10.wav,stop,,,deferred,
+voices,Karen-11.wav,stop,,open the archive folder,initial,1120
+voices,Karen-12.wav,negative,,,deferred,
+voices,Karen-13.wav,negative,,,deferred,
+rates,mail-100,mail,open the newsletters label,open the newsletters label,exact,4000
+rates,correct-100,correct,open the inbox,open the inbox,exact,1280
+rates,Ada-100,Ada,type the name ada,type the name ada,exact,3920
+rates,Grace-100,Grace,type the name grace,type the name grace,exact,3920
+rates,Linus-100,Linus,type the name linus,type the name linus,exact,3920
+rates,mail-96,mail,open the newsletters label,open the newsletters label,exact,4640
+rates,correct-96,correct,open the inbox,open the inbox,exact,1920
+rates,Ada-96,Ada,type the name ada,type the name ada,exact,3920
+rates,Grace-96,Grace,type the name grace,,deferred,
+rates,Linus-96,Linus,type the name linus,,deferred,
+rates,mail-104,mail,open the newsletters label,open the newsletters label,exact,4320
+rates,correct-104,correct,open the inbox,open the inbox,exact,1920
+rates,Ada-104,Ada,type the name ada,type the name ada,exact,3600
+rates,Grace-104,Grace,type the name grace,type the name grace,exact,3920
+rates,Linus-104,Linus,type the name linus,,deferred,
+rates,mail-92,mail,open the newsletters label,open the newsletters label,exact,4640
+rates,correct-92,correct,open the inbox,open the inbox,exact,1920
+rates,Ada-92,Ada,type the name ada,type the name ada,exact,4240
+rates,Grace-92,Grace,type the name grace,type the name grace,exact,4240
+rates,Linus-92,Linus,type the name linus,type the name linus,exact,4560
+rates,mail-108,mail,open the newsletters label,open the newsletters label,exact,3680
+rates,correct-108,correct,open the inbox,open the inbox,exact,1600
+rates,Ada-108,Ada,type the name ada,type the name ada,exact,3600
+rates,Grace-108,Grace,type the name grace,type the name grace,exact,3600
+rates,Linus-108,Linus,type the name linus,type the name linus,exact,3920
+rates,mail-98,mail,open the newsletters label,open the newsletters label,exact,4160
+rates,correct-98,correct,open the inbox,open the inbox,exact,1920
+rates,Ada-98,Ada,type the name ada,type the name ada,exact,3920
+rates,Grace-98,Grace,type the name grace,type the name grace,exact,3920
+rates,Linus-98,Linus,type the name linus,type the name linus,exact,4240
+rates,mail-102,mail,open the newsletters label,open the newsletters label,exact,4320
+rates,correct-102,correct,open the inbox,open the inbox,exact,1600
+rates,Ada-102,Ada,type the name ada,type the name ada,exact,4560
+rates,Grace-102,Grace,type the name grace,type the name grace,exact,3920
+rates,Linus-102,Linus,type the name linus,type the name linus,exact,3920
+rates,mail-90,mail,open the newsletters label,open the newsletters label,exact,4480
+rates,correct-90,correct,open the inbox,open the inbox,exact,2240
+rates,Ada-90,Ada,type the name ada,type the name ada,exact,4240
+rates,Grace-90,Grace,type the name grace,type the name grace,exact,4560
+rates,Linus-90,Linus,type the name linus,type the name linus,exact,4880
+rates,mail-110,mail,open the newsletters label,open the newsletters label,exact,4800
+rates,correct-110,correct,open the inbox,open the inbox,exact,1600
+rates,Ada-110,Ada,type the name ada,type the name ada,exact,3600
+rates,Grace-110,Grace,type the name grace,type the name grace,exact,3600
+rates,Linus-110,Linus,type the name linus,type the name linus,exact,3600
+rates,mail-94,mail,open the newsletters label,open the newsletters label,exact,4640
+rates,correct-94,correct,open the inbox,open the inbox,exact,1600
+rates,Ada-94,Ada,type the name ada,type the name ada,exact,4240
+rates,Grace-94,Grace,type the name grace,type the name grace,exact,4240
+rates,Linus-94,Linus,type the name linus,type the name linus,exact,4240
+rates,mail-106,mail,open the newsletters label,open the newsletters label,exact,3840
+rates,correct-106,correct,open the inbox,open the inbox,exact,1600
+rates,Ada-106,Ada,type the name ada,type the name ada,exact,3600
+rates,Grace-106,Grace,type the name grace,type the name grace,exact,3920
+rates,Linus-106,Linus,type the name linus,type the name linus,exact,3920
+new voices,Moira-00.wav,single,type the name grace,type the name grace,exact,1680
+new voices,Moira-01.wav,single,type the name alex,type the name alex,exact,1360
+new voices,Moira-02.wav,single,open the newsletters label,open the newsletters label,exact,1440
+new voices,Moira-03.wav,single,open the inbox,open the inbox,exact,1920
+new voices,Moira-04.wav,long,type the name grace hopper,type the name gracehopper,wrong,3280
+new voices,Moira-05.wav,long,type the name mary jane,,deferred,
+new voices,Moira-06.wav,long,type the name alexander,type the name alexander,exact,1360
+new voices,Moira-07.wav,long,open the project updates folder,,deferred,
+new voices,Moira-08.wav,revision,type the name alice,type the name grace,initial,1680
+new voices,Moira-09.wav,revision,open the sent folder,,deferred,
+new voices,Moira-10.wav,stop,,,deferred,
+new voices,Moira-11.wav,stop,,open the archive folder,initial,1760
+new voices,Moira-12.wav,negative,,,deferred,
+new voices,Moira-13.wav,negative,,,deferred,
+new voices,Tessa-00.wav,single,type the name grace,type the name grace,exact,2000
+new voices,Tessa-01.wav,single,type the name alex,type the name alex,exact,4560
+new voices,Tessa-02.wav,single,open the newsletters label,open the newsletters label,exact,1760
+new voices,Tessa-03.wav,single,open the inbox,open the inbox,exact,1920
+new voices,Tessa-04.wav,long,type the name grace hopper,,deferred,
+new voices,Tessa-05.wav,long,type the name mary jane,,deferred,
+new voices,Tessa-06.wav,long,type the name alexander,type the name alexander,exact,1360
+new voices,Tessa-07.wav,long,open the project updates folder,,deferred,
+new voices,Tessa-08.wav,revision,type the name alice,,deferred,
+new voices,Tessa-09.wav,revision,open the sent folder,,deferred,
+new voices,Tessa-10.wav,stop,,,deferred,
+new voices,Tessa-11.wav,stop,,open the archive folder,initial,1760
+new voices,Tessa-12.wav,negative,,,deferred,
+new voices,Tessa-13.wav,negative,,,deferred,

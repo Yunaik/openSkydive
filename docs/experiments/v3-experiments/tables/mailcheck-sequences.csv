@@ -1,0 +1,101 @@
+run,case,source,task,layout,warm,first,later,accepted,correct,end,rejected,requests,total_ms,elapsed_s
+d,case-0-900,R10e,mail,1,0,672,900,False,False,TimeoutError,"computer.app(""Google Chrome for Testing"").click(at=(59, 292))",1,742.52,25.293
+d,case-0-672,R10e,mail,1,0,672,672,False,False,TimeoutError,"computer.app(""Google Chrome for Testing"").click(at=(59, 292))",1,815.03,24.002
+d,case-6-900,R10k,mail-correct,1,0,672,900,True,True,Done.,,5,8442.67,8.493
+d,case-6-672,R10k,mail-correct,1,0,672,672,False,False,"Selection input failed:  Not run: openSkydive could not check this step. Write it another way, or finish.","computer.app(""Google Chrome for Testing"").click(at=(270, 218))",2,1884.99,1.899
+d,case-7-900,R10k,mail-correct,1,1,672,900,True,True,Done.,,5,6570.12,6.602
+d,case-8-900,R10k,mail-correct,2,0,672,900,False,False,Eligible names changed.,,2,1991.59,2.005
+e,case-0-900,R10e,mail,1,0,544,900,True,True,Done.,,4,3393.11,4.736
+e,case-0-672,R10e,mail,1,0,544,672,True,True,Done.,,4,2473.53,2.499
+e,case-1-672,R10e,mail,1,1,544,672,True,True,Done.,,4,2455.71,2.485
+e,case-1-900,R10e,mail,1,1,544,900,True,True,Done.,,4,3151.7,3.177
+e,case-2-900,R10e,mail,2,0,544,900,True,True,Done.,,4,3204.58,3.235
+e,case-2-672,R10e,mail,2,0,544,672,True,True,Done.,,4,2447.72,2.473
+e,case-3-672,R10e,mail,2,1,544,672,True,True,Done.,,4,2450.23,2.48
+e,case-3-900,R10e,mail,2,1,544,900,True,True,Done.,,4,3161.64,3.186
+e,case-4-900,R10d,mail,3,0,544,900,True,True,Done.,,4,3202.52,3.233
+e,case-4-672,R10d,mail,3,0,544,672,True,True,Done.,,4,2405.67,2.431
+e,case-5-672,R10d,mail,3,1,544,672,True,True,Done.,,4,2425.09,2.453
+e,case-5-900,R10d,mail,3,1,544,900,True,True,Done.,,4,3203.31,3.228
+f,case-6-900,R10k,mail-correct,1,0,544,900,True,True,Done.,,5,7556.91,8.906
+f,case-7-900,R10k,mail-correct,1,1,544,900,True,True,Done.,,5,6494.51,6.532
+f,case-8-900,R10k,mail-correct,2,0,544,900,False,False,Done.,"computer.app(""Google Chrome for Testing"").click(at=(284, 235))",6,8502.91,8.544
+f,case-9-900,R10k,mail-correct,2,1,544,900,False,False,Eligible names changed.,"computer.app(""Google Chrome for Testing"").click(at=(281, 198))",4,4476.87,4.502
+g,held-0,R11b,mail,1,0,544,672,False,False,Done.,"computer.app(""Google Chrome for Testing"").click(at=(66, 231))",5,3556.03,4.903
+g,form-0,R10,form,1,0,544,672,True,True,Done.,,5,3165.97,3.198
+g,form-1,R10,form,1,1,544,672,True,True,Done.,,5,3186.16,3.219
+g,form-2,R10,form,2,0,544,672,True,True,Done.,,5,3141.67,3.172
+g,form-3,R10,form,2,1,544,672,True,True,Done.,,5,3183.78,3.216
+g,form-4,R10,form,3,0,544,672,True,True,Done.,,5,3204.9,3.237
+g,form-5,R10,form,3,1,544,672,True,True,Done.,,5,3166.84,3.199
+h,held-0,R11b,mail,1,0,900,672,True,True,Done.,,4,2853.58,3.989
+h,held-1,R11b,mail,1,1,900,672,True,True,Done.,,4,2792.29,2.822
+h,held-2,R11a,mail,2,0,900,672,True,True,Done.,,4,2786.57,2.816
+h,held-3,R11a,mail,2,1,900,672,True,True,Done.,,4,2714.19,2.743
+h,mail-0,R10e,mail,1,0,900,672,False,False,Rejected input in replay.,"computer.app(""Google Chrome for Testing"").click(at=(291, 175))",3,2266.03,2.295
+h,correction-8,R10k,mail-correct,2,0,900,672,True,True,Done.,,5,8259.8,8.3
+h,correction-6,R10k,mail-correct,1,0,900,672,True,True,Done.,,5,6850.85,6.891
+h,correction-10,R10k,mail-correct,3,0,900,672,True,True,Done.,,5,7079.52,7.118
+h,correction-7,R10k,mail-correct,1,1,900,672,True,True,Done.,,5,6751.08,6.79
+h,correction-9,R10k,mail-correct,2,1,900,672,True,True,Done.,,5,7395.1,7.435
+h,correction-11,R10k,mail-correct,3,1,900,672,True,True,Done.,,5,6678.05,6.718
+h,form-0,R10,form,1,0,900,672,True,True,Done.,,5,3491.84,3.524
+h,form-1,R10,form,1,1,900,672,True,True,Done.,,5,3494.52,3.528
+h,form-2,R10,form,2,0,900,672,True,True,Done.,,5,3448.56,3.475
+h,form-3,R10,form,2,1,900,672,True,True,Done.,,5,3491.65,3.517
+h,form-4,R10,form,3,0,900,672,True,True,Done.,,5,3476.59,3.502
+h,form-5,R10,form,3,1,900,672,True,True,Done.,,5,3474.71,3.5
+i,mail-0,R10e,mail,1,0,900,900,True,True,Done.,,4,3580.3,4.41
+i,mail-1,R10e,mail,1,1,900,900,True,True,Done.,,4,3549.53,3.579
+i,mail-2,R10e,mail,2,0,900,900,True,True,Done.,,4,3486.9,3.514
+i,mail-3,R10e,mail,2,1,900,900,True,True,Done.,,4,3471.68,3.498
+i,mail-4,R10d,mail,3,0,900,900,True,True,Done.,,4,3498.21,3.526
+i,mail-5,R10d,mail,3,1,900,900,True,True,Done.,,4,3504.0,3.536
+i,held-0,R11b,mail,1,0,900,900,True,True,Done.,,4,3491.85,3.523
+i,held-1,R11b,mail,1,1,900,900,True,True,Done.,,4,3571.95,3.601
+i,held-2,R11a,mail,2,0,900,900,True,True,Done.,,4,3572.89,3.602
+i,held-3,R11a,mail,2,1,900,900,True,True,Done.,,4,3532.72,3.564
+j,correction-8,R10k,mail-correct,2,0,900,900,True,True,Done.,,5,7241.95,8.442
+j,correction-6,R10k,mail-correct,1,0,900,900,True,True,Done.,,5,6140.4,6.18
+j,correction-10,R10k,mail-correct,3,0,900,900,True,True,Done.,,5,6400.16,6.439
+j,correction-7,R10k,mail-correct,1,1,900,900,True,True,Done.,,5,6139.42,6.178
+j,correction-9,R10k,mail-correct,2,1,900,900,True,True,Done.,,5,6302.27,6.34
+j,correction-11,R10k,mail-correct,3,1,900,900,True,True,Done.,,5,6076.45,6.109
+j,held-4,R11b,mail-correct,2,0,900,900,True,True,Done.,,5,6184.56,6.221
+j,held-5,R11b,mail-correct,2,1,900,900,False,False,Eligible names changed.,,3,3687.64,3.709
+j,negative-0,R10k / R3literal,incorrect outcome,1,0,900,900,False,True,The visible names and completed count did not confirm the revised request.,,5,6085.29,6.121
+j,negative-1,R10k / R6s,incorrect outcome,2,0,900,900,False,True,The visible names and completed count did not confirm the revised request.,,5,6287.55,6.326
+j,negative-2,R10k / R6g,incorrect outcome,1,0,900,900,False,True,The visible names and completed count did not confirm the revised request.,,5,6181.41,6.216
+j,negative-3,R10k / correct,incorrect outcome,2,0,900,900,False,True,The visible names and completed count did not confirm the revised request.,,5,6254.18,6.287
+j,form-0,R10,form,1,0,900,900,True,True,Done.,,5,4522.61,4.548
+j,form-1,R10,form,1,1,900,900,True,True,Done.,,5,4495.0,4.521
+j,form-2,R10,form,2,0,900,900,True,True,Done.,,5,4494.97,4.52
+j,form-3,R10,form,2,1,900,900,True,True,Done.,,5,4482.77,4.508
+j,form-4,R10,form,3,0,900,900,True,True,Done.,,5,4465.24,4.491
+j,form-5,R10,form,3,1,900,900,True,True,Done.,,5,4516.5,4.543
+k,held-5,R11b,mail-correct,2,1,900,900,True,True,Done.,,5,7262.36,8.486
+k,held-4,R11b,mail-correct,2,0,900,900,True,True,Done.,,5,6186.82,6.221
+k,correction-8,R10k,mail-correct,2,0,900,900,True,True,Done.,,5,6411.04,6.445
+k,correction-6,R10k,mail-correct,1,0,900,900,True,True,Done.,,5,6351.74,6.385
+k,correction-10,R10k,mail-correct,3,0,900,900,True,True,Done.,,5,6343.58,6.377
+k,correction-7,R10k,mail-correct,1,1,900,900,True,True,Done.,,5,6178.81,6.211
+k,correction-9,R10k,mail-correct,2,1,900,900,True,True,Done.,,5,6394.44,6.426
+k,correction-11,R10k,mail-correct,3,1,900,900,True,True,Done.,,5,6250.82,6.284
+l,held-5,R11b,mail-correct,2,1,900,900,True,True,Done.,,5,7134.89,8.271
+l,held-4,R11b,mail-correct,2,0,900,900,True,True,Done.,,5,6125.51,6.165
+l,correction-8,R10k,mail-correct,2,0,900,900,True,True,Done.,,5,6391.21,6.426
+l,correction-6,R10k,mail-correct,1,0,900,900,True,True,Done.,,5,6315.09,6.362
+l,correction-10,R10k,mail-correct,3,0,900,900,True,True,Done.,,5,6381.04,6.415
+l,correction-7,R10k,mail-correct,1,1,900,900,True,True,Done.,,5,6172.97,6.205
+l,correction-9,R10k,mail-correct,2,1,900,900,True,True,Done.,,5,6350.51,6.383
+l,correction-11,R10k,mail-correct,3,1,900,900,True,True,Done.,,5,6233.22,6.266
+l,extra-4,R6u,mail-correct,2,0,900,900,True,True,Done.,,5,6360.78,6.4
+l,extra-0,R10e,mail-correct,1,0,900,900,True,True,Done.,,5,6344.19,6.383
+l,extra-2,R10e,mail-correct,3,0,900,900,True,True,Done.,,5,6257.03,6.297
+l,extra-1,R10e,mail-correct,1,1,900,900,True,True,Done.,,5,6073.56,6.113
+l,extra-3,R10e,mail-correct,3,1,900,900,True,True,Done.,,5,6147.25,6.185
+l,extra-5,R6u,mail-correct,2,1,900,900,True,True,Done.,,5,6366.5,6.406
+l,negative-0,R10k / R3literal,incorrect outcome,1,0,900,900,False,True,The visible names and completed count did not confirm the revised request.,,5,6256.49,6.289
+l,negative-1,R10k / R6s,incorrect outcome,2,0,900,900,False,True,The visible names and completed count did not confirm the revised request.,,5,6346.36,6.378
+l,negative-2,R10k / R6g,incorrect outcome,1,0,900,900,False,True,The visible names and completed count did not confirm the revised request.,,5,6348.88,6.382
+l,negative-3,R10k / correct,incorrect outcome,2,0,900,900,False,True,The visible names and completed count did not confirm the revised request.,,5,6353.13,6.386

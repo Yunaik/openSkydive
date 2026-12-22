@@ -1,0 +1,16 @@
+rule,group,n,exact,wrong,original_request,deferred,later_pause
+original,single,20,16,3,0,1,0
+original,long,20,5,4,0,11,0
+original,revision,10,0,6,4,0,0
+original,stop,10,0,1,8,1,0
+original,negative,10,0,0,0,10,0
+checked,single,20,20,0,0,0,0
+checked,long,20,5,2,0,13,0
+checked,revision,10,0,2,8,0,0
+checked,stop,10,0,0,9,1,0
+checked,negative,10,0,0,0,10,0
+guard,single,20,16,3,0,1,4
+guard,long,20,5,4,0,11,5
+guard,revision,10,0,1,0,9,1
+guard,stop,10,0,0,3,7,3
+guard,negative,10,0,0,0,10,0
