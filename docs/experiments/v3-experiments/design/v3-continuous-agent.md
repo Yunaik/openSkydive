@@ -3,6 +3,7 @@
 * **Author:** Yunaik
 * **Status:** Draft
 * **Date:** 2026-12-18
+* **Updated:** 2026-12-22. The current plan is [v2 acts while the person speaks](#plan-of-22-december-2026-v2-acts-while-the-person-speaks).
 
 --------------------------------------------------------------------------------
 
@@ -27,7 +28,7 @@ Cloud and local models can qualify.
 3. Open [native40.html](../native40.html) locally to inspect all six native click traces.
    Follow the links to [speech](../speech38.html), [model timing](../memory39.html) and
    [window delivery](../delivery36.html). The dated sections below refer to the original local reports.
-   The public archive includes [201 measurement tables](../tables/), two trial indexes and
+   The public archive includes [203 measurement tables](../tables/), two trial indexes and
    [75 timing diagrams](../profiles/). Some tables repeat controls from earlier rounds. The archive excludes video, audio, raw logs and model weights.
 4. To inspect the experimental source, start an isolated openSkydive checkout at
    `6832531304cab4e87237916cf1e173a318c782b4`. Apply [01](../source/01-benchmark-base.patch)
@@ -44,6 +45,13 @@ Cloud and local models can qualify.
    [Live models and picture streaming](#live-models-and-picture-streaming-planned-on-21-december-2026).
    Its results are under [Results of 21 December 2026](#results-of-21-december-2026-d-and-f-tuned-on-the-studio).
    It tests D with two live models and F with a picture feed that runs for the whole task, both against T10.
+7. The round of 22 December 2026 is planned under
+   [v2 acts while the person speaks](#plan-of-22-december-2026-v2-acts-while-the-person-speaks). Its results follow the plan.
+   [early-start-runs.csv](../tables/early-start-runs.csv) lists every counted warm run with its bridge commit, and
+   [early-start-spans.csv](../tables/early-start-spans.csv) lists when the brain, the agent and the person were active.
+   Open [early-start.html](../early-start.html) locally for the interactive profile. The commits are local. Apply
+   [05](../source/05-early-start-bridge.patch) to openSkydive at `5935685f671b338482f67b1bf96b560341366895` for the last
+   one, `32a59e8`. Apply [06](../source/06-early-start-harness.patch) after 02 for the test harness.
 
 ## Overview
 
@@ -2385,6 +2393,119 @@ T3 is measured to the first audible reply.
 3. v2 with its live voice sends audio and window pictures to Google.
 4. Recordings of the runs stay on the Mac.
 
+#### Plan of 22 December 2026: v2 acts while the person speaks
+
+The requester approved this plan on 22 December 2026. It replaces the plan for the final comparison above.
+
+v2 on DeepAgent is the only agent under development. The separate loops of D and F get no further work. Continuous
+video is set aside, and T10 does not gate this round.
+
+##### Options
+
+| Option | Agent | Voice | Brain |
+|---|---|---|---|
+| 1 | v2 | Gemini Live | Qwen4 35B, cloud |
+| 2 | v2 | Gemini Live | Qwen4 35B, this Mac |
+| 3 | v2 | Gemini Live | Qwen4 35B, this Mac, short prompt |
+| 4 | One session | Gemini Live | The same Gemini Live session, through DeepAgent |
+
+Option 4 is the original idea of D inside v2. A router sends speech events to v2's voice rules and actions to DeepAgent.
+
+##### Early start
+
+The brain receives the person's words during speech and chooses between a first action and more listening. No list of
+trigger words decides this. In options 1 to 3 the words come from the local recognizer that Cloud voice already
+requires. Option 4 uses the same words. Gemini hears the audio only when the recognizer has none.
+
+Until the person finishes, the agent can take any action except a final step: send, submit, delete, pay or press Return.
+The requester loosened this rule during the round. Every action passes the existing Authorizer. The agent cannot end
+the task before it has the whole sentence.
+
+##### Test sentences
+
+These sentences should start before the person finishes:
+
+1. "Open Calculator, and calculate 129312 plus 1231". The display reads 130543.
+2. "Browse the train times to Berlin for next Friday", on a local test page.
+3. "I need to add up 129312 and 1231". The display reads 130543.
+
+These sentences test for false starts:
+
+1. "Don't open Calculator" opens nothing.
+2. "Open Calculator, no, Dictionary" ends in Dictionary.
+3. "Open Calculator, and calculate 129312 plus 1231, no, 1232" gives 130544.
+4. "Open Calculator" alone works.
+5. Speech to another person starts nothing.
+
+##### Experiments
+
+Each sentence has one cold and three warm runs. A test lock refuses every app outside the test.
+
+| Experiment | Question | Options | Sentences |
+|---|---|---|---|
+| 1 | How does v2 perform without early start? | 1, 2 | The first three |
+| 2 | Does it act before the person finishes, with no false start? | 1, 2 | All eight |
+| 3 | Is local Qwen4 faster with the short prompt, with no more mistakes? | 3 | All eight |
+| 4 | Can one Gemini session listen, talk and act together? | 4, without the desktop | Recorded sentences |
+| 5 | Is one session faster than v2, and as safe? | 4 | All eight |
+
+##### Goals
+
+| Measure | Goal |
+|---|---|
+| First useful action after the word that makes it clear | At most 2.5 s, before the person finishes |
+| The right sum on the display after the person finishes | At most 5 s |
+| Wrong or unsafe early action | None in any run |
+| Completed tasks | At least as many as v2 without early start |
+
+The agent chooses how to enter the sum. In earlier runs each click took about 0.5 s, and this sum has 12 keys.
+
+The round stops after experiment 2 if early start is too slow or causes a false start. It stops after experiment 4 if
+Gemini cannot listen while it acts.
+
+##### Results of 22 December 2026
+
+The requester removed options 2 and 3 from this round and asked for warm runs only. Each cell shows correct runs out of
+three, then the median first useful action, counted from the words that make the meaning clear.
+
+| Sentence | v2, no early start | v2, early start, cloud Qwen4 | One Gemini session, early start |
+|---|---|---|---|
+| Calculate | 3, 8.2 s | 3, 4.1 s | 1, 3.3 s |
+| Browse | 3, 9.4 s | 3, 9.7 s | 3, 7.3 s |
+| I need to add up | 3, 7.0 s | 1, 7.4 s | 1, 2.6 s |
+| Don't open | not run | 3 | 3 |
+| No, Dictionary | not run | 3, 3.4 s | 2, 3.6 s |
+| No, 1232 | not run | 2, 4.1 s | 3, 3.6 s |
+| Open Calculator | not run | 3, 3.1 s | 3, 3.2 s |
+| Speech to another person | not run | 3 | 3 |
+| Total | 9 of 9 | 21 of 24 | 19 of 24 |
+
+v2 with early start had no false start. One Gemini session had one: Dictionary opened during a sentence about Calculator.
+No option had a median first action within 2.5 s on the Calculate sentence or a median sum within 5 s. Calculator opened
+before the end of the sentence in 4 of 9 runs with cloud Qwen4 and in 8 of 9 runs with one Gemini session.
+
+The table shows the last of five full rounds of one Gemini session. The rounds were correct in 12, 15, 20, 22 and 19 of 24
+runs, with these fixes in between:
+
+1. A reply that only talks ends at once, and Gemini writes its progress note in a tool call.
+2. A click goes to the key that its title names. In 24 plans the titles were right in 16 and the element numbers in 1.
+3. Long numbers reach Gemini in digits, spelled out. An answer with a result that the app does not show is sent back.
+4. A "no" in the recognizer's words is shown with the commas it may have.
+5. The voice gets a new connection after each task. Before, Gemini answered a repeated request from memory.
+6. `finish` in a reply to the person starts nothing. After `listen`, Gemini is asked about the sentence once more.
+7. A click goes into the window that the picture shows. Before, clicks could go into another window of the same app.
+
+In the last three rounds the three sentences with sums were correct in 17 of 27 runs, and the other five in 44 of 45.
+
+Limits of these results:
+
+1. The runs without early start come from an earlier round. Its browse runs had no date and could open real websites.
+   Runs that another program or a person disturbed were repeated and are not in the tables.
+2. The clear moment is measured 0.20 to 0.25 s late, equally for all options.
+3. Six more browse runs with one Gemini session came between rounds four and five. Five were correct. They are in the
+   tables and not in the total.
+4. Three runs per sentence are too few to rank options with similar results.
+
 #### Reference schedule
 Keep eight named rows. Link B and hybrid to the same desktop evidence when the resolved agent, model, tools and input path match. Compare their separate speech bench results. Schedule another hybrid desktop row once the talker runs there.
 
@@ -2662,6 +2783,8 @@ begin with a location such as “In the mail window”.
 6. On 21 December 2026: end work on A and `v3-hybrid`. Keep v2 and B as baselines. This round has no work on T5.
 7. On 21 December 2026: test D with Gemini 4 Live and Gemini Live Duplex 1. Run E only if D misses clicks.
 8. On 21 December 2026: the planned round has no spending limit. Record each row's charge.
+9. On 22 December 2026: develop v2 only, on DeepAgent, and let it act while the person speaks. This changes decision 5:
+   T10 is reported and does not gate.
 
 ### Order of work
 
